@@ -1,0 +1,95 @@
+{
+  "target_user": "aidramalabs_anime2",
+  "profile_url": "https://www.tiktok.com/@aidramalabs_anime2",
+  "sec_uid": "MS4wLjABAAAArobQaRlBg_0wrbezatzcVQhTaBVaU4HYqZj_5n41F5YPRem7qWsAGJs25zdDXvDn",
+  "total_playlists": 2,
+  "total_videos_found": 6,
+  "playlists": [
+    {
+      "name": "The Erased Seven",
+      "id": "7543930762567895838",
+      "claimed_video_count": 14,
+      "accessible_video_count": 5
+    },
+    {
+      "name": "The God Protocol",
+      "id": "7542907212058938142",
+      "claimed_video_count": 0,
+      "accessible_video_count": 0
+    }
+  ],
+  "videos": [
+    {
+      "id": "7546609487625391391",
+      "url": "https://www.tiktok.com/@aidramalabs_anime2/video/7546609487625391391",
+      "desc": "After school...weird things happen #mustwatch #fyp #cartoonnetwork #usatiktok\ud83c\uddfa\ud83c\uddf8 #trending #viral #school",
+      "createTime": "1757116800",
+      "playCount": 373000,
+      "diggCount": 12800,
+      "commentCount": 362,
+      "shareCount": 874,
+      "collectCount": "441",
+      "playlist": null
+    },
+    {
+      "id": "7545673231525612831",
+      "url": "https://www.tiktok.com/@aidramalabs_anime2/video/7545673231525612831",
+      "desc": "The Erased 7: Quiet librarian. Hidden assassin. Zero memories. Infinite danger #scifi #mustwatch #fyp #action #cartoonnetwork #usatiktok\ud83c\uddfa\ud83c\uddf8 #trending #viral",
+      "createTime": "1756863964",
+      "playCount": 323900,
+      "diggCount": 7978,
+      "commentCount": 197,
+      "shareCount": 648,
+      "collectCount": "354",
+      "playlist": "The Erased Seven"
+    },
+    {
+      "id": "7544287402483780895",
+      "url": "https://www.tiktok.com/@aidramalabs_anime2/video/7544287402483780895",
+      "desc": "The Erased 7: Quiet librarian. Hidden assassin. Zero memories. Infinite danger #action #usatiktok\ud83c\uddfa\ud83c\uddf8 #cartoonnetwork #shortdrama #fyp #mustwatch #trending #viral",
+      "createTime": "1756774800",
+      "playCount": 229600,
+      "diggCount": 4969,
+      "commentCount": 196,
+      "shareCount": 494,
+      "collectCount": "259",
+      "playlist": "The Erased Seven"
+    },
+    {
+      "id": "7544282532255173918",
+      "url": "https://www.tiktok.com/@aidramalabs_anime2/video/7544282532255173918",
+      "desc": "The Erased 7: Quiet librarian. Hidden assassin. Zero memories. Infinite danger #trending #mustwatch #fyp #viral #action #usatiktok\ud83c\uddfa\ud83c\uddf8 #cartoonnetwork",
+      "createTime": "1756681200",
+      "playCount": 211400,
+      "diggCount": 4359,
+      "commentCount": 148,
+      "shareCount": 471,
+      "collectCount": "253",
+      "playlist": "The Erased Seven"
+    },
+    {
+      "id": "7544274998379203870",
+      "url": "https://www.tiktok.com/@aidramalabs_anime2/video/7544274998379203870",
+      "desc": "The Erased 7: Quiet librarian. Hidden assassin. Zero memories. Infinite danger  #usatiktok\ud83c\uddfa\ud83c\uddf8 #action #viral #fyp #mustwatch #shortdrama #trending",
+      "createTime": "1756602000",
+      "playCount": 247200,
+      "diggCount": 5081,
+      "commentCount": 179,
+      "shareCount": 598,
+      "collectCount": "341",
+      "playlist": "The Erased Seven"
+    },
+    {
+      "id": "7543937753361173790",
+      "url": "https://www.tiktok.com/@aidramalabs_anime2/video/7543937753361173790",
+      "desc": "The Erased 7: Quiet librarian. Hidden assassin. Zero memories. Infinite danger #trending #mustwatch #usatiktok\ud83c\uddfa\ud83c\uddf8 #fyp #viral #action #battle",
+      "createTime": "1756503000",
+      "playCount": 305900,
+      "diggCount": 7606,
+      "commentCount": 437,
+      "shareCount": 1400,
+      "collectCount": "798",
+      "playlist": "The Erased Seven"
+    }
+  ]
+}

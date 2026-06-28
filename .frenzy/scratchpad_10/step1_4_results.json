@@ -1,0 +1,98 @@
+{
+  "profile_status": 200,
+  "has_universal_data": true,
+  "profile_item_list_count": 0,
+  "has_next_data": false,
+  "oembed_profile": {
+    "status": 200,
+    "data": {
+      "version": "1.0",
+      "type": "rich",
+      "title": "AnimeVerse's Creator Profile",
+      "author_url": "https://www.tiktok.com/@aidramalabs_anime2",
+      "author_name": "AnimeVerse",
+      "width": "100%",
+      "height": "100%",
+      "html": "<blockquote class=\"tiktok-embed\" cite=\"https://www.tiktok.com/@aidramalabs_anime2\" data-unique-id=\"aidramalabs_anime2\" data-embed-from=\"oembed\" data-embed-type=\"creator\" style=\"max-width:780px; min-width:288px;\"> <section> <a target=\"_blank\" href=\"https://www.tiktok.com/@aidramalabs_anime2?refer=creator_embed\">@aidramalabs_anime2</a> </section> </blockquote> <script async src=\"https://www.tiktok.com/embed.js\"></script>",
+      "provider_url": "https://www.tiktok.com",
+      "provider_name": "TikTok",
+      "embed_product_id": "aidramalabs_anime2",
+      "embed_type": "profile"
+    }
+  },
+  "playlist_api": {
+    "status": 200,
+    "data": {
+      "cursor": "2",
+      "extra": {
+        "fatal_item_ids": [],
+        "logid": "202606280225056662A1E1102E9E9024C9",
+        "now": 1782613505000
+      },
+      "hasMore": false,
+      "log_pb": {
+        "impr_id": "202606280225056662A1E1102E9E9024C9"
+      },
+      "playList": [
+        {
+          "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/okxwA1lABchiaislFRAAb5E9xICAZ4NRLlAEv~tplv-tiktokx-origin.image?dr=9636&x-expires=1782633600&x-signature=HPlMD20tn7XEEkrHfiGJ5NtaBdI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+          "creator": {
+            "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/4aff69cc030f7b96781bbde1926f6e25~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=82d7a833&x-expires=1782784800&x-signature=UwZ1LG4zc3LqNXsMke5rmvNyWXg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+            "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/4aff69cc030f7b96781bbde1926f6e25~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=02d74ef7&x-expires=1782784800&x-signature=xYFP3e1YFz9%2Bj1tD1WUpNNO1Kuk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+            "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/4aff69cc030f7b96781bbde1926f6e25~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=b59025bd&x-expires=1782784800&x-signature=2cDfi21nvoxho6AaP%2FPtQUVkxM4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+            "ftc": false,
+            "id": "7536515338323592223",
+            "isADVirtual": false,
+            "nickname": "AnimeVerse",
+            "openFavorite": false,
+            "privateAccount": true,
+            "relation": 0,
+            "secUid": "MS4wLjABAAAArobQaRlBg_0wrbezatzcVQhTaBVaU4HYqZj_5n41F5YPRem7qWsAGJs25zdDXvDn",
+            "secret": true,
+            "shortDramaCreator": {},
+            "signature": "High stakes drama\ud83d\udc96Epic adventure\u2728 Collabs & inquiries: 909works.info@gmail.com",
+            "uniqueId": "aidramalabs_anime2",
+            "verified": false
+          },
+          "id": "7543930762567895838",
+          "mixId": "7543930762567895838",
+          "mixName": "The Erased Seven",
+          "name": "The Erased Seven",
+          "videoCount": 14
+        },
+        {
+          "creator": {
+            "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/4aff69cc030f7b96781bbde1926f6e25~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=82d7a833&x-expires=1782784800&x-signature=UwZ1LG4zc3LqNXsMke5rmvNyWXg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+            "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/4aff69cc030f7b96781bbde1926f6e25~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=02d74ef7&x-expires=1782784800&x-signature=xYFP3e1YFz9%2Bj1tD1WUpNNO1Kuk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+            "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/4aff69cc030f7b96781bbde1926f6e25~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=b59025bd&x-expires=1782784800&x-signature=2cDfi21nvoxho6AaP%2FPtQUVkxM4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+            "ftc": false,
+            "id": "7536515338323592223",
+            "isADVirtual": false,
+            "nickname": "AnimeVerse",
+            "openFavorite": false,
+            "privateAccount": true,
+            "relation": 0,
+            "secUid": "MS4wLjABAAAArobQaRlBg_0wrbezatzcVQhTaBVaU4HYqZj_5n41F5YPRem7qWsAGJs25zdDXvDn",
+            "secret": true,
+            "shortDramaCreator": {},
+            "signature": "High stakes drama\ud83d\udc96Epic adventure\u2728 Collabs & inquiries: 909works.info@gmail.com",
+            "uniqueId": "aidramalabs_anime2",
+            "verified": false
+          },
+          "id": "7542907212058938142",
+          "mixId": "7542907212058938142",
+          "mixName": "The God Protocol",
+          "name": "The God Protocol",
+          "videoCount": 0
+        }
+      ],
+      "statusCode": 0,
+      "status_code": 0,
+      "status_msg": ""
+    }
+  },
+  "post_list_api": {
+    "status": 200,
+    "raw": ""
+  }
+}
