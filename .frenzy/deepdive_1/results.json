@@ -1,0 +1,416 @@
+[
+  {
+    "username": "kallmekris",
+    "display_name": "KallMeKris",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Canada",
+    "founded_year": null,
+    "team_size_est": "1 (solo, with brand management via UTA)",
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo self-produced short-form comedy skits and character-driven serialized drama; all written and performed by Kris Collins. Shoots from home and local sets. No production house.",
+    "revenue_model": "Multi-stream: TikTok sponsored content, YouTube AdSense (13M subscribers / 3.7B views), brand deals (Amazon, Pantene, Red Bull, Lionsgate, Google Pixel), merchandise via Otto By Kris clothing brand, SourBoys candy company (with partner Caleb Phelps/oompaville), film production and distribution (directorial debut House on Eden acquired by RLJE Films/Shudder in 2025).",
+    "monetization_notes": "Forbes listed her as #5 highest-earning TikToker in 2021 at $4.75M. Net worth estimated $2M-$6M across sources. Signed with UTA talent agency. Clothing brand 'Otto By Kris' launched 2023. Real name: Kristina Lee Halliwell Collins, born July 1, 1996, Abbotsford, BC.",
+    "notable_series": [
+      {"title": "What I Imagine It's Like", "note": "Flagship recurring-character universe with Janet, Riley, Marie, Nona, Chad, Katrina and others; ongoing multi-season dramatic/comedic storylines with cliffhangers"},
+      {"title": "NonstopPsyop / SourBoys", "note": "Collab channel with partner Caleb Phelps (oompaville)"}
+    ],
+    "links": {
+      "website": "https://ottobykris.com",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/KallMeKris",
+      "other_socials": [
+        "https://www.youtube.com/@kallmekris",
+        "https://www.tiktok.com/@kallmekris"
+      ],
+      "news": [
+        "https://www.hollywoodreporter.com/business/digital/tiktok-kris-collins-uta-1235074981/"
+      ]
+    },
+    "summary": "Solo Canadian creator (real name Kristina Collins) who built 50.4M TikTok followers on scripted character comedy. Now diversified into clothing (Otto By Kris), candy (SourBoys), and feature film directing. Represented by UTA. Highest-earning Canadian TikToker; no production company — pure individual-creator business.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/KallMeKris",
+      "https://www.hollywoodreporter.com/business/digital/tiktok-kris-collins-uta-1235074981/",
+      "https://www.networthspot.com/kallmekris/net-worth/"
+    ]
+  },
+  {
+    "username": "cinecajubr",
+    "display_name": "CineCajuBR",
+    "entity_type": "platform_app",
+    "parent_company": "Byhype LTDA",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Brazil",
+    "founded_year": 2024,
+    "team_size_est": "unknown (small Brazilian startup)",
+    "num_creators_est": "unknown (in-house production team + contracted Brazilian actors)",
+    "is_ai_generated": "no",
+    "production_model": "Original Brazilian short-form vertical drama production. Writes, casts, and shoots original content with Brazilian actors in vertical/9:16 format. Each series has multi-episode arcs. TikTok account @cinecajubr is the promotional arm of the CineCaju streaming app. Series include football, romance, and family drama themes targeting Brazilian mobile users.",
+    "revenue_model": "App subscription model (CineCaju streaming app on iOS and Google Play). TikTok account drives installs. Contact/support details: sac@cinecajutv.com, WhatsApp +55 11 96965-7094.",
+    "monetization_notes": "Byhype LTDA registered at Av. Roque Petroni Junior 850 Conj 42/43 Jardim das Acacias, São Paulo - SP 04707-000, Brazil. App has 100K+ installs on Google Play. App ID: com.cinecaju.app. App Store ID: 6480432254. Founder details not publicly disclosed. Company appears to be an early-stage Brazilian micro-drama startup.",
+    "notable_series": [
+      {"title": "Trocados FC", "note": "Football-themed vertical drama, 46M+ views, ranked #1 on TikTok Brazil vertical novel ranking, multi-season"},
+      {"title": "Me casando por um contrato", "note": "Billionaire-heiress marriage contract drama"},
+      {"title": "Expresso Amor", "note": "Café-set romance series"},
+      {"title": "Minhas versões de Amor", "note": "Rio-set romantic adventure, 2+ seasons"}
+    ],
+    "links": {
+      "website": "https://www.cinecaju.com",
+      "app_store": "https://apps.apple.com/us/app/cinecaju-curtas-drama/id6480432254",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@cinecajubr",
+        "https://www.instagram.com/cinecajubr/"
+      ],
+      "news": [
+        "https://play.google.com/store/apps/details?id=com.cinecaju.app&hl=en"
+      ]
+    },
+    "summary": "Brazilian micro-drama startup (Byhype LTDA, São Paulo) producing original Portuguese-language vertical series. TikTok @cinecajubr is the promotional channel for their CineCaju app. Pioneer of Brazilian micro-drama format; 'Trocados FC' (football drama) hit 46M+ views and ranked #1 on TikTok Brazil's vertical novel chart. Founder identity not publicly disclosed.",
+    "confidence": "medium",
+    "sources": [
+      "https://play.google.com/store/apps/details?id=com.cinecaju.app&hl=en",
+      "https://mwm.ai/apps/cinecaju-curtas-drama/6480432254",
+      "https://www.appbrain.com/dev/Byhype+LTDA/"
+    ]
+  },
+  {
+    "username": "melolodramagratis",
+    "display_name": "Melolo Drama Gratis",
+    "entity_type": "platform_app",
+    "parent_company": "Poligon PTE. LTD. (ByteDance subsidiary)",
+    "ownership": "subsidiary",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Singapore (ByteDance HQ: Beijing, China)",
+    "founded_year": 2024,
+    "team_size_est": "unknown (ByteDance scale)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Content aggregator: licenses and dubs Chinese micro-dramas (and some Korean/Thai content) into Indonesian and other SE Asian languages. The TikTok account @melolodramagratis is the Indonesian-market promotional account for the Melolo app, posting clips of dubbed Chinese short dramas to drive app downloads.",
+    "revenue_model": "Freemium with tiered subscriptions: weekly (IDR equivalent of ~$10.90), monthly (~$22.90), quarterly (~$58.90), annual (~$157.90). Indonesian market also uses a gamified coin/reward system — users earn gold coins by watching content, redeemable to DANA or OVO digital wallets (small amounts). Ad-free experience for premium subscribers.",
+    "monetization_notes": "Melolo launched November 2024 as ByteDance's first international micro-drama platform, operated by Poligon PTE. LTD. (Singapore). Over 1 million downloads within first 3 months, 4.9 stars / 85K App Store ratings. ByteDance leverages TikTok's algorithm expertise for content personalization. Primary markets: Indonesia, Philippines, with expansion to North America planned. Website: melolo.org.",
+    "notable_series": [
+      {"title": "Pernikahan Romantis", "note": "Romantic marriage drama, Indonesian-dubbed Chinese production"},
+      {"title": "(Various dubbed Chinese titles)", "note": "Revenge/reborn, CEO/billionaire, Cinderella, time-travel tropes; all free Chinese short dramas dubbed in Indonesian"}
+    ],
+    "links": {
+      "website": "https://melolo.org",
+      "app_store": "https://apps.apple.com/id/app/melolo-short-movie-tv/id6737513497",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@melolodramagratis"
+      ],
+      "news": [
+        "https://kr-asia.com/bytedance-takes-short-dramas-global-with-melolo-launch",
+        "https://technode.com/2025/01/07/bytedance-to-expand-its-micro-drama-business-with-launch-of-melolo-app/",
+        "https://www.scmp.com/tech/big-tech/article/3293769/bytedances-latest-export-after-tiktok-gripping-chinese-short-dramas"
+      ]
+    },
+    "summary": "ByteDance's entry into international micro-drama, operated via Singapore subsidiary Poligon PTE. LTD. TikTok account @melolodramagratis targets Indonesian speakers with free Chinese short dramas dubbed in Bahasa Indonesia. Launched November 2024, 1M+ downloads in 3 months. ByteDance's strategic bet to replicate TikTok's SE Asian dominance in the short-drama category.",
+    "confidence": "high",
+    "sources": [
+      "https://kr-asia.com/bytedance-takes-short-dramas-global-with-melolo-launch",
+      "https://technode.com/2025/01/07/bytedance-to-expand-its-micro-drama-business-with-launch-of-melolo-app/",
+      "https://apps.apple.com/id/app/melolo-short-movie-tv/id6737513497",
+      "https://news.rakyatmediapers.co.id/melolo-dari-negara-mana-mengenal-tren-aplikasi-drama-pendek-global"
+    ]
+  },
+  {
+    "username": "dhar.mann",
+    "display_name": "Dhar Mann",
+    "entity_type": "studio",
+    "parent_company": null,
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA",
+    "founded_year": 2018,
+    "team_size_est": "~200 full-time employees + ~2,000 actors annually",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Full in-house scripted production studio. 125,000 sq ft facility in Burbank, California with 3 permanent stages housing school, restaurant, hospital, courtroom, airplane and other standing sets. 8 crews shoot simultaneously on 30-day cycles. Releases 5 scripted 25-minute episodes per week. Also operates '5th Quarter Agency', a creator-services division helping top YouTubers monetize content libraries.",
+    "revenue_model": "Primary: YouTube AdSense across 136M+ combined social followers. Secondary: brand integrations within episodes, merchandise. Expanding: 40-title deal with Fox Entertainment / Holywater (MyDrama platform), Jan 2026 — Mann retains content ownership, first-window on MyDrama, then posts to YouTube for ad revenue. Also operates LiveGlam cosmetics subscription company.",
+    "monetization_notes": "Real name: Dharminder Mann, born May 29, 1984. Founded 2018. Forbes Top Creators #2 consecutive years: $45M (2024), $50M (2025), $65M (2026 est.). Past legal issues: 2013 real estate fraud conviction, later expunged. CEO Sean Atkins heads studio operations. Erin McFarlane appointed head of vertical content for Fox/Holywater initiative. Combined social following 136M+ (July 2025).",
+    "notable_series": [
+      {"title": "Believe In Yourself", "note": "Flagship moral drama franchise on YouTube; viral feel-good/cautionary tales with plot reversals targeting younger audiences"},
+      {"title": "Fox/Holywater slate (40 titles)", "note": "Vertical video micro-dramas debuting on MyDrama app, first announced Jan 2026; represents Dhar Mann Studios' largest partnership"}
+    ],
+    "links": {
+      "website": "https://www.dharmann.com",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Dhar_Mann",
+      "other_socials": [
+        "https://www.tiktok.com/@dhar.mann",
+        "https://www.youtube.com/@DharMann"
+      ],
+      "news": [
+        "https://www.hollywoodreporter.com/tv/tv-news/dhar-mann-microdramas-deal-fox-holywater-1236478483/",
+        "https://deadline.com/2026/01/fox-entertainment-dhar-mann-vertical-video-deal-1236697788/",
+        "https://www.hollywoodreporter.com/business/digital/dhar-mann-studios-hires-media-veterans-executives-1236233073/"
+      ]
+    },
+    "summary": "Dhar Mann Studios is the largest US-based scripted short-drama production studio by social reach (136M+ combined followers). Founded by entrepreneur Dharminder Mann in 2018 in Burbank, CA. ~200 staff, 8 simultaneous production crews. Forbes #2 creator ($65M est. 2026). Jan 2026 landmark 40-title deal with Fox Entertainment / Holywater (MyDrama). Moral drama formula ('Believe In Yourself') dominates US inspirational short-form space.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dhar_Mann",
+      "https://www.hollywoodreporter.com/tv/tv-news/dhar-mann-microdramas-deal-fox-holywater-1236478483/",
+      "https://variety.com/2026/tv/news/fox-entertainment-dhar-mann-studios-vertical-shows-holywater-1236639672/",
+      "https://leadiq.com/c/dhar-mann-studios/5e289a8c62be9f43ca9a9323"
+    ]
+  },
+  {
+    "username": "dramaboxshorts",
+    "display_name": "DramaBox Stream Drama Shorts",
+    "entity_type": "platform_app",
+    "parent_company": "Dianzhong Technology Co., Ltd. (Beijing) via StoryMatrix Pte. Ltd. (Singapore)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "$6.87M raised (PitchBook; investor: Bole Zongheng)",
+    "country_hq": "Singapore (ops) / Beijing (parent)",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Initially aggregated and translated Chinese duanju (short dramas) for international markets; later added original productions via US partnership with Purple Filter. TikTok @dramaboxshorts is the global flagship promotional account posting clips across all genres to drive downloads. Content spans romance, revenge, CEO/billionaire, werewolf/supernatural tropes dubbed/subtitled for SEA, Latin America, US, and European markets.",
+    "revenue_model": "Freemium: some episodes free, later episodes require in-app purchases (per-episode unlocks) or subscription. Additional programmatic advertising via The Trade Desk partnership. Revenue: $8M (2023) → $323M revenue / $10M net profit (2024) → $120M Q1 2025 alone. Only major Western-facing vertical drama platform operating at scale profitably.",
+    "monetization_notes": "DramaBox launched April 2023. Operated by StoryMatrix Pte. Ltd. (Singapore, founded Jan 2022). Parent: Beijing Dianzhong Technology. Not publicly listed — only $6.87M disclosed funding. Selected for Walt Disney Company Accelerator July 2025. Purple Filter partnership (US) for original content 2024. 50M downloads (March 2025), 100M+ downloads (August 2025), 44M monthly active users (H1 2025 avg). Also operates in Brazil and Latin America.",
+    "notable_series": [
+      {"title": "Divorced at the Wedding Day", "note": "Notable flagship series cited in Wikipedia article"},
+      {"title": "Multi-genre catalog", "note": "Romance, CEO/billionaire, werewolf, mafia, campus love, time-travel/reborn — predominantly Chinese-produced, dubbed/subtitled into EN/ID/TH/TL/VI/PT"}
+    ],
+    "links": {
+      "website": "https://www.dramaboxapp.com",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/DramaBox",
+      "other_socials": [
+        "https://www.tiktok.com/@dramaboxshorts"
+      ],
+      "news": [
+        "https://variety.com/2025/tv/news/whos-who-in-microdramas-1236560775/",
+        "https://news.designrush.com/trade-desk-dramabox-short-drama-ad-inventory",
+        "https://www.caixinglobal.com/2025-08-29/chinese-micro-drama-apps-expand-overseas-but-fierce-competition-hits-profits-102356501.html"
+      ]
+    },
+    "summary": "DramaBox (TikTok: @dramaboxshorts, 13.3M followers) is the global promotional arm of the DramaBox app, operated by Singapore's StoryMatrix Pte. Ltd., a subsidiary of Beijing's Dianzhong Technology. The only major vertical drama platform profitable at scale ($323M revenue, $10M net profit in 2024). Disney Accelerator 2025 selectee. Targets SEA, Latin America, and US with dubbed Chinese short dramas plus growing original content.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DramaBox",
+      "https://pitchbook.com/profiles/company/453355-48",
+      "https://variety.com/2025/tv/news/whos-who-in-microdramas-1236560775/",
+      "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/"
+    ]
+  },
+  {
+    "username": "tvglobo",
+    "display_name": "TV Globo",
+    "entity_type": "broadcaster",
+    "parent_company": "Grupo Globo",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Brazil (Rio de Janeiro)",
+    "founded_year": 1965,
+    "team_size_est": "unknown (Grupo Globo employs thousands across its media portfolio)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Traditional broadcast TV production studio now expanding into vertical micro-drama. First vertical novela 'Tudo por uma Segunda Chance' produced in-house: 9:16 format, 50 episodes of 2-3 minutes each, language adapted for mobile consumption, cliffhanger endings. Released 10 episodes per week (Tuesdays). TikTok account @tvglobo (13.2M followers, 1.4B likes) serves as primary distribution channel for vertical content alongside Instagram, Facebook, YouTube, and Globoplay.",
+    "revenue_model": "Primarily: broadcast TV advertising (dominant position in Brazil). Subscription streaming via Globoplay. Vertical novela monetized via TikTok organic reach/brand value + Globoplay subscription upsell (chapters available on Globoplay from Dec 12, 2025 onward). No direct app paywall — TikTok distribution is free-to-view. Grupo Globo 2024-2025 revenue: R$18.2B, net profit R$1.49B.",
+    "monetization_notes": "Grupo Globo (private, Marinho family-owned since 1925; run by Roberto Irineu, João Roberto, and José Roberto Marinho). Largest media group in Latin America, second-largest commercial TV network by annual revenue globally (after ABC). Marinho family fortune exceeds R$50B. Globo entered vertical drama after studying the microdrama format globally. Author Rodrigo Lassane wrote the first vertical novela.",
+    "notable_series": [
+      {"title": "Tudo por uma Segunda Chance", "note": "Brazil's first major broadcast-network vertical novela; debuted Nov 25, 2025; 1M views in 24h, 24M views first week; 50 episodes × 2-3 min; TikTok + Globoplay distribution"},
+      {"title": "Cinderela e o Segredo do Pobre Milionário", "note": "Second vertical novela in development as of late 2025"}
+    ],
+    "links": {
+      "website": "https://redeglobo.globo.com",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Grupo_Globo",
+      "other_socials": [
+        "https://www.tiktok.com/@tvglobo",
+        "https://www.instagram.com/tvglobo/"
+      ],
+      "news": [
+        "https://telaviva.com.br/01/12/2025/primeira-novela-vertical-da-globo-entrega-bons-resultados-e-abre-caminho-promissor-para-futuros-projetos/",
+        "https://www.mixvale.com.br/2025/11/27/globo-lanca-primeira-novela-vertical-e-registra-1-milhao-de-views-em-24-horas-tudo-por-uma-segunda-chance/"
+      ]
+    },
+    "summary": "TV Globo (TikTok @tvglobo, 13.2M followers) is the flagship channel of Grupo Globo, Latin America's largest media conglomerate (privately held by the Marinho family, R$18.2B revenue 2024-2025). A traditional telenovela giant experimenting with vertical micro-drama: its first vertical novela 'Tudo por uma Segunda Chance' (Nov 2025) hit 1M TikTok views in 24 hours. Monetizes via broadcast advertising + Globoplay streaming subscriptions, not app paywalls.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grupo_Globo",
+      "https://telaviva.com.br/01/12/2025/primeira-novela-vertical-da-globo-entrega-bons-resultados-e-abre-caminho-promissor-para-futuros-projetos/",
+      "https://en.agendadopoder.com.br/globo-lucra-r-149-bi-em-2025-e-consolida-familia-marinho-entre-bilionarios/"
+    ]
+  },
+  {
+    "username": "reelshortapp",
+    "display_name": "ReelShort",
+    "entity_type": "platform_app",
+    "parent_company": "Crazy Maple Studio (backed by COL Group Co., Ltd.)",
+    "ownership": "subsidiary",
+    "stock_ticker": "300364.SZ (COL Group Co., Ltd. — Shenzhen Stock Exchange)",
+    "funding": "Backed by COL Group (large minority stake ~49%); no disclosed external VC funding",
+    "country_hq": "USA (Sunnyvale, California)",
+    "founded_year": 2022,
+    "team_size_est": "201–500 (Crazy Maple Studio, per LinkedIn)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Platform aggregating and producing short-form vertical dramas (duanju). Crazy Maple Studio (Sunnyvale) produces English-language content with LA/Hollywood-based cast and crew; also translates/dubs Chinese micro-dramas. TikTok @reelshortapp is promotional arm posting cliffhanger clips to drive app downloads. Offices in Silicon Valley, LA, Canada, Mexico, Philippines, Beijing, and Shenzhen.",
+    "revenue_model": "Freemium with per-episode paywalls (TVOD-style micro-transactions): first episodes free, subsequent episodes locked behind small payments or subscription. Revenue: $400M (2024 full year) despite losses due to heavy marketing spend; $130M Q1 2025 alone (24% of global short-drama market). 370M+ total downloads by 2025.",
+    "monetization_notes": "ReelShort launched August 2022 by CEO Joey Jia (Ji Yi), who previously led COL Group's overseas division. COL Group (300364.SZ) holds ~49% stake in Crazy Maple Studio; COL Group's own revenue is smaller than Crazy Maple's (Crazy Maple H1 2025: 2.76B CNY vs COL Group 556M CNY). Named TIME 100 Most Influential Companies 2024. Globe Telecom (Philippines) and AIS (Thailand) carrier partnerships. App downloaded 30M+ times as of early 2024. Loss-making due to content amortization and UA costs despite $400M revenue.",
+    "notable_series": [
+      {"title": "True Luna", "note": "Werewolf/alpha romance; flagship series in supernatural romance category"},
+      {"title": "Fated to My Forbidden Alpha", "note": "Werewolf romance"},
+      {"title": "Never Divorce a Secret Billionaire Heiress", "note": "Billionaire romance"},
+      {"title": "The Double Life of My Billionaire Husband", "note": "Billionaire romance"},
+      {"title": "Move Aside! I'm the Final Boss", "note": "Starring Adam Daniel"}
+    ],
+    "links": {
+      "website": "https://reelshort.com",
+      "app_store": "https://apps.apple.com/us/app/reelshort-stream-drama-shorts/id1637933224",
+      "wikipedia": "https://en.wikipedia.org/wiki/ReelShort",
+      "other_socials": [
+        "https://www.tiktok.com/@reelshortapp",
+        "https://crazymaplestudios.com"
+      ],
+      "news": [
+        "https://time.com/6979994/crazy-maple-studio/",
+        "https://www.hollywoodreporter.com/business/business-news/reelshort-verticals-hollywood-shoots-employed-1236263030/",
+        "https://www.yicaiglobal.com/news/chinese-micro-dramas-overseas-revenue-triples-in-first-eight-months"
+      ]
+    },
+    "summary": "ReelShort (TikTok @reelshortapp, 10.5M followers) is the promotional account for the ReelShort app, operated by Crazy Maple Studio (Sunnyvale, CA), majority-backed by China's COL Group (Shenzhen: 300364.SZ). Market-leading short drama platform: $130M Q1 2025 revenue, 24% global market share. TIME 100 Influential Companies 2024. Known for werewolf/billionaire romance micro-dramas. Loss-making despite $400M 2024 revenue due to heavy UA spend.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ReelShort",
+      "https://time.com/6979994/crazy-maple-studio/",
+      "https://thebambooworks.com/soaped-up-by-its-u-s-success-col-group-sets-sail-for-hong-kong/",
+      "https://www.cnbc.com/quotes/300364-CN"
+    ]
+  },
+  {
+    "username": "brianna_mizura",
+    "display_name": "Brianna Mizura",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA",
+    "founded_year": null,
+    "team_size_est": "1 (solo, managed by Team Onward Agency)",
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator producing scripted POV drama series where she plays multiple characters per story. Releases episodes like a TV show with cliffhangers; top comments from audience can shape plot direction. Started TikTok September 2019. Also posts YouTube long-form compilations. Heritage: Irish, Italian, and Mexican.",
+    "revenue_model": "TikTok Creator Fund + brand integrations; YouTube AdSense (9.64M subscribers, 7.9B total views — primary income source); merchandise; brand deals and sponsorships brokered by Team Onward Agency. Net worth estimated ~$2.7M.",
+    "monetization_notes": "Real name: Brianna Marie Mizura. Born February 10, 1998 (age 28). Managed by Team Onward Agency. YouTube audience is substantially larger than TikTok in terms of watch time — 7.9B YouTube views vs TikTok clips. Signature format: multi-part POV series with interactive community participation. Dream: turn 'It Takes Two' into a real TV show.",
+    "notable_series": [
+      {"title": "POV: in a school where everyone's followers appear above their head", "note": "Breakout viral series; scripted high-school social status drama where follower count determines social hierarchy; interactive (audience votes shape plot)"},
+      {"title": "It Takes Two", "note": "Popular recurring series; Brianna's dream project for TV adaptation"},
+      {"title": "Con Women", "note": "Scripted drama series"},
+      {"title": "One of a Kind", "note": "Scripted drama series"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@brianna_mizura",
+        "https://www.youtube.com/channel/UC_oMKGSjJp838-WKqp0phiQ"
+      ],
+      "news": [
+        "https://www.thecityceleb.com/biography/celebrity/actress/brianna-mizura-biography-age-boyfriend-height-net-worth-parents-movies-tv-shows-youtube-tiktok/"
+      ]
+    },
+    "summary": "Solo US creator (Brianna Marie Mizura, b. Feb 10, 1998) who pioneered interactive POV serial drama on TikTok. 9.4M TikTok followers; massive YouTube crossover (9.64M subscribers, 7.9B views) is her primary income engine. Managed by Team Onward Agency. Community-driven plotting (viewers vote on story direction) distinguishes her format. No production company; entirely self-produced.",
+    "confidence": "high",
+    "sources": [
+      "https://thegenzstars.com/brianna-mizura/",
+      "https://www.thecityceleb.com/biography/celebrity/actress/brianna-mizura-biography-age-boyfriend-height-net-worth-parents-movies-tv-shows-youtube-tiktok/",
+      "https://beacons.ai/i/blog/brianna-mizura-bio"
+    ]
+  },
+  {
+    "username": "fesch6",
+    "display_name": "Fesch6 / Anime Girl",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Ukraine (displaced; relocated after Feb 2022 invasion)",
+    "founded_year": null,
+    "team_size_est": "1 (solo creator)",
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator producing anime cosplay/character transformation videos, ASMR content with large contact lenses, anime recommendations, manga unboxings, and personal vlogs. Each video is a mini dramatic vignette in character. No scripted series format — episodic vignettes with anime character embodiment. YouTube channels: 'Fesch6' and 'Queenfesch'. Started TikTok October 2017 (early adopter).",
+    "revenue_model": "Brand sponsorships (anime/manga-adjacent brands), TikTok Creator Fund, YouTube AdSense (Queenfesch/Fesch6 channels), merchandise. Specific deals not publicly disclosed. Real name not publicly confirmed — username 'fesch' is Austrian/German slang for 'attractive/cute', suggesting possible time in German-speaking Europe post-Ukraine displacement.",
+    "monetization_notes": "Born September 14, 1999, Ukraine (age 26 as of 2026). Real name not confirmed publicly. Posted viral video about leaving Ukraine during the 2022 Russian invasion (6M views). 9M TikTok followers, 391M likes. Friends with TikToker Aleksa Kuzmenko. Content is personal/expressive rather than scripted drama; classified as micro-drama adjacent due to anime character embodiment format.",
+    "notable_series": [
+      {"title": "Anime character transformation vignettes", "note": "Serialized anime character embodiments bringing hit anime show characters to life; ASMR-inflected; no formal series titles"},
+      {"title": "Ukraine war vlogs (2022)", "note": "Viral personal documentary series about leaving Ukraine; 6M views on departure video"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@fesch6",
+        "https://x.com/queenfesch6"
+      ],
+      "news": []
+    },
+    "summary": "Ukrainian solo creator (b. Sept 14, 1999; real name unconfirmed) who built 9M TikTok followers on anime character cosplay/ASMR content. Displaced from Ukraine in 2022 (viral 6M-view departure video). 'Fesch' is Austrian/German slang for 'attractive', suggesting German-speaking Europe relocation. Not a scripted drama creator in the traditional sense — her format is embodied anime vignettes and personal content. Revenue via brand deals and YouTube.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.famousbirthdays.com/people/fesch6.html",
+      "https://www.tiktok.com/@fesch6"
+    ]
+  },
+  {
+    "username": "thelondoncharles",
+    "display_name": "London Charles",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA",
+    "founded_year": null,
+    "team_size_est": "1 (solo creator; all characters performed solo with wigs/costumes)",
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator playing every character in serialized family drama series using different wigs and costumes. No external cast. Began September 2020 on TikTok. Series format: long-running episodic family sagas with recurring characters across multiple seasons and spin-off series. Known for 9+ seasons of 'The Jacksons' (60+ episodes in Season 1 alone).",
+    "revenue_model": "TikTok Creator Fund, brand deals and sponsorships, merchandise. Specific financial details not publicly disclosed. 8.6M TikTok followers, 278.3M likes.",
+    "monetization_notes": "Born May 6, 1993 in San Antonio, Texas (age 33 as of 2026). Legal name not publicly confirmed — 'London Charles' may be a stage name. Male creator (confirmed by pronoun usage in coverage). Earliest TikTok content (September 2020) featured sibling/mother comedy parody. Most viral skit: 19M+ views (mother finding something inappropriate). One of TikTok's longest-running serialized scripted series with spin-off franchise ('The Copelands', 'The Smiths' expanding 'The Jacksons' universe).",
+    "notable_series": [
+      {"title": "The Jacksons", "note": "Black family drama saga; Season 1 started July 22, 2020 with 60+ episodes; concluded May 24, 2021 (Season 1); 9+ seasons total; London plays all characters including Tammika, Savon, Brian, Kyrie and more"},
+      {"title": "The Copelands", "note": "Spin-off family drama series"},
+      {"title": "The Smiths", "note": "Spin-off family drama series"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@thelondoncharles"
+      ],
+      "news": [
+        "https://www.famousbirthdays.com/people/thelondoncharles.html"
+      ]
+    },
+    "summary": "Solo US creator (b. May 6, 1993, San Antonio TX; age 33) who built 8.6M TikTok followers by single-handedly playing every character in serialized Black family drama series ('The Jacksons', 'The Copelands', 'The Smiths') using wigs and costumes. One of TikTok's longest-running serialized series — The Jacksons ran 9+ seasons. Pure solo-creator model; no studio backing.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.famousbirthdays.com/people/thelondoncharles.html",
+      "https://thelondoncharles.fandom.com/wiki/Season_1_(The_Jacksons)"
+    ]
+  }
+]

@@ -1,0 +1,381 @@
+[
+  {
+    "username": "aianime.studio",
+    "display_name": "AI Anime Studio",
+    "entity_type": "platform_app",
+    "parent_company": null,
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "yes",
+    "production_model": "SaaS platform: users generate their own AI anime drama content via infinite-canvas workflow. Platform handles script, storyboard, image, and video generation steps.",
+    "revenue_model": "subscription_saas",
+    "monetization_notes": "Credit-based subscription tiers: Starter $6/mo (72k credits/yr), Standard $19/mo (240k credits/yr), Premium $59/mo (840k credits/yr). Credits consumed per task: text 7 credits, image 2, image-to-image 30, video 200. One-time credit packs also available. All tiers include commercial use rights. Built with ShipAny framework; no named founding team found publicly.",
+    "notable_series": [],
+    "links": {
+      "website": "https://www.animeaistudio.com/",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [],
+      "news": []
+    },
+    "summary": "animeaistudio.com markets itself as 'the world's first all-in-one AI anime drama creation platform based on infinite canvas.' It is a B2C SaaS tool targeting non-technical content creators who want to produce serialized AI anime dramas — handling script, storyboard, image, and video generation end-to-end. The TikTok account (@aianime.studio) promotes the platform. No parent company, founder, or HQ details are publicly disclosed; the site footer credits 'ShipAny' as the builder/framework.",
+    "confidence": "low",
+    "sources": [
+      "https://www.animeaistudio.com/",
+      "https://www.animeaistudio.com/pricing"
+    ]
+  },
+  {
+    "username": "eepckopk",
+    "display_name": "Heir Against the Light",
+    "entity_type": "network_subaccount",
+    "parent_company": "Hongxing Media Co., Limited / Jiangxi Xiuyuan Qiusuo Network Technology Co., Ltd. (StardustTV)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "CN (Hong Kong registered)",
+    "founded_year": 2024,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "yes",
+    "production_model": "Clip aggregator/promoter account: posts serialized AI-generated Chinese-style anime drama clips on TikTok, directing viewers to the StardustTV app (search codes like '10091932') to watch full series. Multiple parallel TikTok handles use the same format for different series.",
+    "revenue_model": "traffic_to_app",
+    "monetization_notes": "TikTok account drives installs to StardustTV app. StardustTV monetizes via coin packages ($1.99-$29.99) and weekly/monthly subscriptions ($9.99-$29.99/wk). The eepckopk account itself appears to be an affiliate/brand creator account — may receive CPI bounties or operate as an official StardustTV sub-account. Series promoted include 'Heir Against the Light' (code 10091932), 'Dying, I Find Out I'm the Heir's Dream Girl' (10042513), 'The Antique Genius: Reborn for Revenge' (10048130).",
+    "notable_series": [
+      {"title": "Heir Against the Light", "note": "AI-generated Chinese anime drama; StardustTV code 10091932"},
+      {"title": "Dying, I Find Out I'm the Heir's Dream Girl", "note": "StardustTV code 10042513"},
+      {"title": "The Antique Genius: Reborn for Revenge", "note": "StardustTV code 10048130"},
+      {"title": "Fake Boyfriend: The Secret Heir Revealed", "note": "StardustTV promotional clip"},
+      {"title": "When Love Slips Through Time", "note": "StardustTV code 10048694"}
+    ],
+    "links": {
+      "website": "https://www.stardusttv.net/",
+      "app_store": "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.youtube.com/@StardustTVapp",
+        "https://www.instagram.com/stardusttvapp/"
+      ],
+      "news": [
+        "https://tracxn.com/d/companies/stardusttv/__dydI289Jgkj-jIjGwK_VDQHNS_ubnTe20-q2V00sNJ8"
+      ]
+    },
+    "summary": "The TikTok handle @eepckopk is named after its flagship promoted series 'Heir Against the Light.' It posts 1-2 minute clips of AI-generated Chinese-style anime dramas, each clip ending with a call-to-action to download StardustTV and enter a search code for the full series. The parent app (StardustTV) is operated by Hongxing Media Co., Limited, with parent Jiangxi Xiuyuan Qiusuo Network Technology Co., Ltd. / Shanhai Xingchen group, based in Jiangxi/Hong Kong. The app launched July 2024, has 73K App Store ratings (4.7 stars) and 10M+ downloads. The eepckopk TikTok handle is likely one of many affiliate or brand-run accounts using the same traffic-to-app funnel.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@eepckopk/video/7518752755700256030",
+      "https://www.tiktok.com/@eepckopk/video/7505728630870248735",
+      "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "https://tracxn.com/d/companies/stardusttv/__dydI289Jgkj-jIjGwK_VDQHNS_ubnTe20-q2V00sNJ8",
+      "https://zhll.com/dir/2867.html"
+    ]
+  },
+  {
+    "username": "aisavvy",
+    "display_name": "AI Savvy",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator producing AI-tools tutorial content in English. Videos demonstrate complete AI drama creation pipelines (scripting, character generation, video stitching). SkyReels is a primary tool featured. Content is educator-style screen-capture + voiceover, not AI-generated drama itself.",
+    "revenue_model": "creator_monetization",
+    "monetization_notes": "Likely earns via TikTok Creator Fund/LIVE gifts, sponsorships from AI tool companies (SkyReels etc.), newsletter, and affiliate links. No confirmed brand deals publicly documented. Instagram cross-post strategy (61K followers @theaisavvy). Newsletter mentioned in video CTAs.",
+    "notable_series": [
+      {"title": "SkyReels AI Drama Creation Tutorials", "note": "Tutorial series showing end-to-end AI drama production using SkyReels platform"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.instagram.com/theaisavvy/",
+        "https://www.tiktok.com/@aisavvy"
+      ],
+      "news": [
+        "https://creators.feedspot.com/ai_tiktok_influencers/"
+      ]
+    },
+    "summary": "Victor C (@aisavvy) is a solo English-language TikTok creator with ~129.5K TikTok followers and 61K Instagram followers. He produces educational content teaching creators how to make AI drama series using platforms like SkyReels — covering scripting, character generation, video editing, and publishing full episode pipelines. He sits adjacent to the AI anime drama production niche as an educator/evangelist rather than a series producer himself. His content positions SkyReels as the leading dedicated AI drama creation tool.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@aisavvy/video/7529878264517594424",
+      "https://www.tiktok.com/@aisavvy",
+      "https://www.instagram.com/theaisavvy/",
+      "https://creators.feedspot.com/ai_tiktok_influencers/"
+    ]
+  },
+  {
+    "username": "aicontent700",
+    "display_name": "aicontent700",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "PK (inferred from bio 'I love Pakistan')",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": null,
+    "is_ai_generated": "unknown",
+    "production_model": "unknown",
+    "revenue_model": "unknown",
+    "monetization_notes": "TokPortal estimates ~$23/month ad/rental value. 131 followers, 84 videos, 7.95% engagement rate. Bio states 'I love Pakistan.' Content niche listed as 'Other' — not clearly an AI drama account. May have been included in the input list due to a false-positive analytics scrape for AI-adjacent content.",
+    "notable_series": [],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [],
+      "news": [
+        "https://www.tokportal.com/tool/tiktok-profile-analytics-checker/aicontent700"
+      ]
+    },
+    "summary": "This account has only 131 followers and its TikTok bio says 'I love Pakistan.' TokPortal classifies the content niche as 'Other.' No AI drama content or connection to the AI anime drama niche is confirmed from public web sources. It is very likely a false positive in the dataset — a micro-account that appeared in an analytics scrape for AI-adjacent content but is not meaningfully part of the niche.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tokportal.com/tool/tiktok-profile-analytics-checker/aicontent700"
+    ]
+  },
+  {
+    "username": "ai.for.real.life",
+    "display_name": "AI for Real Life",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": null,
+    "is_ai_generated": "partial",
+    "production_model": "Solo creator producing AI influencer and AI cartoon tutorial content. Videos use ChatGPT for scripting/image prompts, MidJourney/Leonardo AI for image generation, ElevenLabs for voice, HeyGen/Kling/Hedra for animation/lip-sync. Content teaches viewers to build their own AI influencers — the creator's own videos feature AI-generated visuals.",
+    "revenue_model": "creator_monetization",
+    "monetization_notes": "Drives viewers to a newsletter (link in bio). Monetization likely via newsletter, tool affiliate programs (HeyGen, ElevenLabs, MidJourney etc.), TikTok Creator rewards. Encourages 'Comment I want it' CTA for newsletter funnel. Overlaps with Pixar/ChatGPT AI cartoon viral trend.",
+    "notable_series": [
+      {"title": "AI Influencer Creation Tutorial (5-step series)", "note": "Explains ChatGPT prompt → MidJourney image → ElevenLabs voice → HeyGen animation → Captions B-roll pipeline for building AI influencers from scratch"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@ai.for.real.life"
+      ],
+      "news": []
+    },
+    "summary": "The @ai.for.real.life account is a solo English-language creator focused on teaching audiences how to build AI content creators (AI influencers, AI cartoons) using free and low-cost tools. The creator's 5-step pipeline — ChatGPT prompt → image gen (MidJourney/Leonardo) → voice (ElevenLabs) → animation (HeyGen/Kling/Hedra) → B-roll (Captions app) — is directly adjacent to the AI anime drama production niche. The account overlaps with the Pixar-style AI animation trend. Business model is newsletter + affiliate. Company identity of the creator is not public.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@ai.for.real.life/video/7504062601941536046"
+    ]
+  },
+  {
+    "username": "dramabox.3",
+    "display_name": "DramaBox",
+    "entity_type": "network_subaccount",
+    "parent_company": "Dianzhong Technology Co., Ltd. (Beijing) / StoryMatrix Pte. Ltd. (Singapore)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "Seeking $100M at $500M valuation (Jan 2026, Business Insider); Later Stage VC from Thingmedia (Dec 2025)",
+    "country_hq": "SG (Singapore operations) / CN (Beijing parent)",
+    "founded_year": 2022,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "no",
+    "production_model": "Primarily translated Chinese short dramas (duanju) for international markets, plus 60+ US originals annually produced from Los Angeles studio. Catalog of 2,000+ titles as of late 2024. Multi-account TikTok strategy: numerous numbered sub-accounts (dramabox.1, dramabox.2, dramabox.3 etc.) saturate TikTok feeds with series clips, each directing viewers to the DramaBox app.",
+    "revenue_model": "subscriptions_and_coins",
+    "monetization_notes": "In-app purchases and subscriptions. 2024 revenue $323M with $10M net profit — only major Western-facing short drama platform openly profitable at scale. 90M+ registered users, 44M MAU in H1 2025, 100M+ downloads. Selected for Disney Accelerator program July 2025. Partners include U.S. production company Purple Filter.",
+    "notable_series": [],
+    "links": {
+      "website": "https://www.dramabox.com/",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/DramaBox",
+      "other_socials": [
+        "https://www.tiktok.com/@dramabox_us"
+      ],
+      "news": [
+        "https://www.barchart.com/story/news/33825055/dramabox-selected-for-disneys-2025-accelerator-program-one-of-only-four-pioneering-companies-selected",
+        "https://eu.36kr.com/en/p/3507374120982661",
+        "https://www.facebook.com/businessinsider/posts/dramabox-a-top-micro-drama-app-is-looking-to-raise-fresh-funding-as-the-short-vi/1248499657148316/"
+      ]
+    },
+    "summary": "dramabox.3 is one of multiple numbered TikTok sub-accounts used by DramaBox as part of a content saturation strategy. DramaBox itself is the second-largest short drama app globally, operated by Singapore-based StoryMatrix (subsidiary of Beijing's Dianzhong Technology, founded by Chen Ruiqing in 2022). Revenue was $323M in 2024 with $10M net profit, making it the only major profitable Western-facing short drama platform. It was selected for Disney's 2025 Accelerator program and is seeking $100M in fresh funding at a $500M valuation in 2026.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DramaBox",
+      "https://tracxn.com/d/companies/dramabox/__xCxO4-GWG2Kx0oQ_eEe2Lok-CeUhUUseDCE-_Qdf35w",
+      "https://www.barchart.com/story/news/33825055/dramabox-selected-for-disneys-2025-accelerator-program-one-of-only-four-pioneering-companies-selected",
+      "https://www.facebook.com/businessinsider/posts/dramabox-a-top-micro-drama-app-is-looking-to-raise-fresh-funding-as-the-short-vi/1248499657148316/",
+      "https://eu.36kr.com/en/p/3507374120982661"
+    ]
+  },
+  {
+    "username": "shortmaxapp_official",
+    "display_name": "ShortMax Official",
+    "entity_type": "platform_app",
+    "parent_company": "Jiaxing Jiuzhou Culture Media Co., Ltd. (Jiaxing, Zhejiang, China) / SHORTTV LIMITED",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown (no public funding rounds confirmed)",
+    "country_hq": "CN (Jiaxing, Zhejiang)",
+    "founded_year": 2023,
+    "team_size_est": "1000+",
+    "num_creators_est": "300+ production studios in network",
+    "is_ai_generated": "no",
+    "production_model": "Combined translation + self-production. Adapts popular Chinese domestic dramas into multi-language versions and produces region-specific original content. Infrastructure spans Shanghai, Hangzhou, Jiaxing, and Chongqing. Collaborates with 10+ screenwriting firms and 300+ production studios. Also supplies content to TikTok Minis and TikTok's own PineDrama app.",
+    "revenue_model": "subscriptions_and_coins",
+    "monetization_notes": "Coin-based system + subscriptions. 3,888% YoY revenue growth 2023-2024. ~$7.2M monthly revenue (May 2025 tracking, 279% MoM growth at that point). 90M+ registered users, 200M+ downloads, available in 200+ countries. Top markets: Indonesia, Thailand, Philippines. TikTok main account @shortmaxapp has 4.6M followers; @shortmaxapp_official is a separate handle posting series-specific clips.",
+    "notable_series": [],
+    "links": {
+      "website": "https://www.shorttv.live/",
+      "app_store": "https://apps.apple.com/us/app/shortmax-watch-dramas-show/id6464002625",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@shortmaxapp_official",
+        "https://www.tiktok.com/@shortmaxapp_tv",
+        "https://www.tiktok.com/@shortmaxapp_en",
+        "https://www.youtube.com/channel/UC1agiDBwuxrjoMNrwDOfNdA"
+      ],
+      "news": [
+        "http://zhejiang.chinadaily.com.cn/jiaxing/2025-11/03/c_1137850.htm",
+        "https://variety.com/2025/tv/news/whos-who-in-microdramas-1236560775/"
+      ]
+    },
+    "summary": "ShortMax (@shortmaxapp_official) is the official TikTok account for the ShortMax short drama platform, operated by Jiaxing Jiuzhou Culture Media / SHORTTV LIMITED. Founded in 2023 by Wang Jiacheng (CEO: Liu Jin Long), it posted the fastest YoY revenue growth of any major short drama app in 2024 (3,888%). The platform reaches 200+ countries with 90M+ users and 200M+ downloads. It supplies content to TikTok Minis and PineDrama. This account is specifically the 'official' handle among several @shortmaxapp_* accounts used for episode clip promotion.",
+    "confidence": "high",
+    "sources": [
+      "https://tracxn.com/d/companies/shortmax/__upBpRaK0A2KhB5daV5es0KisTrTWEqRn4kCjhWjM2cE",
+      "https://apps.apple.com/us/app/shortmax-watch-dramas-show/id6464002625",
+      "http://zhejiang.chinadaily.com.cn/jiaxing/2025-11/03/c_1137850.htm",
+      "https://variety.com/2025/tv/news/whos-who-in-microdramas-1236560775/",
+      "https://www.tiktok.com/@shortmaxapp_official"
+    ]
+  },
+  {
+    "username": "serealplusapp",
+    "display_name": "Sereal+",
+    "entity_type": "platform_app",
+    "parent_company": "COL Group Co., Ltd. (中文在线集团股份有限公司) via subsidiary COL Web Pte. Ltd.",
+    "ownership": "public",
+    "stock_ticker": "300364.SZ (Shenzhen Stock Exchange)",
+    "funding": "Public company (listed Jan 21, 2015 on Shenzhen ChiNext board)",
+    "country_hq": "CN (Beijing HQ, Singapore subsidiary)",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "COL Group produces and distributes short dramas globally through Sereal+. Content catalog includes Korean, Chinese, Japanese, Indonesian, Spanish, and English-language short dramas. COL Group also invests in AI-powered animation and AI-assisted content creation via LLMs. Sereal+ launched December 2023 as COL's international short drama platform.",
+    "revenue_model": "freemium_subscriptions_coins",
+    "monetization_notes": "Freemium model: free access to basic library, paid coin packages and premium subscription for full content. Coin packages and weekly/monthly VIP tiers. 1M+ App Store downloads, 4.5/5 rating (28.2K ratings). COL Group's broader portfolio includes 5.6M digital works from 4.5M+ online authors. Other COL apps: ReelShort (via Crazy Maple Studio partial ownership), UniReel (COL Japan), FlareFlow (170+ countries).",
+    "notable_series": [],
+    "links": {
+      "website": "https://www.sereal.com/",
+      "app_store": "https://apps.apple.com/us/app/sereal-short-drama-tv-series/id6473688138",
+      "wikipedia": "https://en.wikipedia.org/wiki/COL_Group",
+      "other_socials": [
+        "https://www.tiktok.com/@serealofficial",
+        "https://www.instagram.com/serealplus/"
+      ],
+      "news": [
+        "https://www.bloomberg.com/quote/300364:CH",
+        "https://finance.yahoo.com/quote/300364.SZ/"
+      ]
+    },
+    "summary": "Sereal+ (@serealplusapp on TikTok) is the international short drama streaming app of COL Group Co., Ltd. — a major Chinese digital content company publicly listed on the Shenzhen Stock Exchange (300364.SZ) since 2015. Founded at Tsinghua University in 2000, COL Group manages 5.6M digital works and runs multiple short drama platforms globally including ReelShort (via Crazy Maple Studio). Sereal+ launched December 2023 via subsidiary COL Web Pte. Ltd. (Singapore), targeting Southeast Asia with Indonesian, English, Korean, Japanese, and Spanish content. The TikTok handle @serealplusapp is an app-specific account in the broader Sereal+ presence (main: @serealofficial).",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/COL_Group",
+      "https://www.bloomberg.com/quote/300364:CH",
+      "https://apps.apple.com/us/app/sereal-short-drama-tv-series/id6473688138",
+      "https://mwm.ai/apps/sereal-short-drama-tv-series/6473688138",
+      "https://www.sereal.com/"
+    ]
+  },
+  {
+    "username": "starshort_japan",
+    "display_name": "StarShort Japan",
+    "entity_type": "network_subaccount",
+    "parent_company": "Smile Lives Limited (Hong Kong)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "HK (Rm A7 12/F Astoria Building, 34 Ashley Rd, Hong Kong)",
+    "founded_year": null,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "no",
+    "production_model": "StarShort is a short drama and movie streaming app operated by Smile Lives Limited (Hong Kong). @starshort_japan is the dedicated Japanese-language TikTok account posting Japanese-subtitled episode clips with search codes for the StarShort app. Content strategy matches other regional StarShort sub-accounts: post clip + direct to app with drama search code.",
+    "revenue_model": "subscriptions_and_coins",
+    "monetization_notes": "Subscription tiers: weekly ($9.99, $19.99, $29.99) and coin packages ($6.99-$19.99). App has 250K+ downloads, 4.4/5 rating (836 ratings on App Store). Multiple user complaints about unauthorized recurring charges and difficulty canceling subscriptions (especially via Facebook). Content includes HD streaming, ad-free viewing, personalized recommendations.",
+    "notable_series": [],
+    "links": {
+      "website": "https://starshort.tv/",
+      "app_store": "https://apps.apple.com/us/app/starshort-dramas-movies/id6743144284",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@starshort_japan",
+        "https://play.google.com/store/apps/details?id=com.rlkj.lang.movie"
+      ],
+      "news": [
+        "https://www.blackboxjp.com/stories/short-form-video-and-the-rise-of-the-short-drama"
+      ]
+    },
+    "summary": "StarShort Japan (@starshort_japan) is the Japan-market TikTok account for the StarShort app, developed by Smile Lives Limited (Hong Kong, address at 34 Ashley Rd). The app (250K+ downloads, 4.4/5 App Store rating) is a short drama and movie streaming platform. The Japan account posts Japanese-subtitled clips directing viewers to search codes within the StarShort app. The company is small and private; no funding information found. User reviews flag serious subscription billing issues. The Japanese short drama market context is strong: Japan's short drama apps rank consistently in the App Store top downloads, and half of Japanese users 15-49 watch short videos regularly.",
+    "confidence": "medium",
+    "sources": [
+      "https://apps.apple.com/us/app/starshort-dramas-movies/id6743144284",
+      "https://appadvice.com/game/app/starshort-dramas-movies/6743144284",
+      "https://mwm.ai/apps/starshort-dramas-movies/6743144284",
+      "https://www.blackboxjp.com/stories/short-form-video-and-the-rise-of-the-short-drama"
+    ]
+  },
+  {
+    "username": "snackshort_official_ba0",
+    "display_name": "SnackShort Official",
+    "entity_type": "platform_app",
+    "parent_company": "Nanjing Menglu Culture Media Co., Ltd. (developer) / KUJIANG NETWORK TECHNOLOGY PTE. LTD. (co-publisher, Singapore)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "CN (Nanjing, Jiangsu, China) / SG (Singapore co-publisher)",
+    "founded_year": null,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "no",
+    "production_model": "Short drama streaming platform with coin-based episode access. Content genres: romance, CEO, werewolf, vampire, vengeance, thriller, time-travel. Episodes ~1 minute each. Content created by network of producers, not self-generated. The 'ba0' suffix in TikTok handle likely indicates Brazil market targeting — account posts both English and Portuguese content.",
+    "revenue_model": "coins_and_subscriptions",
+    "monetization_notes": "Coin system: 80 coins per episode (critics note competitor apps charge ~30 coins). Earn coins via daily check-in or ad watching. VIP subscriptions: weekly $9.99-$19.99, monthly $39.99. Additional coin top-up packages $9.99-$49.99. App Store rating 4.8/5 (16K ratings). MIRACLE GAMES INC. also mentioned as a co-publisher in some listings. 'ba0' in TikTok handle suggests a Brazil-targeted sub-account posting Portuguese content alongside English.",
+    "notable_series": [],
+    "links": {
+      "website": "https://snackshort.tv/",
+      "app_store": "https://apps.apple.com/us/app/snackshort/id6450035850",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.instagram.com/snackshortapp/",
+        "https://www.youtube.com/channel/UChyGHmx9K2g6v72mL6Ygo5Q",
+        "https://www.tiktok.com/@snackshort_official_ba0"
+      ],
+      "news": []
+    },
+    "summary": "SnackShort (@snackshort_official_ba0) is an official TikTok sub-account of the SnackShort short drama platform, with the 'ba0' suffix indicating a Brazil/Portuguese-market-targeting handle. The platform is developed by Nanjing Menglu Culture Media Co., Ltd. (China) and co-published internationally by KUJIANG NETWORK TECHNOLOGY PTE. LTD. (Singapore) and MIRACLE GAMES INC. It uses a coin-based paywall (80 coins/episode), which users criticize as more expensive than competitors. The app has strong ratings (4.8/5, 16K reviews). The dual English/Portuguese content on this TikTok account directly targets Brazil as a growth market.",
+    "confidence": "medium",
+    "sources": [
+      "https://apps.apple.com/us/app/snackshort/id6450035850",
+      "https://appadvice.com/app/snackshort/6450035850",
+      "https://snackshort.tv/",
+      "https://play.google.com/store/apps/details?id=com.plotshow.snackshow"
+    ]
+  }
+]

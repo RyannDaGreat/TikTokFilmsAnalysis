@@ -1,0 +1,383 @@
+[
+  {
+    "username": "cozywulfe",
+    "display_name": "Cozywulfe | BL Manhwa Diary",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator. Green-screen facecam format overlaid on manhwa panels. Episode-by-episode recap + personal reaction commentary. Reading diary format with monthly wrap-ups.",
+    "revenue_model": "TikTok Creator Rewards Program; likely affiliate/platform links (Lezhin, Tappytoon, Boomtoon) via bio link",
+    "monetization_notes": "Bio links on TikTok, active on Lemon8 as additional platform. Instagram cross-posts. No confirmed Patreon.",
+    "notable_series": [
+      { "title": "The Hounds of Sisyphus", "note": "BL manhwa recap, multiple episodes" },
+      { "title": "Illuminate the Night", "note": "Full season recap including epilogue" },
+      { "title": "Viper", "note": "Season finale recap coverage" },
+      { "title": "The Bad Life", "note": "Month-long deep-dive series (dark BL)" },
+      { "title": "Dear Door", "note": "BL Manhwa Diary Part 4 series" },
+      { "title": "Bullet Time", "note": "Featured as 'revolutionizing BL manhwa'" },
+      { "title": "Dangerous Convenience Store", "note": "Episode-by-episode recap" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.instagram.com/cozywulfereading/",
+        "https://www.lemon8-app.com/@cozywulfe"
+      ],
+      "news": []
+    },
+    "summary": "English-language solo creator specializing in BL (Boys Love) manhwa. Produces episode-by-episode recap videos using a green-screen format overlaid on manhwa panels, with personal reaction commentary. Maintains a 'BL Reading Diary' brand across TikTok, Instagram, and Lemon8. Instagram account (@cozywulfereading) has ~1.7K followers suggesting a small overall following. Content is human-created and community-focused, with viewers tracking ongoing arc discussions.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@cozywulfe",
+      "https://www.instagram.com/cozywulfereading/",
+      "https://www.lemon8-app.com/@cozywulfe/7450607964647326254"
+    ]
+  },
+  {
+    "username": "mumupia702",
+    "display_name": "sallynuch",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Thailand",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo Thai-language creator. Posts BL manhwa reaction/review videos with Thai captions. Content covers platform-exclusive titles (Boomtoon). Format is personal commentary, not scripted recap.",
+    "revenue_model": "TikTok Creator Fund; possible affiliate links to Thai reading platforms (Boomtoon)",
+    "monetization_notes": "Thai market focus. Content tied to Boomtoon platform releases which may carry affiliate or promotional arrangement.",
+    "notable_series": [
+      { "title": "Jinx", "note": "Multiple reaction and spoiler discussion videos" },
+      { "title": "Sugar Rain (ฝนรักฉ่ำหัวใจ)", "note": "BL manhwa review" },
+      { "title": "The Blade and Flower (บุปผาซ่อนดาบ)", "note": "New chapter reaction" },
+      { "title": "Low Tide in Twilight (ทะเลรัตติกาล)", "note": "Fan reaction content" },
+      { "title": "Daily Part Time Job", "note": "BL manhwa content via Lezhinus" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [],
+      "news": []
+    },
+    "summary": "Thai-language solo creator producing BL manhwa reaction and review content. Posts in Thai with Thai-language hashtags (#มันฮวาวาย = BL/yaoi, #รีวิวbl = BL review). Active 2023-2025. Primarily covers titles available on Thai platforms like Boomtoon. Content appears personal and community-engaged, not AI-generated. Very limited web presence outside TikTok; no follower count found.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@mumupia702",
+      "https://www.tiktok.com/@mumupia702/video/7477554327113043217",
+      "https://www.tiktok.com/@mumupia702/video/7360706884787129616"
+    ]
+  },
+  {
+    "username": "aniclimax0",
+    "display_name": "AniClimax",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "partial",
+    "production_model": "AI-assisted or fully AI-generated serialized anime-style story recaps. Uses fictional protagonist narratives (orphan → SS-rank protagonist) with 'follow for more' cliffhanger format. @aniclimax0 is the original account (first video ~Aug 2023); @aniclimax_ is a newer growth account. The format is consistent with AI-generated voiceover + AI image slideshows common in this niche.",
+    "revenue_model": "TikTok Creator Rewards Program; engagement-bait via serialized cliffhanger format",
+    "monetization_notes": "The 'follow for more' serialized format is designed to maximize follows and views. Related account @aniclimax_ has 81.3K followers and 2.4M likes. @aniclimax0 appears to be an older/experimental account with the same content.",
+    "notable_series": [
+      { "title": "SS-Rank Orphan Sniper arc", "note": "Multi-part serialized story about a bullied orphan who becomes an SS-rank sniper at 16 and dates his master" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@aniclimax_"
+      ],
+      "news": []
+    },
+    "summary": "Anime recap account using AI-assisted or fully AI-generated serialized story format. The @aniclimax0 handle is the original account posting fictional protagonist narratives in an episodic 'follow for more' cliffhanger style. A related account @aniclimax_ (81.3K followers, 2.4M likes, bio 'Recapping Your Favorite Action And Plot Filled Animes') appears to be the growth/active account. Content includes fictional SS-rank protagonist arcs, orphan-to-power stories, and sniper thriller narratives that read as AI-generated light novel summaries.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@aniclimax0",
+      "https://www.tiktok.com/@aniclimax_",
+      "https://www.tiktok.com/@aniclimax0/video/7271992595000102150",
+      "https://www.tiktok.com/@aniclimax_/video/7475500004321348895"
+    ]
+  },
+  {
+    "username": "akielrunesx2",
+    "display_name": "Akiel Runes x2",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Short-form manhwa recommendation videos. Format: title card + cover image + brief description. Human-curated selections across romance, action, and sports manhwa. Posts very frequently; active through June 2026. The '-x2' suffix suggests this is a second account by a creator named 'Akiel Runes'.",
+    "revenue_model": "TikTok Creator Rewards Program",
+    "monetization_notes": "Individual videos consistently achieve 100K-150K likes (notably 'Aching': 146.1K likes, 'You Like Someone With That Face?': 150K likes), indicating high audience engagement. No confirmed sponsorships or affiliate arrangements found.",
+    "notable_series": [
+      { "title": "Aching", "note": "146.1K likes — romance manhwa recommendation" },
+      { "title": "You Like Someone With That Face?", "note": "150K likes — romance manhwa" },
+      { "title": "Top Corner", "note": "Soccer/math genius manhwa; one of earliest distinctive content series" },
+      { "title": "Knuckle Girl", "note": "Action manhwa recommendation" },
+      { "title": "Ankle Breaker", "note": "Basketball sports manhwa recommendation" },
+      { "title": "Girl Go / Girls Baduk", "note": "Baduk (Go game) sports manhwa" },
+      { "title": "King Bee", "note": "Popular manhwa rec" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [],
+      "news": []
+    },
+    "summary": "High-engagement manhwa recommendation creator posting short text+image format videos. Active as of June 2026 with consistent viral reach: individual videos routinely hit 100K-150K likes. Covers romance, action, sports, and fantasy manhwa. The '-x2' handle suffix suggests a secondary or restarted account. No parent company, no confirmed follower count found — but the per-video like figures imply a substantial following (likely 100K+ based on engagement ratios).",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@akielrunesx2",
+      "https://www.tiktok.com/@akielrunesx2/video/7633950225459072288",
+      "https://www.tiktok.com/@akielrunesx2/video/7652875367866322208",
+      "https://www.tiktok.com/@akielrunesx2/video/7505916277282622742"
+    ]
+  },
+  {
+    "username": "yahello",
+    "display_name": "Yahello",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "unknown",
+    "production_model": "Manhwa and anime recap creator with presence on both TikTok and YouTube. YouTube channel at youtube.com/@Yahello. Description: 'makes quality recaps of Manhwa and Anime; I do not own the manhwa or artwork used.' Also has Dailymotion presence.",
+    "revenue_model": "TikTok Creator Rewards; YouTube ad revenue",
+    "monetization_notes": "Multi-platform presence (TikTok, YouTube, Dailymotion). Mentioned consistently by fans alongside ActionToon, Asura Manhwa Recap, and MangaSecrets in community recommendation lists, suggesting a recognized presence in the niche.",
+    "notable_series": [
+      { "title": "Unknown manhwa recaps", "note": "No specific titles confirmed; general manhwa and anime recap content" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.youtube.com/channel/UCxHQRkALDq535DJesAo9MpA",
+        "https://www.youtube.com/@Yahello"
+      ],
+      "news": []
+    },
+    "summary": "Manhwa and anime recap creator active on TikTok, YouTube, and Dailymotion. Recognized in community recommendation lists alongside major recap accounts (ActionToon, Asura Manhwa Recap, MangaSecrets). YouTube channel is confirmed at youtube.com/@Yahello. No follower counts found for either platform. Content disclaimer ('I do not own the manhwa or artwork') is standard for recap channels but makes AI generation less likely. Very limited indexable web presence beyond TikTok discover pages.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/discover/asura-manhwa-recap-manga-secrets-yahello-madamada",
+      "https://www.youtube.com/@Yahello",
+      "https://www.dailymotion.com/video/x9izqr6"
+    ]
+  },
+  {
+    "username": "animestorie001",
+    "display_name": "Anime Storie",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "unknown",
+    "production_model": "Anime story content described as 'a journey through viral content', suggesting episodic/story-arc focused serialized format. Active 2025-2026 based on input context.",
+    "revenue_model": "unknown",
+    "monetization_notes": "No monetization details found. Account may be very small or very new.",
+    "notable_series": [],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [],
+      "news": []
+    },
+    "summary": "No meaningful web presence found outside of TikTok itself. Zero results on Google for this username beyond generic TikTok anime discovery pages. Likely a very small, niche, or newly created account. The description 'a journey through viral content' is consistent with AI-generated anime story formats popular in 2025, but this is speculative. All fields marked null/unknown due to absence of findable information.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@animestorie001"
+    ]
+  },
+  {
+    "username": "renrantsx",
+    "display_name": "Ren Rants",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo talking-head creator posting anime and manhwa analysis and discussion videos. Facecam format. Sells branded Tower of God merchandise via Linktree. Operates as a content creator business with business email (renrantsx@gmail.com). Also active on Instagram.",
+    "revenue_model": "TikTok Creator Rewards; merchandise sales (Tower of God merch via Linktree); brand deals likely given scale",
+    "monetization_notes": "Confirmed merchandise operation (Tower of God merch listed in TikTok bio via Linktree). Business contact email renrantsx@gmail.com suggests professional creator operation. Instagram bio cites '280K+ followers on TikTok'.",
+    "notable_series": [
+      { "title": "Understanding the Manhwa Big 3", "note": "22.6K likes, 1,281 comments — debate on Solo Leveling, Tower of God, God of High School / Omniscient Reader as top manhwa" },
+      { "title": "Tower of God deep-dives", "note": "Multiple videos on Tower of God world-building, timeskips, season 2, and anime adaptation critique" },
+      { "title": "Solo Leveling analysis", "note": "Cross-series comparison content" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.instagram.com/renrantsx/"
+      ],
+      "news": []
+    },
+    "summary": "High-follower solo manhwa/anime analysis creator. TikTok: ~273K-280K followers, 32.4M total likes. Bio: 'Anime x Manhwa binger'. Operates a merchandise business (Tower of God merch) and has a business email. Also on Instagram. Strongly focused on serialized manhwa (Tower of God, Solo Leveling, Omniscient Reader's Viewpoint). The Manhwa Big 3 video (22.6K likes, 1,281 comments) demonstrates strong community engagement and debate-driving content.",
+    "confidence": "high",
+    "sources": [
+      "https://www.tiktok.com/@renrantsx",
+      "https://www.instagram.com/renrantsx/",
+      "https://www.tiktok.com/@renrantsx/video/7428724996119235882",
+      "https://www.tiktok.com/@renrantsx/video/7397538172982299946"
+    ]
+  },
+  {
+    "username": "kitotok2",
+    "display_name": "Kito",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator posting anime and manhwa discussion/commentary videos. Talking-head and clip-reaction format. Cross-platform creator also active on YouTube as 'Kito Senpai' (uses hashtag #kitoanime). Covers manhwa-to-anime adaptation discussions.",
+    "revenue_model": "TikTok Creator Rewards; YouTube ad revenue",
+    "monetization_notes": "Dual-platform creator (TikTok + YouTube). No confirmed sponsorships found. Uses branded hashtag #kitoanime suggesting identity investment in the creator brand.",
+    "notable_series": [
+      { "title": "Omniscient Reader's Viewpoint discussion", "note": "Multiple videos covering ORV manhwa and novel content, character analysis (Kim Dokja, Han Sooyoung, YJH)" },
+      { "title": "ORV vs Solo Leveling anime talk", "note": "Comparative manhwa-to-anime adaptation discussion" },
+      { "title": "Romance manga recommendations", "note": "Including 'Kaoru Hana wa Rin to Saku'" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [],
+      "news": []
+    },
+    "summary": "Mid-tier solo creator specializing in anime and manhwa discussion, with particular focus on Omniscient Reader's Viewpoint. TikTok: 157.2K followers, 12.7M total likes. Also active on YouTube as 'Kito Senpai'. Content covers manhwa-to-anime adaptations, ORV and Solo Leveling comparisons, and romance manga recommendations. Strong niche identity built around ORV fandom (#kitoanime branded hashtag).",
+    "confidence": "high",
+    "sources": [
+      "https://www.tiktok.com/@kitotok2",
+      "https://www.tiktok.com/@kitotok2/video/7324129534821911826",
+      "https://www.tiktok.com/@kitotok2/video/7292780188100857096",
+      "https://www.tiktok.com/@kitotok2/video/7350169268694076679"
+    ]
+  },
+  {
+    "username": "marcustalksanime",
+    "display_name": "MarcusYellsAnime",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Talking-head creator posting high-energy anime debate and opinion videos. Uses a 'hot takes' format with strong opinion titles. Hosts 'Worst Take Podcast'. Operates across TikTok (two accounts: @marcustalksanime and older @marcusyellsanime), X/Twitter (@hottakesanime), and podcast.",
+    "revenue_model": "TikTok Creator Rewards; podcast (Worst Take Podcast); business email suggests brand deal potential",
+    "monetization_notes": "Business email: animetok918@gmail.com. @marcusyellsanime (75.2K followers, 12.7M likes) appears to be the older account by the same creator; @marcustalksanime is likely a newer or rebranded account. The X handle @hottakesanime and 'Worst Take Podcast' indicate a deliberate multi-platform content brand.",
+    "notable_series": [
+      { "title": "Crunchyroll Anime Awards critiques", "note": "Recurring hot-takes format" },
+      { "title": "Solo Leveling vs Frieren debate", "note": "High-engagement opinion video" },
+      { "title": "Donghua (Chinese anime) rising series", "note": "Coverage of TBATE, To Be Hero X, Super Cube" },
+      { "title": "Solo Leveling vs ORV debate", "note": "Via @marcusyellsanime account" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://x.com/hottakesanime",
+        "https://www.tiktok.com/@marcusyellsanime"
+      ],
+      "news": []
+    },
+    "summary": "Solo creator running a hot-takes anime debate brand. Username @marcustalksanime, display name 'MarcusYellsAnime'. Runs a sister/older account @marcusyellsanime (75.2K followers, 12.7M likes) and X account @hottakesanime. Also hosts 'Worst Take Podcast'. Business email: animetok918@gmail.com. Content: anime award critiques, seasonal debates, donghua coverage, and power-system discussions. Videos regularly cover 2025-era anime trends including TBATE, Solo Leveling, Frieren, and Chinese anime rise.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@marcustalksanime",
+      "https://www.tiktok.com/@marcusyellsanime",
+      "https://x.com/hottakesanime",
+      "https://www.tiktok.com/@marcustalksanime/video/7489217332091440427",
+      "https://www.tiktok.com/@marcustalksanime/video/7494306018235518254"
+    ]
+  },
+  {
+    "username": "zanethecane",
+    "display_name": "ZaneTheCane",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator posting short-form anime/manhwa comparative analysis and reaction content. Format: clip-reaction or text-over-video for series comparisons. Content spans ORV vs Solo Leveling debates, Kagurabachi coverage, and broader anime fandom content (My Dress-Up Darling, etc.)",
+    "revenue_model": "TikTok Creator Rewards",
+    "monetization_notes": "Small account; no confirmed monetization beyond TikTok Creator Fund. A separate account 'zanethecane660' was found with 23.7K followers covering manga/light novel content — may be the same person or a different account using a similar handle.",
+    "notable_series": [
+      { "title": "ORV vs Solo Leveling comparison", "note": "'ORV SLAMS' video — Kim Dokja vs Sung Jinwoo comparative analysis" },
+      { "title": "Kagurabachi coverage", "note": "Active 2024 content on Kagurabachi manga" },
+      { "title": "Anime fandom content", "note": "Includes My Dress-Up Darling, general manga/anime reactions" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [],
+      "news": []
+    },
+    "summary": "Small solo creator making anime and manhwa comparative analysis content on TikTok. Best-known content type: ORV (Omniscient Reader's Viewpoint) vs Solo Leveling debates. Also covers Kagurabachi and mainstream anime fandoms. A related handle 'zanethecane660' (23.7K followers) appears in search results covering manga/light novel topics — possible same creator with a second or older account. Limited web presence; no follower count confirmed for @zanethecane specifically.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@zanethecane",
+      "https://www.tiktok.com/@zanethecane/video/7623204949291257101",
+      "https://www.tiktok.com/@zanethecane/video/7517744906790587661",
+      "https://www.tiktok.com/@zanethecane/video/7633554846888496398"
+    ]
+  }
+]

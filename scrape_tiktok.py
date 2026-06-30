@@ -33,6 +33,7 @@ of videos. For thousands of accounts run behind rotating residential proxies and
 a worker pool (see .frenzy/scratchpad_10 and scratchpad_2 RESULT.md).
 """
 
+import os
 import json
 import re
 import time
@@ -160,7 +161,9 @@ def fetch_profile(session, username):
     resp = session.get(profile_url, timeout=15)
     resp.raise_for_status()
     scope = parse_rehydration(resp.text)
-    info = scope["webapp.user-detail"]["userInfo"]
+    info = (scope.get("webapp.user-detail") or {}).get("userInfo")
+    if not info or "user" not in info:
+        raise ValueError(f"no userInfo in profile page for @{username} (private, region-locked, or nonexistent)")
     user, stats = info["user"], info["statsV2"]
     return {
         "username": user["uniqueId"],
@@ -307,16 +310,17 @@ def fetch_video_stats(session, username, video_id):
     }
 
 
-def scrape_account(username, proxy=False):
+def scrape_account(username, proxy=False, out_dir="."):
     """
     Command. Runs the full pipeline for one account and writes
-    tiktok_<username>.json. Returns the result dict.
+    <out_dir>/tiktok_<username>.json. Returns the result dict.
 
     Args:
         username (str): Handle (with or without @).
         proxy (bool): Route all traffic through the free Cloudflare WARP SOCKS5
                       proxy (via rp) to dodge datacenter-IP soft-blocks. One shared
                       egress IP — not residential rotation. Defaults to False.
+        out_dir (str): Directory to write the per-account JSON into. Defaults to cwd.
 
     Returns:
         dict: {profile, playlists, videos_public_count, videos}.
@@ -369,11 +373,189 @@ def scrape_account(username, proxy=False):
         "videos_public_count": len(videos),
         "videos": videos,
     }
-    out_path = f"tiktok_{username}.json"
+    os.makedirs(out_dir, exist_ok=True)
+    out_path = os.path.join(out_dir, f"tiktok_{username}.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(result, f, indent=2, ensure_ascii=False)
     print(f"[{username}] -> {out_path}  ({len(videos)} videos, "
           f"{sum(v['views'] for v in videos):,} total views)\n")
+    return result
+
+
+def _best_thumbnail(entry):
+    """
+    Pure function. Picks the widest thumbnail URL from a yt-dlp entry's thumbnails list.
+
+    Args:
+        entry (dict): A yt-dlp flat-playlist entry.
+
+    Returns:
+        str | None: The chosen thumbnail URL, or None if absent.
+
+    Examples:
+        >>> _best_thumbnail({"thumbnails": [{"url": "a", "width": 100}, {"url": "b", "width": 720}]})
+        'b'
+        >>> _best_thumbnail({})  # None
+    """
+    thumbs = entry.get("thumbnails") or []
+    if not thumbs:
+        return None
+    return max(thumbs, key=lambda t: t.get("width", 0) or 0).get("url")
+
+
+def _video_from_ytdlp_entry(e, username):
+    """
+    Pure function. Maps one yt-dlp flat-playlist entry to our video schema.
+
+    Args:
+        e (dict): a yt-dlp entry.
+        username (str): handle (for building a fallback url).
+
+    Returns:
+        dict: {id,url,caption,createTime,upload_date,duration,views,likes,comments,reposts,saves,thumbnail}.
+
+    Examples:
+        >>> _video_from_ytdlp_entry({"id":"7","view_count":100,"timestamp":1756503000}, "u")["views"]
+        100
+    """
+    ts = e.get("timestamp")
+    return {
+        "id": e.get("id"),
+        "url": e.get("url") or f"https://www.tiktok.com/@{username}/video/{e.get('id')}",
+        "caption": e.get("title") or e.get("description") or "",
+        "createTime": ts,
+        "upload_date": iso_utc(ts) if ts else None,
+        "duration": e.get("duration"),
+        "views": e.get("view_count") or 0,
+        "likes": e.get("like_count") or 0,
+        "comments": e.get("comment_count") or 0,
+        "reposts": e.get("repost_count") or 0,
+        "saves": e.get("save_count") or 0,
+        "thumbnail": _best_thumbnail(e),
+    }
+
+
+def fetch_mix_videos(session, mix_id, profile_url):
+    """
+    Query. Returns full video records (not just IDs) for a playlist via
+    /api/mix/item_list/, which embeds per-video stats. No signing. Used as the
+    fallback when yt-dlp can't enumerate a ticket-guard-blocked feed.
+
+    Args:
+        session (requests.Session): session carrying the ttwid cookie.
+        mix_id (str): playlist mixId.
+        profile_url (str): Referer header.
+
+    Returns:
+        list[dict]: videos in our schema (views from playCount, saves from collectCount).
+
+    Examples:
+        >>> # fetch_mix_videos(s, "7543930762567895838", URL)[0]["views"]  # 305900
+    """
+    cursor, out = 0, []
+    while True:
+        params = {
+            "aid": "1988", "app_name": "tiktok_web", "device_platform": "web_pc",
+            "mixId": mix_id, "count": "30", "cursor": str(cursor),
+        }
+        url = "https://www.tiktok.com/api/mix/item_list/?" + urlencode(params)
+        resp = session.get(url, headers={"Referer": profile_url, "Accept": "application/json"}, timeout=15)
+        resp.raise_for_status()
+        data = resp.json()
+        for it in data.get("itemList", []):
+            st = it.get("stats", {})
+            ts = it.get("createTime")
+            vid = (it.get("video") or {})
+            out.append({
+                "id": it.get("id"),
+                "url": f"https://www.tiktok.com/@{it.get('author', {}).get('uniqueId', '')}/video/{it.get('id')}",
+                "caption": it.get("desc", ""),
+                "createTime": int(ts) if ts else None,
+                "upload_date": iso_utc(ts) if ts else None,
+                "duration": vid.get("duration"),
+                "views": st.get("playCount") or 0,
+                "likes": st.get("diggCount") or 0,
+                "comments": st.get("commentCount") or 0,
+                "reposts": st.get("shareCount") or 0,
+                "saves": st.get("collectCount") or 0,
+                "thumbnail": vid.get("cover") or vid.get("originCover"),
+            })
+        if not data.get("hasMore"):
+            break
+        cursor = int(data.get("cursor", cursor + 1))
+        time.sleep(REQUEST_DELAY_SECONDS)
+    return out
+
+
+def scrape_account_fast(username, out_dir="."):
+    """
+    Command. Bulk-scale scrape: one profile fetch + one `yt-dlp --flat-playlist -J`
+    call gives every public video with full stats — O(1) requests regardless of
+    video count (vs scrape_account's O(videos) page fetches). Trade-off: no literal
+    shareCount (repost_count + save_count stand in). Writes <out_dir>/tiktok_<user>.json.
+
+    Args:
+        username (str): Handle (with or without @).
+        out_dir (str): Directory for the per-account JSON. Defaults to cwd.
+
+    Returns:
+        dict: {scraped_at_utc, profile, playlists, videos_public_count, videos[…]}.
+
+    Examples:
+        >>> # scrape_account_fast("aidramalabs_anime2")["videos_public_count"]  # 6
+    """
+    username = username.lstrip("@")
+    session = open_session()
+    profile = fetch_profile(session, username)
+    try:
+        playlists = fetch_playlists(session, profile["sec_uid"], profile["profile_url"])
+    except Exception:
+        playlists = []  # playlists are a nice-to-have; never block the scrape on them
+
+    out = subprocess.run(
+        ["yt-dlp", "--flat-playlist", "-J", "--no-warnings",
+         f"https://www.tiktok.com/@{username}"],
+        capture_output=True, text=True, timeout=300,
+    )
+    # yt-dlp prints the literal `null` (parses to None) when the feed is empty or
+    # ticket-guard-blocked — guard against it instead of crashing on None.get.
+    parsed = json.loads(out.stdout) if out.stdout.strip() else None
+    entries = parsed.get("entries", []) if isinstance(parsed, dict) else []
+
+    videos = [_video_from_ytdlp_entry(e, username) for e in entries]
+
+    # Fallback: if yt-dlp couldn't enumerate the feed (blocked/empty), pull videos
+    # straight from the playlist/mix endpoint, which carries full stats and is not
+    # ticket-guarded. Recovers playlist-organized accounts the main feed hides.
+    if not videos:
+        seen = set()
+        for pl in playlists:
+            if not pl.get("mixId"):
+                continue
+            try:
+                for v in fetch_mix_videos(session, pl["mixId"], profile["profile_url"]):
+                    if v["id"] not in seen:
+                        seen.add(v["id"])
+                        v["playlist"] = pl.get("name")
+                        videos.append(v)
+            except Exception:
+                pass  # one bad playlist shouldn't sink the others
+
+    videos.sort(key=lambda v: v["createTime"] or 0, reverse=True)
+
+    result = {
+        "scraped_at_utc": iso_utc(int(time.time())),
+        "profile": profile,
+        "playlists": playlists,
+        "videos_public_count": len(videos),
+        "videos": videos,
+    }
+    os.makedirs(out_dir, exist_ok=True)
+    out_path = os.path.join(out_dir, f"tiktok_{username}.json")
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(result, f, indent=2, ensure_ascii=False)
+    print(f"[{username}] -> {out_path}  ({len(videos)} videos, "
+          f"{sum(v['views'] for v in videos):,} total views)", flush=True)
     return result
 
 

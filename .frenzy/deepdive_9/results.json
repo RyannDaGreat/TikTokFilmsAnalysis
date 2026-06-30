@@ -1,0 +1,427 @@
+[
+  {
+    "username": "vigloo_official",
+    "display_name": "Vigloo",
+    "entity_type": "platform_app",
+    "parent_company": "SpoonLabs (Seoul, South Korea)",
+    "ownership": "subsidiary",
+    "stock_ticker": null,
+    "funding": "$86M (₩120 billion) equity investment from Krafton, September 2024",
+    "country_hq": "South Korea (Seoul); opening an L.A. office; targets US/Korea/Japan",
+    "founded_year": 2024,
+    "team_size_est": "unknown (content team drawn from Disney and CJ ENM veterans; US content lead Hanwool Choi)",
+    "num_creators_est": "unknown (local creator partnerships in US/Korea/Japan)",
+    "is_ai_generated": "partial",
+    "production_model": "Mostly live-action original + licensed vertical microdramas produced in-house and via local creator partnerships; pioneered AI-visualized originals in Korea (Met a Savior in Hell, Seoul: 2053, Sept/Oct 2025) and AI-based short-form animation. ~200 original vertical dramas in 2025, 300+ premium titles total. 'Racing drama as short-form in 6 weeks with AI' (June 2026).",
+    "revenue_model": "Freemium streaming app — sample episodes free, then subscription + in-app purchases",
+    "monetization_notes": "Subscriptions and IAPs; US generates ~50% of revenue; US MAU grew 5x since Dec 2024; ranked #3 free entertainment iOS app in South Korea (Jan 2026); 70% of viewers over 35 (Sept 2025); subtitles in 9 languages",
+    "notable_series": [
+      {"title": "Blood Mate", "note": "Vigloo original"},
+      {"title": "Those I Wish to Kill", "note": "Vigloo original"},
+      {"title": "Cohabitation 101", "note": "Vigloo original"},
+      {"title": "A Vampire in the Alpha's Den", "note": "Notable romantasy original (per Wikipedia)"},
+      {"title": "Met a Savior in Hell / Seoul: 2053", "note": "First fully AI-visualized vertical originals in Korea, Sept 2025"},
+      {"title": "Matrimoney / Fight for Love", "note": "Notable originals"}
+    ],
+    "links": {
+      "website": "https://www.spoonlabs.com",
+      "app_store": "Vigloo app (iOS/Android); ranked #3 free entertainment iOS app in South Korea",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vigloo",
+      "other_socials": ["TikTok: @vigloo_official (~498.8K followers)"],
+      "news": [
+        "https://www.businesswire.com/news/home/20250331029360/en/",
+        "https://variety.com/2025/tv/news/whos-who-in-microdramas-1236560775/",
+        "https://www.contentasia.tv/features/swipe-inside-microdrama-app-vigloos-2026-expansion-plans",
+        "https://pulse2.com/vigloo-86-million-raised-to-expand-short-form-drama-platform-into-u-s-market/"
+      ]
+    },
+    "summary": "Vigloo is a Korean vertical microdrama streaming platform owned by Seoul-based SpoonLabs, founded by Neil Choi and launched July 2024. It raised an $86M equity investment from gaming giant Krafton in Sept 2024 to fund US expansion. It produced ~200 original vertical dramas in 2025 (300+ titles total) with a content team of Disney and CJ ENM veterans, and is an early mover in AI-visualized microdramas. Operates a freemium model (subscriptions + IAPs); the US accounts for ~50% of revenue. The TikTok account is the platform's official promotional channel, not an individual creator.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vigloo",
+      "https://www.businesswire.com/news/home/20250331029360/en/Vigloo-Enters-U.S.-Market-Amid-Short-Form-Drama-Boom-Fueled-by-$86M-Backing-from-Krafton",
+      "https://variety.com/2025/tv/news/whos-who-in-microdramas-1236560775/",
+      "https://www.contentasia.tv/features/swipe-inside-microdrama-app-vigloos-2026-expansion-plans",
+      "https://www.globenewswire.com/news-release/2026/06/09/3309249/0/en/Vigloo-Unlocks-High-Cost-Racing-Drama-as-Short-Form-in-Just-Six-Weeks-With-AI.html",
+      "https://secure.businesswire.com/news/home/20250929893745/en/"
+    ]
+  },
+  {
+    "username": "itscamsworld",
+    "display_name": "Cameron Porras",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "United States",
+    "founded_year": null,
+    "team_size_est": "1 (individual actor/creator)",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Live-action acting talent. Porras is the lead actor (plays Caleb Hawthorne / the alpha stepbrother) in DramaWave's filmed werewolf-romance vertical series 'Marked By My Alpha Stepbrother'. His personal TikTok promotes his acting work and the series; the drama itself is produced by DramaWave, not by him.",
+    "revenue_model": "Individual creator — actor income from drama work plus personal-brand/influencer monetization (TikTok). DramaWave (the producing platform) monetizes via subscriptions, IAPs, and ads.",
+    "monetization_notes": "Account is a personal brand of a working actor (~481.1K TikTok followers); not a business entity. The series he fronts streams on DramaWave, which is owned by Chinese firm Kunlun Tech (via Inkeverse/Inke) and reportedly hit 10M+ MAU and ~$120–240M annualized revenue in 2025.",
+    "notable_series": [
+      {"title": "Marked By My Alpha Stepbrother", "note": "DramaWave werewolf-romance vertical series; Porras stars as Caleb Hawthorne; reached #1 on DramaWave; co-star Jenna Gilmer"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": "Series streams on DramaWave app (https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706)",
+      "wikipedia": null,
+      "other_socials": ["TikTok: @itscamsworld (~481.1K followers)", "Related: TikTok @dramawaveapp (platform account)"],
+      "news": [
+        "https://fangirlish.com/2026/03/24/marked-by-my-alpha-stepbrother-review-well-that-was-something/",
+        "https://melolo.com/guides/marked-by-my-alpha-stepbrother",
+        "https://appgrowing.net/blog/en/dramawave/"
+      ]
+    },
+    "summary": "itscamsworld is the personal TikTok account of Cameron Porras, a US actor who is the male lead (Caleb Hawthorne, the 'alpha stepbrother') in DramaWave's hit live-action werewolf-romance microdrama 'Marked By My Alpha Stepbrother', which reached #1 on the platform. The account is an individual creator/actor's personal brand, not a company. DramaWave, the producing/distributing platform, is a live-action short-drama app owned by Chinese tech firm Kunlun Tech (which built its short-drama business partly through Inkeverse/Inke), reportedly at 10M+ MAU and ~$120–240M annualized revenue in 2025, monetizing via subscriptions, IAPs and ads targeting Western markets.",
+    "confidence": "medium",
+    "sources": [
+      "https://fangirlish.com/2026/03/24/marked-by-my-alpha-stepbrother-review-well-that-was-something/",
+      "https://melolo.com/guides/marked-by-my-alpha-stepbrother",
+      "https://www.facebook.com/AdamDavenportOfficial/posts/marked-by-my-alpha-stepbrother-is-1-on-the-platform-dramawave-starring-cameron-p/",
+      "https://appgrowing.net/blog/en/dramawave/",
+      "https://www.webull.com/news/13407737315156992",
+      "https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706"
+    ]
+  },
+  {
+    "username": "snackshort_official",
+    "display_name": "SnackShort",
+    "entity_type": "platform_app",
+    "parent_company": "Nanjing Menglu Culture Media Co., Ltd. (App Store developer of record); content produced by Kujiang Network Technology PTE. LTD. (Singapore); Windows version co-published by Miracle Games Inc.",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "China (Nanjing) with Singapore entity (Kujiang Network Technology PTE. LTD.)",
+    "founded_year": "unknown (app launched ~2023; App Store ID 6450035850)",
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown (platform aggregates many produced/licensed series rather than individual creators)",
+    "is_ai_generated": "no",
+    "production_model": "Professionally filmed vertical micro-dramas (~1-minute episodes) with live actors; original scripted content plus licensed/translated series, multi-language subtitles (English, French, German, Arabic, etc.), updated weekly. Not AI-generated.",
+    "revenue_model": "Freemium / pay-per-episode coin unlock plus VIP subscriptions and ad-supported free episodes",
+    "monetization_notes": "Episodes ~80 coins to unlock; TopUp coin packages $9.99-$49.99; Weekly VIP $9.99-$19.99; Monthly VIP $39.99; free episodes via watching ads and daily missions. Part of the booming Chinese overseas micro-drama market (industry ~$7B in China 2024, overseas revenue ~$1.5B), though SnackShort-specific revenue not disclosed.",
+    "notable_series": [
+      {"title": "Reborn: The Return of the Billionaire", "note": "Reborn/time-travel billionaire revenge-romance trope"},
+      {"title": "From Contract Lover to Billionaire's Bride", "note": "Contract-marriage CEO/Cinderella romance trope"},
+      {"title": "Turbulent Love", "note": "Romance series promoted across the platform's channels"}
+    ],
+    "links": {
+      "website": "https://snackshort.tv/ (admin/privacy at https://admin.snackshow.tv/privacy/)",
+      "app_store": "https://apps.apple.com/us/app/snackshort/id6450035850 ; https://play.google.com/store/apps/details?id=com.plotshow.snackshow ; https://apps.microsoft.com/detail/9pn7nm2q07qr",
+      "wikipedia": null,
+      "other_socials": ["https://www.youtube.com/channel/UChyGHmx9K2g6v72mL6Ygo5Q", "https://www.tiktok.com/@snackshort_official"],
+      "news": ["https://www.cnbc.com/2025/07/22/why-chinas-7b-micro-drama-industry-is-taking-over-social-feeds.html", "https://variety.com/2025/tv/news/global-microdrama-boom-1236560947/", "https://www.trade.gov/market-intelligence/china-entertainment-micro-drama-industry"]
+    },
+    "summary": "SnackShort is a Chinese-origin vertical micro-drama streaming app (~1-minute scripted episodes) heavy on billionaire/CEO romance, reborn/time-travel, and Cinderella tropes. The App Store developer of record is Nanjing Menglu Culture Media Co., Ltd.; original series are produced by Singapore-registered Kujiang Network Technology PTE. LTD.; the Windows build is co-published by Miracle Games Inc. It is a freemium pay-per-episode + VIP subscription platform riding the multi-billion-dollar Chinese overseas micro-drama boom. Content is live-action (not AI-generated). Corporate funding, team size, and company-level revenue are not publicly disclosed.",
+    "confidence": "medium",
+    "sources": [
+      "https://apps.apple.com/us/app/snackshort/id6450035850",
+      "https://play.google.com/store/apps/details?id=com.plotshow.snackshow",
+      "https://apps.microsoft.com/detail/9pn7nm2q07qr",
+      "https://www.youtube.com/channel/UChyGHmx9K2g6v72mL6Ygo5Q",
+      "https://appadvice.com/app/snackshort/6450035850",
+      "https://snackshort.tv/",
+      "https://www.cnbc.com/2025/07/22/why-chinas-7b-micro-drama-industry-is-taking-over-social-feeds.html"
+    ]
+  },
+  {
+    "username": "heyfreesamples",
+    "display_name": "Rachel Samples",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": "self-funded / bootstrapped (no outside funding)",
+    "country_hq": "United States (Los Angeles, CA)",
+    "founded_year": "2021 (began posting May 2021; went full-time summer 2023)",
+    "team_size_est": "Solo operator (writes, directs, produces, edits herself); pulls in a recurring ensemble of fellow comedians per shoot rather than employing a fixed team",
+    "num_creators_est": "1 principal creator plus a rotating recurring cast (~3-6 recurring female collaborators)",
+    "is_ai_generated": "no",
+    "production_model": "Self-produced live-action sketch/sitcom comedy. Rachel concepts, writes, directs, produces and edits her own videos, performing improvised recurring characters with an ensemble of friends/comedians. Character-driven, episodic, algorithm-friendly format.",
+    "revenue_model": "Creator economy: branded content / sponsorships (brands or agencies commissioning sketches directly), affiliate marketing, and platform creator-fund bonuses (TikTok, Instagram Reels, Facebook)",
+    "monetization_notes": "Primary income is branded sketch deals booked directly with brands/agencies; supplemented by inconsistent affiliate and platform bonus payouts. Former creative director at a branded-content ad agency, which seeds her brand-deal pipeline. Also hosts the 'Funny Girl Podcast.' No disclosed revenue figures.",
+    "notable_series": [
+      {"title": "Women Leaving the House / 'Women'", "note": "Ensemble series with women playing heightened versions of themselves; recurring female comedian cast"},
+      {"title": "The Parents", "note": "Recurring 'mom and dad' duo sketches (Rachel plays 'Dad'), often with collaborator Aliki, set at locations like Target and Home Depot"},
+      {"title": "Hey Cool Car", "note": "Car-themed host/interview comedy series (Rachel is a self-described car lover)"}
+    ],
+    "links": {
+      "website": "https://heyfreesamples.com",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@heyfreesamples",
+        "https://www.instagram.com/heyfreesamples/",
+        "https://www.youtube.com/@heyfreesamples",
+        "https://www.threads.com/@heyfreesamples",
+        "https://www.linkedin.com/in/rachel-samples-7127592b",
+        "https://open.spotify.com/show/63k8Os5Jrxuv62qWKuAd8D"
+      ],
+      "news": [
+        "https://canvasrebel.com/meet-rachel-samples/",
+        "https://wpcreator.washingtonpost.com/p/creator-q-a-rachel-samples"
+      ]
+    },
+    "summary": "Rachel Samples (@heyfreesamples) is a Los Angeles-based comedian, director and host running an independent, self-produced sketch-comedy brand (~436K TikTok / ~309K Instagram). A former ad-agency creative director, she went full-time in summer 2023. She writes, directs and edits ensemble 'women playing heightened versions of themselves' sketches plus recurring series like 'The Parents,' 'Hey Cool Car,' and hosts the 'Funny Girl Podcast.' Recurring collaborators include her partner Ali Saarela, Aliki (@alikicomedy), Emma Pope, Pat Buetow, and Nicole Daniels. Content is fully human/live-action (not AI-generated). She monetizes via branded sketch deals, affiliate marketing, and platform creator bonuses. No parent company, outside funding, or public revenue figures.",
+    "confidence": "high",
+    "sources": [
+      "https://canvasrebel.com/meet-rachel-samples/",
+      "https://wpcreator.washingtonpost.com/p/creator-q-a-rachel-samples",
+      "https://www.tiktok.com/@heyfreesamples",
+      "https://www.instagram.com/heyfreesamples/",
+      "https://www.linkedin.com/in/rachel-samples-7127592b",
+      "https://www.tiktok.com/@heyfreesamples/video/7367139529721007403"
+    ]
+  },
+  {
+    "username": "raeganlynchh",
+    "display_name": "Raegan Lynch",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "United Kingdom (relocated from Philadelphia, PA, USA)",
+    "founded_year": 2025,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo, self-produced cinematic short-form video. Serialized 'documentary-style' episodes ('Day X of starting over my whole entire life') chronicling her real life after a breakup and move from Pennsylvania to the UK. Praised for crisp storytelling and cinematography rather than casual GRWM-style clips. Former web designer; studied nutrition in college.",
+    "revenue_model": "unknown",
+    "monetization_notes": "No monetization details disclosed in available sources (TechCrunch, Famous Birthdays). Presumed typical creator monetization (brand/sponsorship deals, platform creator funds) but unconfirmed.",
+    "notable_series": [
+      {"title": "Starting Over / 'Day X of starting over my whole entire life'", "note": "Her flagship serialized breakup-and-relocation web-series; episodes numbered by day (e.g. Day 21, Day 25), tagged #startingover #breakup #movingon"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@raeganlynchh", "Instagram @raeganlynchh (~588K–650K followers)"],
+      "news": ["https://techcrunch.com/2025/05/07/the-web-series-is-back-only-this-time-theyre-tiktoks/", "https://www.famousbirthdays.com/people/raegan-lynch.html"]
+    },
+    "summary": "Solo American creator (b. Jan 24, 1997, Philadelphia; ~29) who went viral on TikTok (~432K followers) and Instagram (~588K–650K) with a cinematic, serialized 'web series' documenting restarting her life and moving to the UK after a breakup. Cited by TechCrunch (May 7, 2025) as a leading example of the 'web series is back, now as TikToks' trend. Live-action and human-made, not AI. Individual creator with no parent company or disclosed business structure.",
+    "confidence": "high",
+    "sources": [
+      "https://techcrunch.com/2025/05/07/the-web-series-is-back-only-this-time-theyre-tiktoks/",
+      "https://www.famousbirthdays.com/people/raegan-lynch.html",
+      "https://www.tiktok.com/@raeganlynchh"
+    ]
+  },
+  {
+    "username": "joyreels",
+    "display_name": "JoyReels",
+    "entity_type": "platform_app",
+    "parent_company": "UREELS PTE. LTD. (app store developer of record; copyright '© 2026 JoyReels Inc.'). Closely affiliated with URead Global Pte. Ltd., a Singapore webnovel/short-drama publisher; URead director is Cai Hongjie, consistent with Chinese backing typical of the sector.",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Singapore (registered); Chinese-affiliated ownership likely but not definitively confirmed",
+    "founded_year": 2023,
+    "team_size_est": "unknown (related URead Global lists ~5 employees as of June 2026; UREELS itself unknown)",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "no",
+    "production_model": "Licensed/produced live-action vertical micro-dramas (mini-series). Episodes are short (sub-3 to ~5 min), serialized with an episode-code/unlock system. Genres: Werewolf, Billionaire, Romance, Revenge, etc. Standard Chinese-style short-drama platform model (acquired/commissioned filmed content, not AI-generated).",
+    "revenue_model": "Freemium pay-to-unlock + subscription. Coin packs (1000 coins $9.99, 1300 $12.99, 2000 $19.99), Weekly Check-in Cards ($9.99–$19.99), Weekly VIP subscriptions ($12.99/$19.99) and Weekly VIP Card ($29.99). Likely also ad-supported/rewarded viewing per industry norm.",
+    "monetization_notes": "In-app purchases to unlock episodes plus VIP subscriptions; ~2.5M+ downloads, 4.5/5 (8.7K iOS ratings). Numerous user reviews complain of billing issues and difficulty canceling subscriptions. Sits in the broader ~$14B global micro-drama market dominated by DramaBox and ReelShort.",
+    "notable_series": [
+      {"title": "The Divorced Navy Queen Awakens", "note": "Revenge/empowerment micro-drama series"},
+      {"title": "My Secret Lover is My Bestie's Son", "note": "Forbidden-romance micro-drama series"},
+      {"title": "Revenge of XXL Wife", "note": "Revenge/romance micro-drama series"}
+    ],
+    "links": {
+      "website": "https://www.joyreels.com/",
+      "app_store": "https://apps.apple.com/us/app/joyreels-enjoy-short-dramas/id6465895541 ; https://play.google.com/store/apps/details?id=com.joyreels.video",
+      "wikipedia": null,
+      "other_socials": ["https://www.youtube.com/@joyreel", "https://www.tiktok.com/@joyreels (~407K followers)"],
+      "news": ["https://www.sgpbusiness.com/company/Ureels-Pte-Ltd", "https://recordowl.com/company/uread-global-pte-ltd"]
+    },
+    "summary": "JoyReels ('All Dramas on JoyReels') is a freemium vertical micro-drama streaming app, the app-store developer of record being Singapore-registered UREELS PTE. LTD. (incorporated 2023; copyright 'JoyReels Inc.'), closely affiliated with URead Global Pte. Ltd. (Singapore, 2020, webnovel/short-drama publisher, director Cai Hongjie). Live-action, not AI. Content is short serialized episodes unlocked via coins/VIP subscriptions. ~2.5M+ downloads, 4.5 stars. Operates in the Chinese-origin global micro-drama category alongside DramaBox/ReelShort. Ownership is private; a Chinese parent is strongly implied by personnel and the sector but not conclusively named.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.joyreels.com/",
+      "https://apps.apple.com/us/app/joyreels-enjoy-short-dramas/id6465895541",
+      "https://play.google.com/store/apps/details?id=com.joyreels.video",
+      "https://www.sgpbusiness.com/company/Ureels-Pte-Ltd",
+      "https://recordowl.com/company/uread-global-pte-ltd",
+      "https://sg.wantedly.com/companies/uread"
+    ]
+  },
+  {
+    "username": "markellyfc",
+    "display_name": "Markelly Oliveira Fã clube",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": "Partial scripts and financing from agência Renoir (Brazilian content agency); otherwise self-funded creator. Platform creator-program payments from Kwai.",
+    "country_hq": "Brazil",
+    "founded_year": null,
+    "team_size_est": "1 (fan-run sub-account; underlying creator is essentially a one-person operation)",
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Live-action vertical mini-soap operas ('novelinhas'/'mininovelas') — highly dramatic, plot-twist-heavy short videos. Markelly Oliveira writes the scripts, directs the scenes, edits the videos, and acts in them herself. Part of scripts/funding come from agência Renoir. Originated and primarily distributed on Kwai (where she is a pioneer/'Rainha do Kwai'), cross-posted to TikTok. @markellyfc is a fan-club account; the main creator account is @markellyoliveiraa ('Markelly em Ação').",
+    "revenue_model": "Creator monetization: Kwai creator-program/platform payments, viral views (videos exceed 1M views), brand deals/sponsorships, and agency (Renoir) backing. The fan-club account itself is not independently monetized.",
+    "monetization_notes": "Markelly was invited by Kwai in late 2021 to produce content; won Best Actress at the Prêmio Kwai and was selected for the Kwai Top 100. Dubbed 'Fernanda Montenegro do Kwai.' Revenue tied to platform creator economy plus agency financing rather than a subscription app.",
+    "notable_series": [
+      {"title": "Markelly em Ação", "note": "Her flagship channel/brand of dramatic mininovelas on Kwai; main account @markellyoliveiraa"},
+      {"title": "Mininovelas / novelinhas (various)", "note": "Emotional, plot-twist-driven vertical short dramas; multiple titles each surpassing 1M+ views"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": "https://pt.wikipedia.org/wiki/Markelly_Oliveira",
+      "other_socials": [
+        "https://www.tiktok.com/@markellyfc",
+        "https://www.tiktok.com/@markellyoliveiraa"
+      ],
+      "news": [
+        "https://www.terra.com.br/diversao/gente/markelly-oliveira-conta-como-comecou-a-gravar-as-novelas-virtuais,26ffe640842890646a65b0a2b543c04ad4zme5a0.html",
+        "https://www.terra.com.br/byte/por-que-mininovelas-criadas-no-app-kwai-deram-tao-certo-no-brasil,0f8cd079eca235a3c1ffb617b2a63a47h6wxz365.html",
+        "https://www.deubombrasilia.com.br/post/fernanda-montenegro-do-kwai-conhe%C3%A7a-quatro-mininovelas-de-markelly-oliveira"
+      ]
+    },
+    "summary": "Markelly Oliveira is a pioneer Brazilian creator of 'novelinhas' (vertical short dramas / mininovelas), best known on Kwai where she is nicknamed 'Rainha do Kwai' and 'Fernanda Montenegro do Kwai.' A former dancer on Domingão do Faustão (2017–2020) from Ilicínea, Minas Gerais, she pivoted to internet content during the COVID-19 pandemic and went viral with self-produced, highly dramatic short soap operas — writing, directing, editing, and starring in them, with partial scripts/financing from agência Renoir. She won Best Actress at the Prêmio Kwai. @markellyfc (~402.1K followers) is a Portuguese-language fan-club account reposting/celebrating her work; the primary creator account is @markellyoliveiraa. This is a solo human creator, not an AI or studio operation.",
+    "confidence": "high",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Markelly_Oliveira",
+      "https://www.tiktok.com/@markellyfc",
+      "https://www.tiktok.com/@markellyoliveiraa",
+      "https://www.terra.com.br/diversao/gente/markelly-oliveira-conta-como-comecou-a-gravar-as-novelas-virtuais,26ffe640842890646a65b0a2b543c04ad4zme5a0.html",
+      "https://www.tiktok.com/@carasbrasil/video/7418285683653004549"
+    ]
+  },
+  {
+    "username": "altatvapp",
+    "display_name": "AltaTV (AltaTV - Drama Shorts / Short Dramas)",
+    "entity_type": "platform_app",
+    "parent_company": "Alta Talent Inc. (DBA MFLIX) — backed by/affiliated with Hangzhou Melot Star Technology Group Co., Ltd. (杭州米络星科技集团, 'Melot'), the Chinese operator of KK Live",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "Privately held; Chinese-backed via Melot (Hangzhou Melot Star Technology Group). No disclosed VC rounds found.",
+    "country_hq": "US front (Pleasanton, California) with Chinese parent/operations in Hangzhou, China",
+    "founded_year": 2023,
+    "team_size_est": "unknown (small US-registered entity fronting a larger Chinese parent; not disclosed)",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "English-language short-form vertical micro-dramas (~1-minute episodes; romance, suspense, thriller, revenge, contract-marriage tropes). Content is largely Chinese-produced/dubbed and licensed/localized for Western audiences. Sister product MFLIX (mflix.ai) is an AI-agent short-drama creation platform doing script-to-video generation, AI script scoring, and retention/drop-off analytics — so part of the pipeline is AI-assisted, though catalog titles are predominantly live-action dubbed dramas.",
+    "revenue_model": "Freemium pay-per-episode + coins + VIP subscriptions + ad-unlock. In-app coin packs $1.99–$99.99; episodes 'as little as a dime'; VIP tiers ~$19.99/week, ~$34.99/month, ~$199.99/year; ad-supported free unlocks.",
+    "monetization_notes": "Hybrid freemium: first episodes free or ad-unlocked, then per-episode micro-payments via coins, plus VIP subscription tiers. Rated 18+ (mature content). App also surfaces under the name 'StarlitShorts' (legal/privacy host starlitshorts.com). Android package com.melotmobile.kkshort ('Melot Mobile / KK Short') and support email yonghuang.wang@melot.cn directly tie it to Melot's KK Live business. Listed CEO: Qiong Liu (per LinkedIn). A possible HK-listed affiliate (MELCOLOT, 8198.HK) could not be confirmed as the same entity; treat the Chinese operating parent as privately held.",
+    "notable_series": [
+      {"title": "Contract-marriage / revenge / workplace-romance dramas", "note": "Catalog themes promoted on altatv.com; individual title names not authoritatively cataloged in sources"}
+    ],
+    "links": {
+      "website": "https://www.altatv.com/",
+      "app_store": "https://apps.apple.com/us/app/altatv-drama-shorts/id6469592412",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@altatvapp",
+        "https://play.google.com/store/apps/details?id=com.melotmobile.kkshort",
+        "https://www.linkedin.com/in/qiong-liu-801864272/"
+      ],
+      "news": [
+        "https://www.cnbc.com/2026/02/01/how-chinas-short-video-streamers-are-reshaping-latin-americas-media.html",
+        "https://www.technologyreview.com/2026/05/15/1137326/chinese-short-dramas-ai/",
+        "https://mbrellafilms.com/insights/best-microdrama-short-drama-platforms/"
+      ]
+    },
+    "summary": "AltaTV is a second-tier, Chinese-backed English-language micro-drama streaming app (~1-minute vertical episodes; romance/suspense/thriller). It is operated by Alta Talent Inc. (DBA MFLIX), a US-registered entity in Pleasanton, California, that fronts a Chinese parent — Hangzhou Melot Star Technology Group (米络星, operator of KK Live). The Melot link is concrete: the Android package is com.melotmobile.kkshort ('KK Short') and support email is @melot.cn. Content is predominantly Chinese-produced/dubbed dramas localized for Western markets, while sister product MFLIX (mflix.ai) is a generative-AI short-drama production tool, making the broader pipeline partly AI-assisted. Monetization is the standard micro-drama freemium stack: pay-per-episode coins, VIP subscriptions, and ad-unlocks. ~385.7K TikTok followers (@altatvapp). Listed CEO: Qiong Liu. The app also appears as 'StarlitShorts.'",
+    "confidence": "medium",
+    "sources": [
+      "https://apps.apple.com/us/app/altatv-drama-shorts/id6469592412",
+      "https://www.altatv.com/",
+      "https://play.google.com/store/apps/details?id=com.melotmobile.kkshort",
+      "http://www.melotgroup.com/",
+      "https://www.starlitshorts.com/privacy",
+      "https://www.linkedin.com/in/qiong-liu-801864272/",
+      "https://www.cnbc.com/2026/02/01/how-chinas-short-video-streamers-are-reshaping-latin-americas-media.html",
+      "https://www.technologyreview.com/2026/05/15/1137326/chinese-short-dramas-ai/"
+    ]
+  },
+  {
+    "username": "tbonmnl",
+    "display_name": "TBON Manila",
+    "entity_type": "studio",
+    "parent_company": "TBON (\"The BillOut Night\" / TBONX)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "Philippines (Manila)",
+    "founded_year": "unknown",
+    "team_size_est": "small in-house team (cast + crew; multiple named actors and a directing/producing core)",
+    "num_creators_est": "unknown (ensemble cast of recurring actors)",
+    "is_ai_generated": "no",
+    "production_model": "Organic, human-acted Tagalog short-film drama studio. Filmed with real actors and a production crew (Executive Producer Mike Nerpiol; director Nathaniel Franz among credits). Operates a family of sub-brands/channels: TBON Manila, TBON Extended, TBON Teens, TBON Cinematik (a.k.a. Sine/Sine Matik), TBON Production. Themes: poverty, loyalty, family sacrifice, forbidden romance, social issues.",
+    "revenue_model": "TikTok creator monetization and viral reach across multiple TBON-branded accounts; likely brand/sponsorship and cross-posting to YouTube short-film playlists. Exact revenue not disclosed.",
+    "monetization_notes": "Distributes across several TBON sub-accounts and YouTube short-film playlists, expanding ad/creator-fund and sponsorship surface. No publicly disclosed funding, ticker, or revenue figures.",
+    "notable_series": [
+      {"title": "TBON Extended", "note": "Extended-format sub-brand of longer dramatic pieces"},
+      {"title": "TBON Teens", "note": "Tagalog short films aimed at teen audiences/stories"},
+      {"title": "TBON Cinematik (Sine Matik)", "note": "More cinematic short-film line"},
+      {"title": "TBON Production", "note": "Core production banner; family-drama shorts e.g. 'Huwarang Ate', 'Stepfamily'"}
+    ],
+    "links": {
+      "website": "https://www.tbonx.com/ (TBONX — official site found in search; could not be fetched due to SSL cert error)",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@tbonmnl",
+        "YouTube short-film playlists (TBON)"
+      ],
+      "news": []
+    },
+    "summary": "TBON Manila (@tbonmnl, ~347.9K followers, 2.2M likes) is the TikTok face of TBON / 'The BillOut Night' (TBONX), a Manila-based, human-acted Tagalog short-drama studio — not AI-generated. It runs a network of sub-brands (Extended, Teens, Cinematik/Sine Matik, Production) producing emotionally driven Filipino shorts about poverty, loyalty and family sacrifice. Credited crew includes Executive Producer Mike Nerpiol and director Nathaniel Franz. It monetizes via TikTok creator reach and likely sponsorships; no public funding, ownership, or revenue figures were found.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@tbonmnl",
+      "https://www.tiktok.com/@tbonmnl/video/7446600340813679879",
+      "https://www.tiktok.com/discover/tbon-production?lang=en",
+      "https://www.tiktok.com/discover/tbon-philippines",
+      "https://www.tbonx.com/",
+      "https://www.youtube.com/playlist?list=PLRspzlAGsGAvJlM0IWGCd4m-lT59VQZq7"
+    ]
+  },
+  {
+    "username": "dalceneya",
+    "display_name": "Dalceneya",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "United States (Brooklyn, New York)",
+    "founded_year": "2019 (started YouTube; TikTok presence grew thereafter)",
+    "team_size_est": "1 (solo creator)",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Solo, self-produced POV comedy sketches/skits in which she plays character archetypes — most notably 'The Mean Nurse,' a serialized POV series set in a hospital/nursing-school context. Also does 'profession be like' and hacker-character skits. Human-performed, single-creator content.",
+    "revenue_model": "Creator-economy monetization: TikTok creator earnings, brand deals/sponsorships, and cross-platform (YouTube vlogging). No disclosed figures.",
+    "monetization_notes": "The 'overnight sensation' status of The Mean Nurse drives audience/comment engagement that typically converts to brand partnerships and sponsorships; specifics of her deals are not public.",
+    "notable_series": [
+      {"title": "The Mean Nurse", "note": "Her signature serialized POV skit series with hospital/nursing-school characters; cited by Girls United (Essence) as a viral social-media mini-series. Widely duetted/reacted to (e.g., 'mean nurse goes to the club')."},
+      {"title": "'Profession be like' / hacker skits", "note": "Other popular recurring character-archetype sketches"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@dalceneya",
+        "YouTube channel (vlogs, started 2019)"
+      ],
+      "news": [
+        "https://girlsunited.essence.com/entertainment/social-media-mini-series-content/"
+      ]
+    },
+    "summary": "Dalceneya (@dalceneya, ~340K followers) is a solo Brooklyn-based creator (b. Sept 8, 2001; Puerto Rican/Dominican heritage) who self-produces human-acted POV comedy skits — not AI-generated. Her breakout is 'The Mean Nurse,' a serialized hospital/nursing POV series highlighted by Girls United (Essence) as a leading social-media mini-series. She monetizes through TikTok creator earnings and brand deals; she has no company, parent, or disclosed funding.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.famousbirthdays.com/people/dalceneya.html",
+      "https://girlsunited.essence.com/entertainment/social-media-mini-series-content/",
+      "https://www.tiktok.com/@dalceneya",
+      "https://www.tiktok.com/@dalceneya/video/7432826734174620970"
+    ]
+  }
+]

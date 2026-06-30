@@ -1,0 +1,422 @@
+[
+  {
+    "username": "reelixandflip",
+    "display_name": "FlickReels-FUN (Reelix & Flip)",
+    "entity_type": "network_subaccount",
+    "parent_company": "FARSUN PTE. LTD.",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "Singapore",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": null,
+    "is_ai_generated": "unknown",
+    "production_model": "Character/mascot TikTok sub-account (Reelix & Flip branded personas) promoting the FlickReels short drama app; sibling to @flickreels_dramatime (main handle). Drives app downloads via character-branded entertainment content.",
+    "revenue_model": "App in-app purchases and coin-unlock subscriptions via FlickReels app",
+    "monetization_notes": "FlickReels had ~$10M estimated revenue and ~5M global downloads as of 2024/25. App targets the silver-haired demographic as a core differentiator, with 100+ drama titles featuring middle-aged/senior protagonists. Content in Chinese, Korean, Japanese, Spanish, Indonesian, English.",
+    "notable_series": [
+      {
+        "title": "True Love Waits",
+        "note": "Original production for Western audiences; generated 3M+ TikTok impressions"
+      }
+    ],
+    "links": {
+      "website": "https://www.flickreels.net/",
+      "app_store": "https://apps.apple.com/us/app/flickreels-short-drama-series/id6514312894",
+      "wikipedia": null,
+      "other_socials": ["@flickreels_dramatime (TikTok main account)"],
+      "news": [
+        "https://mobupps.com/blog/flickreels-sees-big-gains-in-silver-haired-short-drama-niche-eyes-10m-in-revenue"
+      ]
+    },
+    "summary": "Character-mascot TikTok sub-account for FARSUN PTE. LTD.'s FlickReels short drama app. FARSUN (Singapore UEN 202327104H, incorporated July 10 2023) also publishes 'Reelala: Short Drama & Reels'. The Reelix & Flip brand personas serve as the entertainment identity for this handle, which is a sibling account to the main @flickreels_dramatime. The platform targets older viewers globally with silver-haired drama content.",
+    "confidence": "medium",
+    "sources": [
+      "https://mobupps.com/blog/flickreels-sees-big-gains-in-silver-haired-short-drama-niche-eyes-10m-in-revenue",
+      "https://www.sgpbusiness.com/company/Farsun-Pte-Ltd",
+      "https://apps.apple.com/us/app/flickreels-short-drama-series/id6514312894",
+      "https://www.flickreels.net/"
+    ]
+  },
+  {
+    "username": "dramabox.stream.d",
+    "display_name": "DramaBox - Stream Drama Shorts",
+    "entity_type": "network_subaccount",
+    "parent_company": "Dianzhong Technology Co., Ltd. (Beijing) via Singapore subsidiary StoryMatrix Pte. Ltd.",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "Selected for Disney Accelerator 2025; no disclosed external funding rounds",
+    "country_hq": "Singapore (operational HQ); Beijing (development/parent)",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Alternate handle variant in DramaBox's multi-account TikTok cluster; main account is @dramaboxshorts (13.3M followers). Content is live-action vertical short dramas. Platform catalog: 2,000+ titles, mix of translated Chinese productions and 60+ US originals per year produced from LA studio with production partner Purple Filter.",
+    "revenue_model": "Per-episode coin unlocks (in-app purchases) + subscription tiers",
+    "monetization_notes": "$323M revenue in 2024; $120M Q1 2025 in-app revenue. 90M users by August 2025; 100M+ Google Play downloads. Disney Accelerator participant July 2025.",
+    "notable_series": [
+      {
+        "title": "Various (2,000+ catalog)",
+        "note": "Mix of translated Chinese duanju and US originals; no single flagship series identified for this sub-account"
+      }
+    ],
+    "links": {
+      "website": "https://www.dramabox.com/",
+      "app_store": "https://play.google.com/store/apps/details?id=com.zyhwplatform.shortplay",
+      "wikipedia": "https://en.wikipedia.org/wiki/DramaBox",
+      "other_socials": [
+        "@dramaboxshorts (main TikTok, 13.3M followers)",
+        "@dramabox_us (TikTok US account)",
+        "@dramabox_official (Instagram)"
+      ],
+      "news": [
+        "https://en.wikipedia.org/wiki/DramaBox",
+        "https://entertainlens.com/chinese-short-drama-apps-us-market/"
+      ]
+    },
+    "summary": "Alternate TikTok handle in DramaBox's multi-account cluster (alongside @dramaboxshorts and @dramabox_us). DramaBox is one of the two largest vertical short-drama platforms globally, operated by StoryMatrix Pte. Ltd. (Singapore subsidiary of Beijing-based Dianzhong Technology). $323M revenue in 2024, selected for Disney Accelerator 2025, 90M users.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DramaBox",
+      "https://www.dramabox.com/",
+      "https://entertainlens.com/chinese-short-drama-apps-us-market/"
+    ]
+  },
+  {
+    "username": "ryanhayes_dramawave",
+    "display_name": "Owen (DramaWave character account)",
+    "entity_type": "network_subaccount",
+    "parent_company": "DramaWave (operated by Skywork AI, subsidiary of Kunlun World Wide / Kunlun Tech Co., Ltd.)",
+    "ownership": "subsidiary",
+    "stock_ticker": "300418.SZ (Kunlun Tech, Shenzhen Stock Exchange)",
+    "funding": "Publicly traded parent (Kunlun Tech listed SZSE 2015)",
+    "country_hq": "Los Angeles, USA (DramaWave HQ); Beijing (Kunlun Tech HQ)",
+    "founded_year": 2024,
+    "team_size_est": "501-1000 (DramaWave per LinkedIn)",
+    "num_creators_est": null,
+    "is_ai_generated": "partial",
+    "production_model": "Character-POV TikTok sub-account posting as the 'Owen' protagonist from the BL short-drama series 'Pucked by My Hockey Rival'. Counterpart to @ethanwalker_dramawave (David). DramaWave's platform offers both live-action series and 1,000+ AI-generated titles; this series appears live-action with AI-dubbed multilingual variants.",
+    "revenue_model": "Drives downloads to DramaWave app; coin unlock per episode + subscription",
+    "monetization_notes": "DramaWave ARR exceeded $240M by Q2 2025; 10M+ MAU; 30M+ total downloads; official TikTok @dramawaveapp has 1.7M followers (ranked #2 in short drama apps).",
+    "notable_series": [
+      {
+        "title": "Pucked by My Hockey Rival",
+        "note": "BL enemies-to-lovers hockey rivalry short drama; Owen character account; exclusively on DramaWave; coin/subscription unlock"
+      }
+    ],
+    "links": {
+      "website": "https://mydramawave.com/",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "@dramawaveapp (official TikTok, 1.7M followers)",
+        "@ethanwalker_dramawave (co-character account, David)"
+      ],
+      "news": [
+        "https://www.webull.com/news/13407737315156992"
+      ]
+    },
+    "summary": "Character-POV TikTok sub-account operated by DramaWave (Skywork AI / Kunlun Tech, SZSE: 300418) posting as Owen from the BL series 'Pucked by My Hockey Rival'. DramaWave launched September 2024 and by Q2 2025 exceeded $240M ARR. The paired character-account strategy (@ryanhayes_dramawave + @ethanwalker_dramawave) builds character-specific audience communities to drive series engagement and app installs.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.webull.com/news/13407737315156992",
+      "https://www.linkedin.com/company/dramawave",
+      "https://www.tiktok.com/discover/dramawave-oyuncular%C4%B1"
+    ]
+  },
+  {
+    "username": "ethanwalker_dramawave",
+    "display_name": "David (DramaWave character account)",
+    "entity_type": "network_subaccount",
+    "parent_company": "DramaWave (operated by Skywork AI, subsidiary of Kunlun World Wide / Kunlun Tech Co., Ltd.)",
+    "ownership": "subsidiary",
+    "stock_ticker": "300418.SZ (Kunlun Tech, Shenzhen Stock Exchange)",
+    "funding": "Publicly traded parent (Kunlun Tech listed SZSE 2015)",
+    "country_hq": "Los Angeles, USA (DramaWave HQ); Beijing (Kunlun Tech HQ)",
+    "founded_year": 2024,
+    "team_size_est": "501-1000 (DramaWave per LinkedIn)",
+    "num_creators_est": null,
+    "is_ai_generated": "partial",
+    "production_model": "Character-POV TikTok sub-account posting as the 'David' protagonist from 'Pucked by My Hockey Rival'. Mirror account to @ryanhayes_dramawave (Owen). Same production infrastructure as the Owen account; both are formal DramaWave-operated network sub-accounts, not fan creations.",
+    "revenue_model": "Drives downloads to DramaWave app; coin unlock per episode + subscription",
+    "monetization_notes": "Same platform metrics as @ryanhayes_dramawave: DramaWave ARR >$240M (Q2 2025), 10M+ MAU.",
+    "notable_series": [
+      {
+        "title": "Pucked by My Hockey Rival",
+        "note": "BL short drama; David character account; paired with Owen/@ryanhayes_dramawave; multi-episode series on DramaWave app"
+      }
+    ],
+    "links": {
+      "website": "https://mydramawave.com/",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "@dramawaveapp (official TikTok)",
+        "@ryanhayes_dramawave (co-character account, Owen)"
+      ],
+      "news": [
+        "https://www.webull.com/news/13407737315156992"
+      ]
+    },
+    "summary": "Character-POV TikTok sub-account operated by DramaWave (Skywork AI / Kunlun Tech) posting as David from 'Pucked by My Hockey Rival'. Structural twin to @ryanhayes_dramawave. Both accounts form a two-handle pair designed to let fans follow their preferred character's POV separately — a social extension of the series designed to deepen engagement and drive app installs.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.webull.com/news/13407737315156992",
+      "https://www.linkedin.com/company/dramawave",
+      "https://www.tiktok.com/discover/owen-and-david-hockey-rival-dramawave-full-story"
+    ]
+  },
+  {
+    "username": "goodshort_official",
+    "display_name": "GoodShort Official",
+    "entity_type": "network_subaccount",
+    "parent_company": "Singapore New Reading Technology Pte. Ltd. (also operates GoodNovel and MegaNovel)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "No disclosed funding rounds (private; Crunchbase/Tracxn show no investment history)",
+    "country_hq": "Singapore (8 Temasek Blvd, Suntec Tower Three, Singapore 038988); offices in LA and NY",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": null,
+    "is_ai_generated": "partial",
+    "production_model": "Official brand TikTok handle for the GoodShort app; distinct from @goodshort_video (content-only handle). Posts series clips as CTAs to drive app downloads. Content is primarily live-action short dramas adapted from GoodNovel IP library or original productions; AI dubbing used for localization.",
+    "revenue_model": "App in-app purchases + subscriptions + advertising",
+    "monetization_notes": "GoodShort entered US market 2023; 11 languages; offices in LA and NY; co-founded by Brenda Cheong (16+ years mobile internet experience). Platform uses GoodNovel's IP library (800K+ titles) as adaptation pipeline.",
+    "notable_series": [
+      {
+        "title": "Blood and Bones of the Disowned Daughter",
+        "note": "Revenge drama; framed-for-murder premise"
+      },
+      {
+        "title": "The Queen Strikes Back with Three Tycoons",
+        "note": "Romance drama"
+      },
+      {
+        "title": "You Messed With The Wrong Nerd",
+        "note": "Comedy series"
+      }
+    ],
+    "links": {
+      "website": "https://www.goodshort.com/",
+      "app_store": "https://apps.apple.com/us/app/goodshort-short-dramas-hub/id6448176203",
+      "wikipedia": null,
+      "other_socials": [
+        "@goodshortdrama (Instagram)",
+        "@goodshort_video (TikTok content handle)",
+        "@goodshort_portugal (regional TikTok)"
+      ],
+      "news": [
+        "https://www.forbes.com/sites/dominiquefluker/2026/05/02/whats-driving-the-microdrama-surge-goodshort-co-founder-brenda-cheong-breaks-it-down/"
+      ]
+    },
+    "summary": "Official brand TikTok handle for GoodShort, a Singapore-based vertical short-drama platform. Parent entity is Singapore New Reading Technology Pte. Ltd. (incorporated 2019), which also operates GoodNovel (IP source) and MegaNovel. Note: GoodShort is NOT a COL Group product — it is an independent Singapore entity. Co-founder Brenda Cheong; US market entry 2023; 11-language ecosystem.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.forbes.com/sites/dominiquefluker/2026/05/02/whats-driving-the-microdrama-surge-goodshort-co-founder-brenda-cheong-breaks-it-down/",
+      "https://www.sgpbusiness.com/company/Singapore-New-Reading-Technology-Pte-Ltd",
+      "https://www.goodshort.com/"
+    ]
+  },
+  {
+    "username": "goodshort_portugal",
+    "display_name": "GoodShort Portugal",
+    "entity_type": "network_subaccount",
+    "parent_company": "Singapore New Reading Technology Pte. Ltd.",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "No disclosed funding rounds",
+    "country_hq": "Singapore",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": null,
+    "is_ai_generated": "partial",
+    "production_model": "Territory-specific TikTok sub-account targeting Portuguese-language audiences (Brazil + Portugal). Posts dubbed short drama clips with app download CTAs using series-specific search codes (e.g. '629265', '450342'). Content likely AI-dubbed from source language into Portuguese.",
+    "revenue_model": "Drives downloads to GoodShort app; same in-app purchase + subscription model as parent",
+    "monetization_notes": "Confirms GoodShort's multi-account, multi-territory TikTok distribution strategy. Brazilian market targeted based on hashtag use (#brazi). Series codes indicate deep-link system into app catalog.",
+    "notable_series": [
+      {
+        "title": "Não Desafie a Senhora Bilionária",
+        "note": "Portuguese dub: 'Don't Challenge the Billionaire Lady'; multiple episodes posted"
+      },
+      {
+        "title": "O Retorno Da Serena",
+        "note": "Portuguese arc; 'Serena Returns'"
+      }
+    ],
+    "links": {
+      "website": "https://www.goodshort.com/",
+      "app_store": "https://play.google.com/store/apps/details?id=com.newreading.goodreels",
+      "wikipedia": null,
+      "other_socials": [
+        "@goodshort_official (brand TikTok)",
+        "@goodshortdrama (Instagram)"
+      ],
+      "news": []
+    },
+    "summary": "Localized Portuguese-language TikTok sub-account operated by GoodShort (Singapore New Reading Technology Pte. Ltd.). Posts dubbed short drama clip previews with app series codes for full-episode access. Evidences GoodShort's systematic multi-territory account strategy: distinct handles per language market rather than one global account.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@goodshort_portugal/video/7477100068890266922",
+      "https://www.tiktok.com/@goodshort_portugal/video/7649676063668276493"
+    ]
+  },
+  {
+    "username": "mangaexplaintime",
+    "display_name": "Manga Explain Time",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": "unknown",
+    "team_size_est": "1",
+    "num_creators_est": 1,
+    "is_ai_generated": "partial",
+    "production_model": "Serialized manhwa recap narration account; posts daily-episodic videos each ending on a cliffhanger, replicating episodic drama serial format. Multiple concurrent story arcs organized into TikTok playlists. Narration style suggests AI text-to-speech; artwork sourced from original manhwa publications.",
+    "revenue_model": "TikTok Creator Rewards Program; possibly YouTube channel cross-posting",
+    "monetization_notes": "Estimated mid-5-figure follower count. No branded deals or sponsorships identified.",
+    "notable_series": [
+      {
+        "title": "She Faked Madness for a Decade Until the War Hero Discovered Her Secret",
+        "note": "50+ consecutive daily episodes; medieval fantasy dark romance manhwa; most prominent identified series"
+      }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [],
+      "news": []
+    },
+    "summary": "Individual TikTok creator producing serialized manhwa recap videos structured as episodic dramas. The flagship series ran 50+ daily parts with cliffhanger endings — functionally identical to a traditional episodic drama serial. Uses playlist organization for multi-series management. Likely deploys AI narration tools prevalent in the manhwa recap niche.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@mangaexplaintime/video/7534722625986170125",
+      "https://www.tiktok.com/@mangaexplaintime/video/7534494181683711246"
+    ]
+  },
+  {
+    "username": "carlmanhwarecap",
+    "display_name": "Carl Manhwa Recap",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": "unknown",
+    "team_size_est": "1",
+    "num_creators_est": 1,
+    "is_ai_generated": "partial",
+    "production_model": "Serialized manhwa recap; organizes full story arcs into TikTok 'Favorites' collection folders by series title, enabling binge-watching. Part-numbered video format; multiple simultaneous storylines. Video captions include explicit disclaimer of non-ownership of source material and requests for comments as motivation signals. Likely uses AI voiceover.",
+    "revenue_model": "TikTok Creator Rewards Program",
+    "monetization_notes": "Sub-100K follower count estimated. Creator actively solicits comments to sustain production motivation, suggesting small but engaged audience.",
+    "notable_series": [
+      {
+        "title": "Regressor of the Fallen Family",
+        "note": "15+ parts; regression/timeline-reset redemption arc manhwa"
+      },
+      {
+        "title": "Skill Master Level Up",
+        "note": "Dungeon-clearing protagonist gaining rare/unique skills; 11+ parts"
+      }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [],
+      "news": []
+    },
+    "summary": "Individual TikTok creator producing serialized manhwa recaps with a systematic playlist organization system. Carl organizes each series into a named collection folder so viewers can binge a full story arc. Covers multiple simultaneous manhwa series in part-numbered format. Likely AI voiceover. Explicitly non-commercial fan work with attribution.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@carlmanhwarecap/video/7514085051773095176",
+      "https://www.tiktok.com/@carlmanhwarecap/video/7512756931476327698"
+    ]
+  },
+  {
+    "username": "anime.entermedia",
+    "display_name": "APOSTLE_MANWHA",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": "unknown",
+    "team_size_est": "1",
+    "num_creators_est": 1,
+    "is_ai_generated": "partial",
+    "production_model": "High-volume manhwa and anime recap account. Narration uses first-person protagonist voice with detailed world-building exposition. Tags include 'the manhwa man', 'anicap', 'mangacap', 'manhwarecomendation' — signals embedding in the broader manhwa recap creator community. Likely AI narration with source manhwa/anime artwork panels. Covers isekai, overpowered-protagonist, school-action, and mercenary-enrollment genres.",
+    "revenue_model": "TikTok Creator Rewards Program",
+    "monetization_notes": "Follower count unknown. High-volume posting strategy typical of monetization-optimized recap channels. No sponsored content identified.",
+    "notable_series": [
+      {
+        "title": "Valhalla Academy arc",
+        "note": "World's strongest hero reincarnated 300 years later; academy infiltration arc; isekai manhwa"
+      },
+      {
+        "title": "Dual Bloodline Marine",
+        "note": "Protagonist inherits both Immortal healing and Shapeshifter strength bloodlines; military training arc"
+      },
+      {
+        "title": "Mercenary Enrollment recaps",
+        "note": "School-action manhwa; 'mercenary enrollment' tag consistently used"
+      }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [],
+      "news": []
+    },
+    "summary": "Individual TikTok creator under the APOSTLE_MANWHA display name, producing high-volume manhwa and anime recaps in first-person protagonist narrative voice. Covers overpowered-protagonist isekai and school-action manhwa. Embeds in the manhwa recap sub-niche through community tags ('the manhwa man', 'anicap'). Likely AI narration.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@anime.entermedia/video/7604032540973976853",
+      "https://www.tiktok.com/@anime.entermedia/video/7584407549525429524",
+      "https://www.tiktok.com/@anime.entermedia/video/7582173545019559189"
+    ]
+  },
+  {
+    "username": "cjseize",
+    "display_name": "CJSeize",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": "unknown",
+    "team_size_est": "1",
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "One-person fandub operation: CJSeize voices all characters himself for serialized weekly episodes adapting the 'Love Bites' Webtoon. Non-commercial fan work with explicit attribution to original Webtoon creators and encouragement to read the official comic. Human voice acting explicitly self-described in each video caption.",
+    "revenue_model": "TikTok Creator Rewards Program; likely YouTube AdSense via cross-posted videos",
+    "monetization_notes": "Estimated low-5-figure follower count. Non-commercial fan production — no monetization from the IP itself. Standard TikTok/YouTube creator revenue only.",
+    "notable_series": [
+      {
+        "title": "Love Bites (Fandub)",
+        "note": "Webtoon by Anzai, Ele, Saisho, Jun, Eve Greenwood, Sarah Wang & Mitzi Lovelace; adapted from Wattpad novel 'Bite Me' by Alicia Wallace; vampire/werewolf romance; 59+ serialized parts ongoing"
+      }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [],
+      "news": []
+    },
+    "summary": "Individual TikTok creator producing a one-person voice-acted fandub of the 'Love Bites' Webtoon (vampire/werewolf teen romance). Every character voice is performed by CJSeize himself — explicitly stated in each episode description. 59+ serialized parts posted. Non-commercial fan work with consistent attribution. Stands apart from the AI-narrated manhwa recap accounts: this is human performance art, not AI content generation.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@cjseize/video/7535484430836682006",
+      "https://www.tiktok.com/@cjseize/video/7527316306819927318",
+      "https://www.tiktok.com/@cjseize/video/7535483911388941590"
+    ]
+  }
+]

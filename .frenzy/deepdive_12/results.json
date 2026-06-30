@@ -1,0 +1,422 @@
+[
+  {
+    "username": "noahfearnley",
+    "display_name": "Noah Fearnley",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "US",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Freelance actor appearing in short vertical dramas produced by platforms including ReelShort (Crazy Maple Studio), Shortmax, and Fanfix Studios; also now crossover into mainstream TV/film.",
+    "revenue_model": "Per-project acting fees from platform studios; TikTok creator monetization; possible brand deals.",
+    "monetization_notes": "Engaged primarily by ReelShort (Crazy Maple Studio) for lead male roles in billionaire/alpha/mafia vertical dramas. Also cast in FX's Love Story (playing Michael Bergin) and the 2026 feature film Mercy (starring Chris Pratt). Launched THOROBRD clothing brand as side business.",
+    "notable_series": [
+      { "title": "Caldwell Academy", "note": "Fanfix Studios, 2026; cast alongside Grace Swanson and Mariah Moss; production confirmed with BTS footage." },
+      { "title": "Escorting the Heiress", "note": "ReelShort production with Ashley Michelle Grant." },
+      { "title": "Fated to the Alpha", "note": "ReelShort production with Maria Barseghian." },
+      { "title": "The Virgin's Bucket List", "note": "ReelShort production with Maria Barseghian." },
+      { "title": "Driven To Love", "note": "ReelShort production with Grace Woods Swanson." },
+      { "title": "Scents and Sensibility: Two Fated Mates", "note": "ReelShort production with Grace Woods Swanson." }
+    ],
+    "links": {
+      "website": "https://www.noahfearnleyofficial.com/",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@noahfearnley",
+        "https://www.imdb.com/name/nm10885467/",
+        "https://www.themoviedb.org/person/3210444-noah-fearnley"
+      ],
+      "news": [
+        "https://www.reelshort.com/fandom/noah-fearnley-actor-01-2/",
+        "https://www.reelshort.com/tags/movie-actors/noah-fearnley-movies-676d21074582b53a1408167d"
+      ]
+    },
+    "summary": "American actor born June 28, 1999, in Orange, Connecticut. Trained at Tampa's Actors School; appeared in 50+ vertical short dramas primarily for ReelShort (Crazy Maple Studio), where he plays alpha/billionaire male leads. Now bridging into mainstream with FX's Love Story and the 2026 Lionsgate film Mercy alongside Chris Pratt. One of the most recognizable English-language micro-drama actors.",
+    "confidence": "high",
+    "sources": [
+      "https://www.reelshort.com/fandom/noah-fearnley-actor-01-2/",
+      "https://www.imdb.com/name/nm10885467/",
+      "https://www.noahfearnleyofficial.com/",
+      "https://www.tiktok.com/discover/noah-fearnley-fanfix-studios"
+    ]
+  },
+  {
+    "username": "moboreelsdramaseries",
+    "display_name": "MoboReels Drama Series",
+    "entity_type": "platform_app",
+    "parent_company": "CHANGDU (HK) TECHNOLOGY LIMITED",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "HK",
+    "founded_year": "2018",
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "no",
+    "production_model": "Aggregates Chinese-origin short dramas (billionaire/CEO, mafia, reverse romance) with English/multi-language subtitles; supplemented with original productions. TikTok account posts episode clips to drive app downloads.",
+    "revenue_model": "Freemium: coins for per-episode unlocks; VIP subscription tiers.",
+    "monetization_notes": "Coin packs $9.99-$49.99. Weekly VIP $29.99; Monthly VIP $49.99. 38,000+ App Store ratings at 4.6 stars. Supports 20+ languages. App package ID: com.changdu.mobovideo. Copyright 2018-present.",
+    "notable_series": [
+      { "title": "The CEO's Cinderella", "note": "In-app series code 684493; Cinderella-trope CEO romance." }
+    ],
+    "links": {
+      "website": "https://www.moboreels.com/",
+      "app_store": "https://apps.apple.com/us/app/moboreels-short-drama-series/id6450243852",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.youtube.com/@MoboReelsShorts",
+        "https://www.facebook.com/profile.php?id=61586462964588"
+      ],
+      "news": [
+        "https://www.facebook.com/61552721621400/posts/in-april-2025-the-app-moboreels-under-changdu-technology-became-popular-due-to-i/122203805696090720/"
+      ]
+    },
+    "summary": "Short drama streaming app operated by Hong Kong-registered CHANGDU (HK) TECHNOLOGY LIMITED (copyright from 2018), with a US entity at 1417 Horseshoe Dr, North Bellmore, NY. Catalogs Chinese-origin billionaire/mafia romance dramas with English and 20+ language subtitles. TikTok account @moboreelsdramaseries clips episodes to drive app installs. Revenue via coin packs and expensive VIP subscriptions.",
+    "confidence": "medium",
+    "sources": [
+      "https://apps.apple.com/us/app/moboreels-short-drama-series/id6450243852",
+      "https://play.google.com/store/apps/details?id=com.changdu.mobovideo",
+      "https://www.moboreels.com/",
+      "https://mwm.ai/apps/moboreels-good-drama-series/6450243852"
+    ]
+  },
+  {
+    "username": "flareflowapp",
+    "display_name": "FlareFlow 1-Minute Dramas",
+    "entity_type": "platform_app",
+    "parent_company": "COL Group Co., Ltd. (via COL Group International)",
+    "ownership": "subsidiary",
+    "stock_ticker": "300364.SZ",
+    "funding": "Funded directly by COL Group; est. $36M-$45M production investment in 2026 alone.",
+    "country_hq": "SG",
+    "founded_year": "2025",
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "COL Group's own international microdrama platform (distinct from ReelShort joint venture). Produces 1-minute original dramas at ~$200K-$250K/series, targeting 180 originals in 2026. Offices in Singapore, Los Angeles, and Beijing. CEO: James Wang. COL Group Chairman: Ray Tong.",
+    "revenue_model": "Freemium: subscriptions ($4.99-$39.99), coin/episode purchases; TikTok clips drive app downloads.",
+    "monetization_notes": "Launched April 2025; 33M registered users (per Variety, April 2026); 170+ regions. Has AI-integrated features including AI likeness licensing deals (e.g., Neymar AI likeness for World Cup content). Registered in Singapore March 7, 2025 at 10 Anson Road #27-03, International Plaza.",
+    "notable_series": [
+      { "title": "Never Divorce a Billionaire Wife", "note": "Flagship revenge/billionaire title promoted on TikTok." }
+    ],
+    "links": {
+      "website": "https://flareflow.tv/",
+      "app_store": "https://apps.apple.com/us/app/flareflow/id6744237126",
+      "wikipedia": "https://en.wikipedia.org/wiki/COL_Group",
+      "other_socials": [
+        "https://www.tiktok.com/@flareflowapp"
+      ],
+      "news": [
+        "https://www.contentasia.tv/news/col-group-ups-flareflow-microdrama-production-180-series-2026-80-leap-originals-could-mean-est",
+        "https://finance.yahoo.com/news/flareflow-adds-blockbuster-titles-col-011000687.html",
+        "https://www.hollywoodreporter.com/business/business-news/neymar-ai-microdrama-flareflow-world-cup-1236622922/"
+      ]
+    },
+    "summary": "COL Group's (300364.SZ) directly owned international short-drama platform — not to be confused with ReelShort, which is a separate 49%-owned joint venture. FlareFlow was incorporated in Singapore in March 2025 and launched in April 2025. By April 2026 it had 33M registered users across 170+ regions and was targeting 180 original 1-minute dramas for 2026 at an estimated $36M-$45M total production cost.",
+    "confidence": "high",
+    "sources": [
+      "https://www.contentasia.tv/news/col-group-ups-flareflow-microdrama-production-180-series-2026-80-leap-originals-could-mean-est",
+      "https://finance.yahoo.com/news/flareflow-adds-blockbuster-titles-col-011000687.html",
+      "https://recordowl.com/company/flareflow-pte-ltd",
+      "https://apps.apple.com/us/app/flareflow/id6744237126",
+      "https://en.wikipedia.org/wiki/COL_Group",
+      "https://medium.com/real-reel/beyond-reelshort-col-global-short-drama-1eb0d1ce2dcc"
+    ]
+  },
+  {
+    "username": "reelshort_video",
+    "display_name": "ReelShort APP (Indonesia account)",
+    "entity_type": "network_subaccount",
+    "parent_company": "Crazy Maple Studio (49% owned by COL Group Co., Ltd.)",
+    "ownership": "subsidiary",
+    "stock_ticker": "300364.SZ",
+    "funding": "COL Group holds 49% of Crazy Maple Studio; CMS has operated independently since 2023.",
+    "country_hq": "US",
+    "founded_year": "2017",
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "no",
+    "production_model": "ReelShort platform distributes Chinese-origin and English-produced short dramas. This TikTok account (@reelshort_video) is the Indonesia-market sub-account, posting Indonesian-subtitled clips to capture SEA market. ReelShort's global flagship is @reelshortapp.",
+    "revenue_model": "Freemium: coins purchased to unlock episodes; advertising. ReelShort generated ~$700M globally in 2025.",
+    "monetization_notes": "ReelShort launched August 2022. By 2025: 370M+ total downloads, ~$700M gross consumer revenue. Indonesia is ReelShort's largest SEA market. The Indonesia account reflects ReelShort's market-specific localization strategy.",
+    "notable_series": [
+      { "title": "Various Indonesian-subtitled titles", "note": "No single flagship; catalog mirrors global ReelShort library with Indonesian subtitle localization." }
+    ],
+    "links": {
+      "website": "https://www.reelshort.com/",
+      "app_store": "https://apps.apple.com/jm/app/reelshort-stream-drama-tv/id1636235979",
+      "wikipedia": "https://en.wikipedia.org/wiki/ReelShort",
+      "other_socials": [
+        "https://www.tiktok.com/@reelshort_video"
+      ],
+      "news": [
+        "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/",
+        "https://deadline.com/2025/08/china-col-group-unveils-micro-drama-distribution-hub-reelshort-1236491273/",
+        "https://streamlined.news/microdrama-industry-saviour-or-the-end-of-content-as-we-know-it/"
+      ]
+    },
+    "summary": "Market-specific TikTok sub-account for ReelShort targeting Indonesian audiences. ReelShort is the world's highest-grossing short-drama app (~$700M in 2025), operated by Crazy Maple Studio (Sunnyvale, CA, founded 2017), which is 49% owned by COL Group (Shenzhen-listed, 300364.SZ). Indonesia is ReelShort's largest SEA market, warranting a dedicated localized account alongside the global @reelshortapp handle.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ReelShort",
+      "https://baike.baidu.com/en/item/Reelshort/1437714",
+      "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/",
+      "https://medium.com/real-reel/beyond-reelshort-col-global-short-drama-1eb0d1ce2dcc"
+    ]
+  },
+  {
+    "username": "stardusttv_dramas",
+    "display_name": "StardustTV Dramas (Japan account)",
+    "entity_type": "network_subaccount",
+    "parent_company": "Hongxing Media Co., Limited (HK); ultimate parent: Jiangxi Xiuyuan Qiusuo Network Technology Co., Ltd (China)",
+    "ownership": "subsidiary",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "HK",
+    "founded_year": "unknown",
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "StardustTV is a multi-region short drama streaming platform distributing Chinese-produced content. App Store description explicitly calls content 'AI-assisted short dramas.' Japan-market TikTok account (@stardusttv_dramas) posts Japanese-dubbed or subtitled clips of mafia/hidden-identity/bodyguard dramas.",
+    "revenue_model": "Freemium: weekly subscriptions ($19.99-$29.99), coin packages ($4.99-$19.99); advertising.",
+    "monetization_notes": "App has 73,000+ App Store ratings at 4.7 stars — large user base despite high subscription cost. Weekly pricing is significantly higher than competitors (common user complaint). Supports 15 languages. Contact: updates@stardust-tv.com.",
+    "notable_series": [
+      { "title": "Hidden-identity bodyguard/underworld boss series", "note": "Core genre for Japan account: bodyguard reveals he is an underworld boss; hidden-identity mafia tropes." }
+    ],
+    "links": {
+      "website": "https://www.stardusttv.net/",
+      "app_store": "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@stardusttv_dramas",
+        "https://stardust-tv.com/"
+      ],
+      "news": [
+        "https://appmagic.rocks/publisher/stardusttv/1_StardustTV/?hl=en",
+        "https://zhll.com/dir/2867.html"
+      ]
+    },
+    "summary": "Japan-market TikTok sub-account for StardustTV, a Chinese-origin short-drama platform operated by Hong Kong-registered Hongxing Media Co., Limited (subsidiary of Jiangxi, China-based Xiuyuan Qiusuo Network Technology Co., Ltd). App Store describes it as 'AI-assisted short dramas,' supporting 15 languages. Targets Japanese audience with mafia/hidden-identity/bodyguard content. Premium-priced subscriptions ($19.99-$29.99/week) with 73K+ ratings.",
+    "confidence": "medium",
+    "sources": [
+      "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "https://www.stardusttv.net/partnercompany.html",
+      "https://appmagic.rocks/publisher/stardusttv/1_StardustTV/?hl=en",
+      "https://zhll.com/dir/2867.html"
+    ]
+  },
+  {
+    "username": "comsuonshorts",
+    "display_name": "Cơm Sườn Shorts",
+    "entity_type": "network_subaccount",
+    "parent_company": "YeaH1 Group Corporation",
+    "ownership": "public",
+    "stock_ticker": "YEG.VN",
+    "funding": "Publicly listed on Ho Chi Minh Stock Exchange since June 2018.",
+    "country_hq": "VN",
+    "founded_year": "2006",
+    "team_size_est": "large (YeaH1 employs hundreds; Vietnam's largest media network)",
+    "num_creators_est": "hundreds (YeaH1 operates 100+ YouTube channels and 40M+ cross-platform subscribers)",
+    "is_ai_generated": "no",
+    "production_model": "Vietnamese short films produced under the 'Cơm Sườn' (Rice & Spare Ribs) sub-brand, one of multiple YeaH1 digital sub-accounts. YeaH1 uses a multi-account TikTok strategy to maximize reach for its phim ngắn (short film) productions — each sub-brand targets a niche audience.",
+    "revenue_model": "Ad-supported (YeaH1 operates one of Vietnam's largest digital advertising networks); brand deals; TV production revenue.",
+    "monetization_notes": "YeaH1 Group revenue approximately $63M TTM (April 2026); net profit ~$5M in 2024 with revenue >1 trillion dong. In 2025, Sony Music purchased 49% of YeaH1's music unit (1Label JSC). Cơm Sườn sub-brand uses hashtags #YeaH1 #yeah1digital #ComSuon on TikTok.",
+    "notable_series": [
+      { "title": "Cơm Sườn short film series", "note": "Family drama / everyday life short films under the Cơm Sườn sub-brand." },
+      { "title": "Tình Đầu Là Sói (TDLS)", "note": "Werewolf romance phim ngắn released across YeaH1 accounts with two different endings on TikTok vs YouTube." }
+    ],
+    "links": {
+      "website": "https://yeah1.com/",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@comsuonshorts",
+        "https://www.tiktok.com/@yeah1phimviet",
+        "https://www.youtube.com/channel/UCugWlzSUX_84r2bT6oQOrNg",
+        "https://www.youtube.com/@YeaH1SHORTS"
+      ],
+      "news": [
+        "https://theinvestor.vn/vietnam-media-giant-yeah1-profits-handsomely-from-tv-shows-divestments-d13306.html",
+        "https://finance.yahoo.com/quote/YEG.VN/",
+        "https://www.musicbusinessworldwide.com/sony-music-buys-49-stake-in-music-unit-of-vietnam-media-giant-yeah1-companies-launch-new-sye-holdings-joint-venture/"
+      ]
+    },
+    "summary": "TikTok sub-brand account for 'Cơm Sườn' (Rice & Spare Ribs), a Vietnamese family drama short film series produced by YeaH1 Group Corporation — Vietnam's largest media company, publicly listed on Ho Chi Minh Stock Exchange (YEG.VN) since 2018, founded 2006 in Ho Chi Minh City. YeaH1 operates 100+ YouTube channels, 4 TV channels, and 40M+ subscribers, with ~$63M TTM revenue. Sony Music purchased 49% of YeaH1's music unit in 2025.",
+    "confidence": "high",
+    "sources": [
+      "https://www.crunchbase.com/organization/yeah1-group",
+      "https://finance.yahoo.com/quote/YEG.VN/",
+      "https://stockanalysis.com/quote/hose/YEG/company/",
+      "https://theinvestor.vn/vietnam-media-giant-yeah1-profits-handsomely-from-tv-shows-divestments-d13306.html",
+      "https://www.tiktok.com/@comsuonshorts/video/7491136976536603912"
+    ]
+  },
+  {
+    "username": "afteryumfilmmm",
+    "display_name": "afteryumfilm (secondary account)",
+    "entity_type": "studio",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "TH",
+    "founded_year": "unknown",
+    "team_size_est": "small (estimated 3-10 based on production scope)",
+    "num_creators_est": "1-2 lead creators with small cast/crew",
+    "is_ai_generated": "no",
+    "production_model": "Original Thai LGBTQ comedy-drama short series ('ละครกะเทยธรรม' = LGBTQ Morality Drama). Each episode is 1-3 parts, ~1-2 minutes each, exploring social themes from an LGBTQ perspective. Multi-account TikTok strategy: primary @afteryumfilm (1.2M followers, 26M likes) and secondary overflow @afteryumfilmmm (~100K) to circumvent single-account reach limits.",
+    "revenue_model": "TikTok creator monetization; brand sponsorships; award recognition boosts brand value.",
+    "monetization_notes": "Won Best Entertainment Influencer at Thailand Influencer Awards 2025. Primary account @afteryumfilm has 1.2M followers and 26M likes — significantly larger than this secondary account. Series has 18+ episodes documented.",
+    "notable_series": [
+      { "title": "ละครกะเทยธรรม", "note": "LGBTQ Morality Drama — episodic Thai short series where wrongdoers face consequences; blends comedy with social commentary. 18+ episodes confirmed." }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@afteryumfilm",
+        "https://www.tiktok.com/@afteryumfilmmm"
+      ],
+      "news": [
+        "https://adaddictth.com/news/winners-Thailand-Influencer-Awards-2025",
+        "https://9conversations.co/short-dramas/"
+      ]
+    },
+    "summary": "Secondary TikTok overflow account for the Thai independent production brand 'afteryumfilm,' which produces the episodic LGBTQ comedy-drama series 'ละครกะเทยธรรม' (LGBTQ Morality Drama). Primary account @afteryumfilm has 1.2M followers. The @afteryumfilmmm handle extends reach per the standard Thai multi-account short-drama strategy. Won Best Entertainment Influencer at Thailand Influencer Awards 2025. No corporate parent — independent creator-studio.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@afteryumfilm",
+      "https://adaddictth.com/news/winners-Thailand-Influencer-Awards-2025",
+      "https://9conversations.co/short-dramas/"
+    ]
+  },
+  {
+    "username": "bennygreenheart",
+    "display_name": "Benny Green Heart",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "US",
+    "founded_year": "unknown",
+    "team_size_est": "1",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Solo anime enthusiast content creator posting commentary, reactions, editing, and recommendation videos about popular anime series on TikTok and YouTube.",
+    "revenue_model": "TikTok creator monetization; YouTube channel ad revenue; possible brand sponsorships.",
+    "monetization_notes": "TikTok: 90.7K followers. YouTube channel 'BENNY GREENHEART' present. X/Twitter handle @BennyGreenheart. Not a short-drama producer — an anime commentary/fan account. Bio: 'I Like Anime A Lil Bit.'",
+    "notable_series": [
+      { "title": "Anime commentary/reaction content", "note": "Covers series including Bleach, One Piece, Neon Genesis Evangelion, and others." }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@bennygreenheart",
+        "https://www.youtube.com/c/BennyGreenheart",
+        "https://x.com/BennyGreenheart"
+      ],
+      "news": [
+        "https://creators.feedspot.com/anime_tiktok_influencers/"
+      ]
+    },
+    "summary": "Solo anime enthusiast content creator (@bennygreenheart, 90.7K TikTok followers) posting anime commentary, edits, and recommendations. Also present on YouTube (BENNY GREENHEART) and X/Twitter. Not a narrative drama producer — general anime fandom/commentary content. Limited verifiable biographical data beyond platform presence.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@bennygreenheart",
+      "https://x.com/BennyGreenheart",
+      "https://www.youtube.com/c/BennyGreenheart",
+      "https://creators.feedspot.com/anime_tiktok_influencers/"
+    ]
+  },
+  {
+    "username": "deadriyah",
+    "display_name": "deadriyah",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "US",
+    "founded_year": "unknown",
+    "team_size_est": "1",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Solo female creator 'Riyah' producing anime character-POV skits, comedic retelling of anime storylines, and full-episode reaction content. Character-as-protagonist format covers Attack on Titan, Demon Slayer, Hunter x Hunter, Frieren: Beyond Journey's End, and other popular series.",
+    "revenue_model": "TikTok creator monetization; Patreon (full episode reactions behind paywall); YouTube ad revenue.",
+    "monetization_notes": "Patreon at patreon.com/deadriyah for full reactions. YouTube: 'Dead Riyah Reacts.' Instagram @deadriyah with 63K followers. TikTok 83.9K followers. Cross-platform creator with Patreon as primary monetization layer beyond social media funds.",
+    "notable_series": [
+      { "title": "Anime character-POV skits", "note": "Recurring format: places characters from popular anime (AOT, Demon Slayer, HxH, Frieren) in new scenarios with comedic or dramatic twists." }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@deadriyah",
+        "https://www.instagram.com/deadriyah/",
+        "https://www.youtube.com/channel/UCvw-ep4dGbitzv412yyY6Vw",
+        "https://www.patreon.com/deadriyah/collections"
+      ],
+      "news": [
+        "https://izea.com/resources/anime-influencers/"
+      ]
+    },
+    "summary": "Solo female anime creator 'Riyah' (@deadriyah) with 83.9K TikTok followers, 63K Instagram followers, and a YouTube reaction channel ('Dead Riyah Reacts'). Creates comedic character-POV skits that retell anime narratives from new angles (Attack on Titan, Demon Slayer, Hunter x Hunter, Frieren). Patreon for full episode reactions is the primary revenue beyond platform monetization. No corporate affiliation.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@deadriyah",
+      "https://www.instagram.com/deadriyah/",
+      "https://www.patreon.com/deadriyah/collections",
+      "https://www.youtube.com/channel/UCvw-ep4dGbitzv412yyY6Vw"
+    ]
+  },
+  {
+    "username": "honeyreels_drama",
+    "display_name": "HoneyReels Drama",
+    "entity_type": "platform_app",
+    "parent_company": "HK YAWEN INFORMATION TECHNOLOGY LIMITED",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "HK",
+    "founded_year": "2024",
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "no",
+    "production_model": "Short drama streaming platform aggregating dramas adapted from popular web novels. TikTok account @honeyreels_drama posts clips (CEO/billionaire romance, secret-baby, wrong-bed tropes) to drive app downloads.",
+    "revenue_model": "Freemium: subscriptions (1 week, 1 month, 3 months, 12 months) plus per-episode coin unlocks.",
+    "monetization_notes": "App launched March 19, 2024. 1M+ downloads, 4.5-star rating. Company address: Rm B32 11/F WONG KING INDL BLDG 2 TAI YAU ST, Hong Kong. App ID: 6477434409 (iOS), com.yawentv.ywshortplay (Android). Website: yawentv.com. Known title 'CEO in Her Bed?!' (wrong-bed romance premise).",
+    "notable_series": [
+      { "title": "CEO in Her Bed?!", "note": "Wrong-bed romance flagship title: 'When she woke up next to a billionaire, she didn't know her life just flipped.'" },
+      { "title": "She Is My All", "note": "Referenced across HoneyReels promotional content." }
+    ],
+    "links": {
+      "website": "https://yawentv.com/",
+      "app_store": "https://apps.apple.com/us/app/honeyreels/id6477434409",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@honeyreels_drama"
+      ],
+      "news": []
+    },
+    "summary": "Short drama streaming app and TikTok clip channel operated by Hong Kong-registered HK YAWEN INFORMATION TECHNOLOGY LIMITED (Rm B32, Wong King Industrial Building). Launched March 2024, reached 1M+ downloads. Catalog focuses on CEO/billionaire romance, secret-baby, and forbidden-love dramas adapted from web novels. Freemium model with subscription tiers plus coin unlocks. No known public funding, ownership chain, or parent company beyond the HK entity.",
+    "confidence": "medium",
+    "sources": [
+      "https://apps.apple.com/us/app/honeyreels/id6477434409",
+      "https://play.google.com/store/apps/details?id=com.yawentv.ywshortplay",
+      "https://appadvice.com/app/honeyreels/6477434409",
+      "https://yawentv.com/",
+      "https://honey-reels.en.aptoide.com/app"
+    ]
+  }
+]

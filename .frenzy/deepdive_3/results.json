@@ -1,0 +1,429 @@
+[
+  {
+    "username": "abi.albian",
+    "display_name": "Abi Albian",
+    "entity_type": "solo_creator",
+    "parent_company": "Suneeday Creative (Indonesian production company; talent relationship, not employer)",
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Indonesia",
+    "founded_year": null,
+    "team_size_est": "small cast + crew (Suneeday Creative production unit)",
+    "num_creators_est": "1 lead creator + recurring cast",
+    "is_ai_generated": "no",
+    "production_model": "Live-action short-drama series shot by Suneeday Creative; Abi Albian is lead actor and primary KOL face. Episodes are serialized life/romance dramas posted natively on TikTok.",
+    "revenue_model": "Brand deals and sponsored content (e.g. Macao Government Tourism Office commissioned series); TikTok Creator Rewards; cross-platform following monetization on Instagram/YouTube.",
+    "monetization_notes": "Starred in MGTO-commissioned Indonesian mini-drama 'Love Between Time and Space' (June 2025) — a paid tourism-marketing integration series. Suneeday Creative likely handles commercial production deal flow.",
+    "notable_series": [
+      { "title": "Love Between Time and Space", "note": "Commissioned by Macao Government Tourism Office; 100M+ views, 1.4M interactions; featured Macao landmarks" },
+      { "title": "Drama Suami Istri (Husband/Wife Drama series)", "note": "Ongoing serialized relationship drama; credited to Suneeday Creative on TikTok" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.instagram.com/abi.albiann/",
+        "https://www.tiktok.com/@abi.albian"
+      ],
+      "news": [
+        "https://www.gov.mo/en/news/374637/",
+        "https://www.youtube.com/watch?v=YzSwAb4rKhs"
+      ]
+    },
+    "summary": "Abi Albian is Indonesia's leading short-drama KOL with 3.8M TikTok followers and 6.6M+ aggregate cross-platform reach. He is the on-screen talent and face of Suneeday Creative's serialized TikTok dramas. He monetizes primarily through brand-commissioned drama productions (most notably a Macao Tourism Office series that hit 100M+ views) and TikTok creator funds. Business details on Suneeday Creative are thin — English-language sources are scarce.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.gov.mo/en/news/374637/",
+      "https://www.tiktok.com/@suneedaycreative/video/7400333501880438022",
+      "https://www.tiktok.com/@abi.albian"
+    ]
+  },
+  {
+    "username": "aidramalabs.daily",
+    "display_name": "Moving into nightmares",
+    "entity_type": "studio",
+    "parent_company": "909works (informal network name; operator email: 909works.info@gmail.com)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": "unknown (likely very small; AI-generated content requires minimal headcount)",
+    "num_creators_est": "1 operator running multiple accounts",
+    "is_ai_generated": "yes",
+    "production_model": "Fully AI-generated anime-style episodic drama. The 909works operator runs a multi-account network across TikTok: @aidramalabs.daily (3.4M, horror/nightmare genre), @aidramalabs.pulse (2M), @aidramalabs.anime (1.4M), @aidramalabs_anime2 (3.5M+), plus others. Each account targets a sub-genre. Episodes are short AI anime clips with dramatic story arcs.",
+    "revenue_model": "TikTok Creator Rewards Program; potential account monetization leases (TokPortal lists @aidramalabs.live at ~$3,534/month rental value); brand/sponsorship deals.",
+    "monetization_notes": "Accounts appear on TokPortal as rentable TikTok 'passports' — a grey-market channel-leasing model. The network's high like-to-follower ratio on @aidramalabs.daily (37.4M likes vs 3.4M followers) indicates strong engagement, making these accounts valuable for brand reach. Creator identity and country entirely unknown.",
+    "notable_series": [
+      { "title": "Moving into Nightmares (ongoing horror arc)", "note": "Horror/nightmare AI anime drama on flagship account; 37.4M total likes" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@aidramalabs.daily",
+        "https://www.tiktok.com/@aidramalabs.pulse",
+        "https://www.tiktok.com/@aidramalabs.anime"
+      ],
+      "news": [
+        "https://www.tokportal.com/passport/aidramalabs.live"
+      ]
+    },
+    "summary": "Moving into nightmares is the flagship horror-drama account of the 909works AI drama network — a multi-account TikTok operation producing fully AI-generated anime episodic content. The network spans at least 5 accounts totaling 12M+ combined followers. Identity of the operator is unknown; business contact is a Gmail address. Revenue likely comes from TikTok creator rewards and potential account leasing.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@aidramalabs.daily",
+      "https://www.tokportal.com/passport/aidramalabs.live",
+      "https://www.tokportal.com/tool/tiktok-profile-analytics-checker/aidramalabs.live"
+    ]
+  },
+  {
+    "username": "tyler_warwick",
+    "display_name": "Tyler Warwick",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "New Zealand / Australia (born Auckland NZ; relocated to Melbourne AU)",
+    "founded_year": 2020,
+    "team_size_est": "1",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Solo live-action micro-drama. Tyler performs all roles himself in movie-parody reenactments — one-man recreations of entire film sagas posted in chronological order as a watchable serial. He launched his TikTok in April 2020 during NZ COVID-19 lockdown, starting with the entire Twilight Saga then expanding to Harry Potter, H2O, and Wicked.",
+    "revenue_model": "TikTok Creator Rewards; Instagram/YouTube cross-platform ad revenue; acting career (professional stage, TV, and film work); brand deals.",
+    "monetization_notes": "Tyler is a trained professional actor (B.Performing & Screen Arts, 2014; Power Rangers Ninja Steel on Nickelodeon; Bridge to Terabithia 2007). TikTok is a complement to his acting career, not a standalone business. No production company or management entity identified. 5M+ cross-platform following.",
+    "notable_series": [
+      { "title": "Twilight Saga (one-man remake)", "note": "Every scene in order, all roles played solo; launched his TikTok fame in 2020" },
+      { "title": "Harry Potter (one-man parody)", "note": "Expanded the franchise parody format post-Twilight success" },
+      { "title": "H2O / Wicked (parody extensions)", "note": "Later additions to the solo-parody serial format" }
+    ],
+    "links": {
+      "website": "https://www.tylerwarwick.com",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.instagram.com/tyler_warwick/",
+        "https://www.imdb.com/name/nm10105390/"
+      ],
+      "news": [
+        "https://ourwayoflife.co.nz/kiwi-actor-tyler-warwick-turned-to-tiktok-while-in-lockdown-limbo-and-became-an-internet-sensation/",
+        "https://www.famousbirthdays.com/people/tyler-warwick.html"
+      ]
+    },
+    "summary": "Tyler Warwick is a trained New Zealand/Australian actor who turned a pandemic lockdown project — solo reenactments of the full Twilight Saga — into a 3.4M+ TikTok following and 5M+ cross-platform audience. He performs all characters himself. Business model is individual creator: TikTok revenue, brand deals, and ongoing professional acting career.",
+    "confidence": "high",
+    "sources": [
+      "https://www.tylerwarwick.com/about",
+      "https://www.imdb.com/name/nm10105390/",
+      "https://ourwayoflife.co.nz/kiwi-actor-tyler-warwick-turned-to-tiktok-while-in-lockdown-limbo-and-became-an-internet-sensation/",
+      "https://www.famousbirthdays.com/people/tyler-warwick.html"
+    ]
+  },
+  {
+    "username": "imnotkenneth",
+    "display_name": "Kenneth",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA (Houston, Texas)",
+    "founded_year": 2019,
+    "team_size_est": "1",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Solo creator sharing curated anime episode clips, reaction videos, and commentary. Content is third-party anime footage (Kaiju, Naruto, Jujutsu Kaisen) overlaid with commentary or reaction — not original dramatic production. Functions as an episodic anime digest tied to airing schedules.",
+    "revenue_model": "TikTok Creator Rewards; YouTube ad revenue; Twitch streaming revenue; brand collaboration deals.",
+    "monetization_notes": "Net worth estimated at ~$570K. Started TikTok in 2019 at age 17. Expanded to YouTube (~23K subs) and Twitch. Primary TikTok content is anime clip curation/reaction — raises ongoing copyright questions but is a common TikTok monetization category. No production company identified.",
+    "notable_series": [
+      { "title": "Ongoing anime episode digest", "note": "Curated clips from Jujutsu Kaisen, Naruto, Kaiju — serialized audience retention tied to episode release schedules" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.instagram.com/odigbo_face/",
+        "https://www.tiktok.com/@imnotkenneth"
+      ],
+      "news": [
+        "https://starbiohq.com/imnotkenneth/",
+        "https://www.famousbirthdays.com/people/kenneth-odigbo.html",
+        "https://www.primetimer.com/news/who-is-kenneth-odigbo-streamer-kathelina-aka-kvrtez-accuses-boyfriend-imnotkenneth-of-abuse-as-she-apologizes-for-cheating"
+      ]
+    },
+    "summary": "Kenneth Odigbo (born 2002, Houston TX, Nigerian-American) is a solo variety creator who built 3.4M TikTok followers via anime clip/reaction content. He is the account's sole operator, with no production company. Revenue comes from TikTok, YouTube, Twitch, and brand deals. Net worth estimated ~$570K. The account's label as a 'short-form drama' account is a loose categorization — he curates existing anime drama rather than producing original content.",
+    "confidence": "high",
+    "sources": [
+      "https://starbiohq.com/imnotkenneth/",
+      "https://www.famousbirthdays.com/people/kenneth-odigbo.html",
+      "https://www.primetimer.com/news/who-is-kenneth-odigbo-streamer-kathelina-aka-kvrtez-accuses-boyfriend-imnotkenneth-of-abuse-as-she-apologizes-for-cheating"
+    ]
+  },
+  {
+    "username": "netshortdramas",
+    "display_name": "NetShort",
+    "entity_type": "platform_app",
+    "parent_company": "NETSTORY PTE. LTD.",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "Singapore (incorporated June 11, 2024)",
+    "founded_year": 2024,
+    "team_size_est": "2,000+ (company claims 2,000+ professionals and 200+ artists)",
+    "num_creators_est": "200+ artists in-house; external production studios unclear",
+    "is_ai_generated": "partial",
+    "production_model": "Streaming platform for Chinese-produced vertical short dramas, English-dubbed and localized for global (primarily North American) audiences. Started with translated/dubbed Chinese content, now moving toward local originals. AI drama tag active. Freemium streaming app (netshort.com + iOS/Android app).",
+    "revenue_model": "Freemium in-app purchases: VIP subscriptions ($9.99–$29.99/week), ad-supported free episodes, coin/token unlocking of premium episodes.",
+    "monetization_notes": "TikTok account @netshortdramas is the platform's primary social acquisition channel, not a standalone creator. 3.3M TikTok followers drive app installs. App Store rank ~#26 in Entertainment (4.7 stars, 107K ratings). 800M fans claimed across all platforms; 11B monthly views across account portfolio.",
+    "notable_series": [
+      { "title": "The Lion's Captive", "note": "CEO/billionaire romance genre" },
+      { "title": "False Weakling True Power", "note": "Revenge/power genre" },
+      { "title": "Married a CEO Reclaimed My Legacy", "note": "Cinderella/CEO genre" },
+      { "title": "My Beggar Husband is the Dragon Prince", "note": "Fantasy romance genre" }
+    ],
+    "links": {
+      "website": "https://netshort.com",
+      "app_store": "https://apps.apple.com/us/app/netshort-popular-dramas-tv/id6504849169",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@netshortdramas",
+        "https://www.facebook.com/groups/nethortenglish/"
+      ],
+      "news": [
+        "https://medium.com/real-reel/netshort-app-2025-deep-dive-c68b01e68d36",
+        "https://medium.com/real-reel/global-vertical-short-drama-platforms-2025-1-4e137598b1f3"
+      ]
+    },
+    "summary": "NetShort is a vertical short-drama streaming platform operated by NETSTORY PTE. LTD. (Singapore, incorporated June 2024). It distributes Chinese-produced, English-dubbed micro-dramas globally via app and web, monetizing through freemium subscriptions and coin unlocking. Claims 2,000+ staff and 800M fans across platforms. TikTok account is a marketing funnel for app installs. Occupies the third tier of the global short-drama market behind ReelShort and DramaBox.",
+    "confidence": "high",
+    "sources": [
+      "https://www.sgpbusiness.com/company/Netstory-Pte-Ltd",
+      "https://apps.apple.com/us/app/netshort-popular-dramas-tv/id6504849169",
+      "https://www.alibabacloud.com/en/customers/netstory",
+      "https://tracxn.com/d/companies/netshort/__I9bovVjC_6_jVDq0tCoQQfAv8NXoG0Xc9pEf7AmmlAk"
+    ]
+  },
+  {
+    "username": "reesamteesa",
+    "display_name": "Reesa Teesa",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA (Atlanta, Georgia)",
+    "founded_year": 2024,
+    "team_size_est": "1",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Solo storytelling — vertical video monologue format. Reesa Teesa (Tareasa Johnson) filmed 50 consecutive 10-minute TikTok episodes starting February 14, 2024, recounting her real marriage to a pathological liar. No crew, no production company — raw iPhone-style storytelling. Explosive binge-watching format (8+ hours total runtime).",
+    "revenue_model": "Brand sponsorship deals (Marriott, Adidas, Microsoft, Tinder, Smashbox, Dick's Sporting Goods, Five Below, Kitsch); TikTok Creator Rewards; TV adaptation rights (development deal); CAA talent agency representation.",
+    "monetization_notes": "Grew from 8,000 to 3M+ followers in under two weeks (Feb 2024). Signed with CAA within weeks of going viral. ABC/network TV adaptation in development with actress Natasha Rothwell (Big Hattie Productions) attached as executive producer and star. Reesa Teesa stated she doubled her day-job income from content creation but kept her law-enforcement job for stability. Estimated 400M+ total impressions.",
+    "notable_series": [
+      { "title": "Who TF Did I Marry?", "note": "52-part true-crime storytime; 197M–400M+ views; defining case study in serialized TikTok storytime drama; TV adaptation in development with Natasha Rothwell" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@reesamteesa"
+      ],
+      "news": [
+        "https://www.hollywoodreporter.com/business/business-news/tareasa-reesa-teesa-johnson-signs-caa-1235843279/",
+        "https://time.com/6883150/reesa-teesa-interview-tiktok-who-tf-did-i-marry/",
+        "https://time.com/6837080/reesa-teesa-who-tf-did-i-marry-tiktok-update/",
+        "https://www.theroot.com/how-much-will-reesa-teesa-make-with-her-who-tf-did-i-m-1851275155",
+        "https://www.ajc.com/things-to-do/atlanta-tiktok-star-reesa-teesa-is-heading-to-tv-with-new-show/DVDYVV2DQFEBNOIDETBEFYJ4PU/"
+      ]
+    },
+    "summary": "Reesa Teesa (Tareasa Johnson, Atlanta GA) is the definitive case study of serialized TikTok storytime drama. Her 52-part 'Who TF Did I Marry?' series in Feb 2024 grew her from 8K to 3M+ followers in two weeks, generating 400M+ views. She is repped by CAA, has major brand deals, and a TV adaptation in development with Natasha Rothwell. She is a solo creator — no production company involved.",
+    "confidence": "high",
+    "sources": [
+      "https://www.hollywoodreporter.com/business/business-news/tareasa-reesa-teesa-johnson-signs-caa-1235843279/",
+      "https://time.com/6883150/reesa-teesa-interview-tiktok-who-tf-did-i-marry/",
+      "https://www.theroot.com/how-much-will-reesa-teesa-make-with-her-who-tf-did-i-m-1851275155",
+      "https://clutchpoints.com/entertainment/viral-tiktok-creator-reesa-teesa-of-who-tf-did-i-marry-fame-signs-with-caa"
+    ]
+  },
+  {
+    "username": "flickreels_dramatime",
+    "display_name": "FlickReels-Drama Time",
+    "entity_type": "platform_app",
+    "parent_company": "FARSUN PTE. LTD. (Singapore)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "Singapore",
+    "founded_year": 2024,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown (content licensed/produced externally)",
+    "is_ai_generated": "no",
+    "production_model": "Streaming micro-drama platform aggregating Chinese-produced, dubbed vertical dramas alongside Korean, Japanese, Spanish, and Thai titles. Officially launched July 2024. Episodes under 5 minutes with constant plot twists. Distinguishing niche: silver-haired (middle-aged/senior protagonist) dramas — over 100 titles with 1/3 targeting that demographic. Strong North American audience focus.",
+    "revenue_model": "Freemium: free episodes with ads, paid episode unlocking via in-app currency, subscriptions. ~$10M estimated revenue, ~5M global downloads as of available data.",
+    "monetization_notes": "TikTok account @flickreels_dramatime is the platform's social acquisition and content-sampling funnel, driving users to the app. FARSUN PTE. LTD. is the registered developer (Singapore PTE structure common for Chinese-backed companies establishing overseas presence). No verifiable parent company above FARSUN identified. App available on Apple App Store and Google Play.",
+    "notable_series": [
+      { "title": "Pearl Beneath His Fangs", "note": "Chinese-produced, English-dubbed; featured on TikTok promotional account" },
+      { "title": "Light in Winter", "note": "Romance genre; promoted on @flickreels_dramatime" },
+      { "title": "Carrying the Mogul's Baby", "note": "Secret-baby CEO genre; promoted on @flickreels_dramatime" },
+      { "title": "Don't Tell My Boss I'm A Girl", "note": "Workplace drama; cited as platform title" },
+      { "title": "Married the Richest Man After Being Dumped", "note": "Cinderella genre; cited as platform title" }
+    ],
+    "links": {
+      "website": "https://www.flickreels.net",
+      "app_store": "https://apps.apple.com/us/app/flickreels-short-drama-series/id6514312894",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@flickreels_dramatime"
+      ],
+      "news": [
+        "https://mobupps.com/blog/flickreels-sees-big-gains-in-silver-haired-short-drama-niche-eyes-10m-in-revenue",
+        "https://www.npr.org/2025/03/19/nx-s1-5330470/micro-drama-soap-opera-app"
+      ]
+    },
+    "summary": "FlickReels is a short-drama streaming app (developer: FARSUN PTE. LTD., Singapore) launched July 2024, targeting North American audiences with Chinese-produced and dubbed vertical dramas. Its TikTok account @flickreels_dramatime drives app installs. It has carved a niche in 'silver-haired dramas' for older audiences. ~5M downloads and ~$10M revenue as of available data. No public funding or detailed ownership chain beyond FARSUN identified.",
+    "confidence": "medium",
+    "sources": [
+      "https://apps.apple.com/us/app/flickreels-short-drama-series/id6514312894",
+      "https://play.google.com/store/apps/details?id=com.zyhwplatform.shortplay&hl=en",
+      "https://mobupps.com/blog/flickreels-sees-big-gains-in-silver-haired-short-drama-niche-eyes-10m-in-revenue"
+    ]
+  },
+  {
+    "username": "ai.cinema021",
+    "display_name": "AI Cinema",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": 2026,
+    "team_size_est": "unknown (likely 1; AI-generated content minimizes crew need)",
+    "num_creators_est": "1 (anonymous)",
+    "is_ai_generated": "yes",
+    "production_model": "Fully AI-generated animated short drama series. Episodes feature anthropomorphized fruit characters in a Love Island-format reality dating show, with AI-generated visuals, voice-overs, and scripts. Series launched March 13, 2026. 21 daily episodes posted before TikTok began removing content. Creator remained anonymous throughout; halted production March 28, 2026 after mass video removals and public meltdown on TikTok Story.",
+    "revenue_model": "TikTok Creator Rewards (while active). No other monetization confirmed.",
+    "monetization_notes": "Fastest-growing TikTok series ever at time of launch — 3M+ followers in 9 days, 300M+ views, trending in 40+ countries. Production halted abruptly. Creator identity never publicly confirmed despite online speculation. Accused of copyright/concept theft from Black creator Joy Ofodu ('How Different Fruits Act,' 5M views). No merchandise, subscription, or app business identified. The account is effectively defunct as of April 2026.",
+    "notable_series": [
+      { "title": "Fruit Love Island", "note": "AI-animated anthropomorphic fruit dating reality show; launched March 13 2026; 300M+ views, 3M+ followers in 9 days; halted March 28 2026 after TikTok removals" }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Fruit_Love_Island",
+      "other_socials": [
+        "https://www.tiktok.com/@ai.cinema021"
+      ],
+      "news": [
+        "https://www.yahoo.com/entertainment/articles/massive-ai-tiktok-creator-public-110000084.html",
+        "https://www.fastcompany.com/91519147/fruit-love-island-tiktok-most-popular-ai-generated-series-now-facing-trouble-in-paradise",
+        "https://www.nbcnews.com/pop-culture/viral/ai-fruit-love-island-tiktok-slop-popularity-rcna264946",
+        "https://www.today.com/food/trends/ai-fruit-love-island-inspired-by-black-creator-rcna266255"
+      ]
+    },
+    "summary": "AI Cinema (@ai.cinema021) is an anonymous creator who produced 'Fruit Love Island,' the fastest-growing TikTok series ever (March 2026): 3M+ followers in 9 days, 300M+ views. The entirely AI-generated animated series was halted abruptly when TikTok mass-removed episodes. Creator identity remains unconfirmed. Account is now essentially defunct. The series sparked debate around AI content, concept theft (from creator Joy Ofodu), and TikTok platform policies.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fruit_Love_Island",
+      "https://www.fastcompany.com/91519147/fruit-love-island-tiktok-most-popular-ai-generated-series-now-facing-trouble-in-paradise",
+      "https://www.yahoo.com/entertainment/articles/massive-ai-tiktok-creator-public-110000084.html",
+      "https://www.today.com/food/trends/ai-fruit-love-island-inspired-by-black-creator-rcna266255"
+    ]
+  },
+  {
+    "username": "kountry_wayne",
+    "display_name": "Kountry Wayne",
+    "entity_type": "solo_creator",
+    "parent_company": "Laughing to the Bank Entertainment Group (joint venture: Kountry Wayne Entertainment + MegaMind Media / Tressa Azarel Smallwood)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA (Millen, Georgia; Dallas, TX area)",
+    "founded_year": 2014,
+    "team_size_est": "small ensemble cast (recurring paid actors); small production team",
+    "num_creators_est": "1 showrunner + recurring cast of ~10-20 actors",
+    "is_ai_generated": "no",
+    "production_model": "Live-action skit universe. DeWayne Jamarr Colley (born December 9, 1987, Millen GA) writes, directs, and stars in an interconnected recurring-character skit universe covering relationship and comedy drama — characters include Bethany, Larry, Shayla, Elaina, Dom, and many others. First went viral on Facebook in 2014. Produces 50+ episodes/day at peak. Production company: Kountry Wayne Entertainment; JV: Laughing to the Bank Entertainment Group with MegaMind Media (Tressa Azarel Smallwood).",
+    "revenue_model": "TikTok/Facebook/YouTube ad revenue; Amazon Prime Video content deals ('Strange Love' Feb 2025, 'Nostalgia' comedy special March 2026); brand deals; live standup touring; book sales; film production (indie 'That's Her').",
+    "monetization_notes": "Turned down 8-figure licensing/acquisition deals to retain content ownership. Named Variety '10 Comics to Watch' 2021. Net worth est. $5-7M. 10M+ combined social media followers. Amazon MGM Studios partnership for streaming content. Has kept IP ownership of skit universe — significant strategic choice against content farm model.",
+    "notable_series": [
+      { "title": "Kountry Wayne Skit Universe", "note": "Sprawling interconnected live-action comedy drama with recurring cast across ongoing relationship plotlines; 50+ episodes/day at peak" },
+      { "title": "Strange Love", "note": "Amazon Prime Video; Feb 14 2025; first JV project with MegaMind Media" },
+      { "title": "Nostalgia", "note": "Amazon Prime Video standup special; March 23 2026" }
+    ],
+    "links": {
+      "website": "https://www.kingkountrywayne.com",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Kountry_Wayne",
+      "other_socials": [
+        "https://www.youtube.com/@KountryWayneOfficial",
+        "https://www.tiktok.com/@kountry_wayne"
+      ],
+      "news": [
+        "https://www.blackfilmandtv.com/news/megamind-media-and-kountry-wayne-entertainment-launch-joint-venture-laughing-to-the-bank-entertainment-group",
+        "https://deadline.com/2026/03/kountry-wayne-new-special-nostalgia-premiere-date-1236748011/",
+        "https://press.amazonmgmstudios.com/us/en/press-release/kountry-wayne-sets-new-prime-video-comedy-special"
+      ]
+    },
+    "summary": "Kountry Wayne (DeWayne Colley, born 1987, Millen GA) is a solo creator/showrunner running a sprawling live-action comedy-drama skit universe with a recurring cast. He controls his IP via Kountry Wayne Entertainment and a JV with MegaMind Media (Laughing to the Bank Entertainment Group). Revenue spans TikTok, Amazon Prime deals, standup, brand deals. Refused 8-figure IP acquisition offers to keep ownership — one of the savviest business moves in the short-form drama creator space.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kountry_Wayne",
+      "https://www.blackfilmandtv.com/news/megamind-media-and-kountry-wayne-entertainment-launch-joint-venture-laughing-to-the-bank-entertainment-group",
+      "https://deadline.com/2026/03/kountry-wayne-new-special-nostalgia-premiere-date-1236748011/",
+      "https://press.amazonmgmstudios.com/us/en/press-release/kountry-wayne-sets-new-prime-video-comedy-special"
+    ]
+  },
+  {
+    "username": "reelshortlat",
+    "display_name": "ReelShort Latinoamérica",
+    "entity_type": "network_subaccount",
+    "parent_company": "Crazy Maple Studio (subsidiary of COL Group, Beijing; COL Group holds 49% stake)",
+    "ownership": "subsidiary",
+    "stock_ticker": "COL Group trades on Guangzhou Stock Exchange (~$2B market cap)",
+    "funding": "Backed by COL Group (Beijing-based digital publisher; publicly listed China). Crazy Maple Studio founded 2017 San Francisco.",
+    "country_hq": "USA (San Francisco/LA HQ); Shenzhen China additional office; COL Group Beijing",
+    "founded_year": 2024,
+    "team_size_est": "ReelShort global: large (hundreds); LATAM regional team size unknown",
+    "num_creators_est": "Regional production partnerships (Caracol Televisión Colombia; production houses in Mexico, Brazil, Argentina, Los Angeles)",
+    "is_ai_generated": "no",
+    "production_model": "Regional TikTok marketing account for ReelShort's Spanish-language content push. ReelShort LATAM launched August 2024 with 5 original Spanish series. Produces Colombian, Mexican, Brazilian, and LA-based Spanish-language vertical micro-dramas through partnerships with local production companies (most notable: Caracol Televisión, Colombia's leading broadcast network). 6 original series produced in region; 6 more in production (Colombia and Mexico).",
+    "revenue_model": "Virtual currency (coins): purchased directly or earned by watching ads. Users spend coins to unlock episodes. VIP subscriptions available. ReelShort global: 370M+ downloads, $700M revenue (2025). LATAM represents ~20% of global market.",
+    "monetization_notes": "COL Group is publicly listed; ReelShort is the primary international-facing product. ReelShort was TIME100 Most Influential Companies 2024. In November 2023, ReelShort temporarily surpassed TikTok in US App Store rankings. The LATAM vertical is producing local originals to improve retention over dubbed Chinese content — evidence of market maturation.",
+    "notable_series": [
+      { "title": "La doble vida de mi esposo multimillonario", "note": "170M views; most-watched Spanish-language short drama on ReelShort; Colombian production" },
+      { "title": "Tu lugar es a mi lado", "note": "62M views first week; Colombian production" },
+      { "title": "Caracol Televisión co-production (untitled)", "note": "First microdrama in partnership with Caracol TV; filming started April 2025; premiere scheduled summer 2025" }
+    ],
+    "links": {
+      "website": "https://www.reelshort.com",
+      "app_store": "https://apps.apple.com/us/app/reelshort/id1629852271",
+      "wikipedia": "https://en.wikipedia.org/wiki/ReelShort",
+      "other_socials": [
+        "https://www.instagram.com/reelshortlat/",
+        "https://www.tiktok.com/@reelshortlat"
+      ],
+      "news": [
+        "https://www.produ.com/ushispanic/noticias/reelshort-joins-forces-with-caracol-television-to-expand-its-presence-in-latin-america-and-launch-new-spanish-language-originals/",
+        "https://time.com/6979994/crazy-maple-studio/",
+        "https://deadline.com/2026/06/microdrama-ai-reelshort-joey-jia-crazy-maple-studio-asia-1236958231/",
+        "https://www.hollywoodreporter.com/business/business-news/reelshort-partners-philippines-globe-southeast-asia-expansion-1236625035/"
+      ]
+    },
+    "summary": "ReelShort Latinoamérica (@reelshortlat) is the official LATAM regional TikTok account for ReelShort — the global #1 micro-drama platform (370M+ downloads, $700M revenue). Parent company: Crazy Maple Studio (CEO Joey Jia, founded 2017 SF), 49%-owned by Beijing-listed COL Group. LATAM launched Aug 2024, now represents 20% of global market. Produces original Spanish-language vertical dramas with Caracol Televisión (Colombia) and other regional partners.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ReelShort",
+      "https://www.produ.com/ushispanic/noticias/reelshort-joins-forces-with-caracol-television-to-expand-its-presence-in-latin-america-and-launch-new-spanish-language-originals/",
+      "https://time.com/6979994/crazy-maple-studio/",
+      "https://deadline.com/2026/06/microdrama-ai-reelshort-joey-jia-crazy-maple-studio-asia-1236958231/",
+      "https://crazymaplestudios.com/about"
+    ]
+  }
+]

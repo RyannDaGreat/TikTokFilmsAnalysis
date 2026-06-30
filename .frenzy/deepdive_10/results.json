@@ -1,0 +1,403 @@
+[
+  {
+    "username": "dramabox_us",
+    "display_name": "DramaBox US",
+    "entity_type": "platform_app",
+    "parent_company": "Beijing Dianzhong Technology Co., Ltd. (via Singapore subsidiary StoryMatrix Pte. Ltd.)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "No disclosed external funding rounds; self-funded through parent company Dianzhong Technology. Selected for Disney Accelerator July 2025.",
+    "country_hq": "Singapore (StoryMatrix Pte. Ltd. HQ); Beijing, China (Dianzhong Technology parent)",
+    "founded_year": 2022,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "Hybrid: licensed and dubbed Chinese-origin micro-dramas + original English-language productions from LA studio (headed by Shicong Zhu; 60+ US originals produced in 2025). App launched April 2023.",
+    "revenue_model": "Freemium — subscriptions ($5.99/week or $49.99/year) plus coin-based per-episode unlocks plus ad viewing for free coins. TikTok accounts serve as organic marketing.",
+    "monetization_notes": "2024 revenue: $323M with $10M net profit — only major Western-facing vertical drama platform publicly profitable at scale. Q1 2025 in-app revenue: ~$120M. 100M+ Google Play downloads by Aug 2025. 44M monthly active users H1 2025. In April 2026 became first vertical drama platform to open programmatic ad inventory via The Trade Desk.",
+    "notable_series": [
+      {"title": "Various US originals", "note": "60+ US originals produced in 2025 by LA studio"},
+      {"title": "Translated Chinese duanju", "note": "2000+ titles in library, primarily dubbed/translated Chinese micro-dramas"}
+    ],
+    "links": {
+      "website": "https://www.dramabox.com/",
+      "app_store": "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219",
+      "wikipedia": "https://en.wikipedia.org/wiki/DramaBox",
+      "other_socials": ["https://www.youtube.com/@dramaboxapp"],
+      "news": [
+        "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/",
+        "https://tracxn.com/d/companies/dramabox/__xCxO4-GWG2Kx0oQ_eEe2Lok-CeUhUUseDCE-_Qdf35w"
+      ]
+    },
+    "summary": "DramaBox US is the US-market TikTok account for DramaBox, a short-drama streaming app developed by Beijing Dianzhong Technology and operated internationally through its Singapore entity StoryMatrix Pte. Ltd. The platform is the second-largest vertical drama app globally by revenue ($323M in 2024), running a freemium model combining translated Chinese content and original English productions. Selected for Disney Accelerator 2025.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DramaBox",
+      "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/",
+      "https://tracxn.com/d/companies/dramabox/__xCxO4-GWG2Kx0oQ_eEe2Lok-CeUhUUseDCE-_Qdf35w"
+    ]
+  },
+  {
+    "username": "kalostv_official",
+    "display_name": "KalosTV APP",
+    "entity_type": "platform_app",
+    "parent_company": "Storyverse Co., Limited (App Store developer name); associated with Patronum Limited and Singapore New Reading Technology Pte. Ltd. (incorporated 2019 in Singapore). Ultimate beneficial owner unclear.",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "Singapore (Singapore New Reading Technology Pte. Ltd., 8 Temasek Blvd #39-02); possible Chinese parent",
+    "founded_year": null,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "unknown",
+    "production_model": "Short drama streaming app distributing English, Spanish, and French-language content including billionaire-CEO, Cinderella, and secret-identity romance tropes. Likely licenses Chinese-origin content. Android package ID: com.kwshortvideo.kalostv.",
+    "revenue_model": "In-app purchases / paywall per episode (typical short drama model). Estimated ~70K monthly downloads and ~$900K monthly revenue at peak (per APK analytics sources).",
+    "monetization_notes": "Series include 'Keep A Billionaire CEO', 'From Broke to Billionaire: Begging Me Back', 'Making of An Heiress', 'Twin Matchmakers: Billionaire Dad's Love Quest'. TikTok @kalostv_official used for clip marketing.",
+    "notable_series": [
+      {"title": "Keep A Billionaire CEO", "note": "Flagship billionaire CEO romance"},
+      {"title": "From Broke to Billionaire: Begging Me Back", "note": "Cinderella revenge trope"},
+      {"title": "Making of An Heiress", "note": "Secret-identity storyline"},
+      {"title": "Twin Matchmakers: Billionaire Dad's Love Quest", "note": "Family drama / secret-baby adjacent"}
+    ],
+    "links": {
+      "website": "https://www.kalostv.com/",
+      "app_store": "https://apps.apple.com/us/app/kalos-tv-short-dramas-reels/id6463394851",
+      "wikipedia": null,
+      "other_socials": ["https://www.instagram.com/kalostvapp/", "https://www.youtube.com/channel/UCoBSU12p5xOa01m4qTbWXkQ"],
+      "news": [
+        "https://play.google.com/store/apps/details?id=com.kwshortvideo.kalostv",
+        "https://mwm.ai/apps/kalos-tv-short-dramas-reels/6463394851"
+      ]
+    },
+    "summary": "KalosTV is a short-drama streaming app whose corporate structure spans at least three Singapore-registered entities (Storyverse Co. Limited, Patronum Limited, Singapore New Reading Technology Pte. Ltd.), suggesting a Chinese-backed Singapore vehicle. Ownership details are deliberately opaque. The app targets English-speaking audiences with billionaire-romance content, earning an estimated $900K/month at peak.",
+    "confidence": "low",
+    "sources": [
+      "https://apps.apple.com/us/app/kalos-tv-short-dramas-reels/id6463394851",
+      "https://play.google.com/store/apps/details?id=com.kwshortvideo.kalostv",
+      "https://mwm.ai/apps/kalos-tv-short-dramas-reels/6463394851",
+      "https://www.sgpbusiness.com/company/Singapore-New-Reading-Technology-Pte-Ltd"
+    ]
+  },
+  {
+    "username": "stardusttv_ceritadrama",
+    "display_name": "stardust tv cerita drama",
+    "entity_type": "platform_app",
+    "parent_company": "Hongxing Media Co., Limited",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "unknown (likely China, based on company name 'Hongxing' — 红星 = Red Star)",
+    "founded_year": null,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "Short drama streaming app using AI-assisted production for larger scenes, action sequences, and imaginative storytelling. Primary strength in Indonesian market (Indonesia accounts for 39% of APAC short-drama viewership). Content includes Chinese micro-dramas dubbed/subtitled in Indonesian plus multi-language support (14+ languages).",
+    "revenue_model": "Freemium / paywall (typical short drama model). Peak: ~200K downloads/month and ~$2M/month revenue; experienced 23.8% MoM revenue decline as of late 2025.",
+    "monetization_notes": "App launched on iOS as 'StardustTV - Short Drama & Movie' (App ID 6502377927). Google Play package: com.shdj.test. 10M+ total downloads. Strong in Indonesia. TikTok @stardusttv_ceritadrama promotes Chinese micro-drama clips dubbed into Bahasa Indonesia using viral hashtags (#viraltiktok #dramatiktok #shortdrama #indonesia).",
+    "notable_series": [
+      {"title": "Various Chinese micro-dramas dubbed in Indonesian", "note": "Reincarnation, revenge, ancient era, billionaire romance tropes"},
+      {"title": "AI-assisted productions", "note": "Company explicitly markets AI production for action/fantasy scenes"}
+    ],
+    "links": {
+      "website": "https://www.stardusttv.net/",
+      "app_store": "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "wikipedia": null,
+      "other_socials": ["https://www.youtube.com/@StardustTVapp", "https://www.youtube.com/@StardustTV-Indonesian-l6u"],
+      "news": [
+        "https://app.sensortower.com/overview/com.shdj.test?country=ID",
+        "https://blog.insightrackr.com/en/docs/Aug-2025-Top-Short-Drama-Apps"
+      ]
+    },
+    "summary": "StardustTV is a short drama and movie streaming app developed by Hongxing Media Co., Limited (likely Chinese-owned). It is particularly strong in Indonesia, using AI-assisted production and offering Indonesian-dubbed Chinese micro-dramas. Its TikTok account @stardusttv_ceritadrama serves the Indonesian market with viral clip promotion. Peaked at ~$2M/month revenue but has shown recent declines.",
+    "confidence": "medium",
+    "sources": [
+      "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "https://appadvice.com/app/stardusttv-short-drama-movie/6502377927",
+      "https://app.sensortower.com/overview/com.shdj.test?country=ID",
+      "https://mwm.ai/apps/stardusttv-short-drama-movie/6502377927"
+    ]
+  },
+  {
+    "username": "dramaslatam",
+    "display_name": "Dramas Latam",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown (Latin America, country unconfirmed)",
+    "founded_year": null,
+    "team_size_est": "1-3 (est.)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Organic clip aggregator: reposts short drama content (primarily Chinese and Korean drama clips) with Spanish captions/commentary targeting LATAM audiences on TikTok. No original production. No associated app.",
+    "revenue_model": "TikTok Creator Fund / brand deals / affiliate links (presumed for a 237K-follower aggregator account). No subscription product identified.",
+    "monetization_notes": "237.9K followers, 4.8M likes as of research date. Focuses on romantic and revenge-themed micro-drama content. No company registration, no app, no press coverage found. Likely a solo creator or small team capitalizing on LATAM appetite for short drama.",
+    "notable_series": [],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@dramaslatam"],
+      "news": [
+        "https://www.cnbc.com/2026/02/01/how-chinas-short-video-streamers-are-reshaping-latin-americas-media.html"
+      ]
+    },
+    "summary": "Dramas Latam (@dramaslatam) is an organic Spanish-language TikTok aggregator account for short drama clips (primarily Chinese/Korean origin) targeting LATAM audiences. No identifiable company, app, or external funding was found. Almost certainly a solo creator or micro-team monetizing through TikTok native tools and possibly affiliate links.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@dramaslatam",
+      "https://www.cnbc.com/2026/02/01/how-chinas-short-video-streamers-are-reshaping-latin-americas-media.html"
+    ]
+  },
+  {
+    "username": "yeah1shorts",
+    "display_name": "YeaH1 Shorts",
+    "entity_type": "network_subaccount",
+    "parent_company": "YeaH1 Group Corporation (HOSE: YEG)",
+    "ownership": "public",
+    "stock_ticker": "YEG (Ho Chi Minh Stock Exchange / HoSE)",
+    "funding": "Publicly listed since 2018 (IPO price 250,000 VND/share). Strategic partnership with MangoTV (China). Sony holds 49% stake in YeaH1's music label subsidiary.",
+    "country_hq": "Ho Chi Minh City, Vietnam (YeaH1 Building, 140 Nguyen Van Thu St, District 1)",
+    "founded_year": 2006,
+    "team_size_est": "200-500 (est. for full group)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Vertically integrated Vietnamese media company producing original short dramas (phim ngắn) for TikTok, YouTube, and its own platforms. @yeah1shorts is YeaH1's dedicated 'Shorts' TikTok channel, distinct from @phimvietyeah1, operating a multi-account TikTok matrix strategy.",
+    "revenue_model": "Multi-segment: YouTube network (45% of group revenue), digital content, e-commerce, online advertising, entertainment services. Short drama monetized via ad revenue, platform deals, and brand integration.",
+    "monetization_notes": "Group revenue 2025: 1.65 trillion VND (+61% YoY). 25 YouTube channels, 123M subscribers, 3B monthly views. Series 'Bẫy Đại Gia' (The Billionaire Trap) distributed via @yeah1shorts. 'Nàng Kiều lỡ bước 2' reached 150M views. TikTok: 230.3K followers, 4.7M likes.",
+    "notable_series": [
+      {"title": "Bẫy Đại Gia (The Billionaire Trap)", "note": "CEO/billionaire trope, distributed via yeah1shorts"},
+      {"title": "Nàng Kiều lỡ bước 2", "note": "150M views across platforms"},
+      {"title": "Dâu Hào Môn", "note": "From producers of Chi Dep Dap Gio Re Song"},
+      {"title": "Dỗ Dành Vợ Yêu (Coaxing My Beloved Wife)", "note": "Romance office drama"}
+    ],
+    "links": {
+      "website": "https://yeah1group.com/",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.youtube.com/channel/UCTdfIH3JbIfEreyCWw8YFvQ",
+        "https://www.facebook.com/YEGCorp/"
+      ],
+      "news": [
+        "https://theinvestor.vn/?act=detail&demo=1731437359&id=13306&mod=news",
+        "https://stockanalysis.com/quote/hose/YEG/",
+        "https://missionmedia.asia/why-sonys-49-stake-signals-a-new-way-to-scale-in-vietnam/"
+      ]
+    },
+    "summary": "YeaH1 Shorts is a TikTok subaccount of YeaH1 Group Corporation (HOSE: YEG), Vietnam's largest listed media company founded in 2006. The group produces original Vietnamese short dramas and operates a multi-account TikTok strategy. 2025 group revenue was 1.65 trillion VND (+61% YoY). @yeah1shorts is YeaH1's dedicated short-drama clip channel alongside @phimvietyeah1.",
+    "confidence": "high",
+    "sources": [
+      "https://yeah1group.com/about-us?locale=en",
+      "https://stockanalysis.com/quote/hose/YEG/",
+      "https://theinvestor.vn/?act=detail&demo=1731437359&id=13306&mod=news",
+      "https://finance.yahoo.com/quote/YEG.VN/"
+    ]
+  },
+  {
+    "username": "bump_drama",
+    "display_name": "BUMPドラマ【公式】",
+    "entity_type": "platform_app",
+    "parent_company": "emole Inc.",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "Series A: 850 million yen (led by Angel Bridge; investors: Chiba Dojo Fund, D4V, Samurai Incubate, Dentsu Ventures, Hakuhodo DY Ventures, SEGA SAMMY HOLDINGS, Aozora Corporate Investment). Total cumulative: 1.16 billion yen (~$7.4M USD).",
+    "country_hq": "Meguro-ku / Shibuya, Tokyo, Japan",
+    "founded_year": 2018,
+    "team_size_est": "11-50 (est. startup stage)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "emole develops original Japanese short dramas exclusively for the BUMP app. Episodes run 1–3 minutes; content spans mystery, romance, action, crime, family, BL, and youth genres. Global expansion began March 2025 (100 countries, English/Korean/Taiwanese localizations). Also operates BUMPiNT brand for international markets.",
+    "revenue_model": "Pay-per-view (97 yen/episode) + ad-supported viewing + time-based free access. TikTok @bump_drama distributes clip previews for app discovery.",
+    "monetization_notes": "2.3M+ downloads as of June 2025. 2.5B+ social media plays. Primary audience: Gen Z women in Japan. Dentsu Ventures and Hakuhodo DY Ventures (advertising giants) as investors signals media/ad partnership potential. Series include '田鎖ブラザーズ' (crime) and various romance series. 221.8K TikTok followers, 11.7M likes.",
+    "notable_series": [
+      {"title": "田鎖ブラザーズ (Tasari Brothers)", "note": "Crime drama, one of BUMP's flagship titles"},
+      {"title": "Various romance series", "note": "Core Gen Z women audience content"}
+    ],
+    "links": {
+      "website": "https://emole.co.jp/emolehp/",
+      "app_store": "https://apps.apple.com/us/app/bumpint-short-dramas/id1630710367",
+      "wikipedia": null,
+      "other_socials": [],
+      "news": [
+        "https://thebridge.jp/en/2025/04/emole-operator-of-short-drama-app-bump-raises-850-million-yen-in-series-a-funding",
+        "https://www.group.dentsu.com/en/news/release/001461.html",
+        "https://emole.co.jp/emolehp/news/IaRN8W9I"
+      ]
+    },
+    "summary": "BUMP is Japan's leading short-drama streaming app, developed by emole Inc. (Tokyo, founded 2018, CEO Naomichi Sawamura). It raised 850M yen in Series A from investors including Dentsu Ventures and SEGA SAMMY HOLDINGS. With 2.3M+ downloads and 2.5B social media plays, BUMP is a genuine platform play, not a social media aggregator. TikTok @bump_drama serves as its marketing arm with 221.8K followers and 11.7M likes.",
+    "confidence": "high",
+    "sources": [
+      "https://thebridge.jp/en/2025/04/emole-operator-of-short-drama-app-bump-raises-850-million-yen-in-series-a-funding",
+      "https://www.group.dentsu.com/en/news/release/001461.html",
+      "https://tracxn.com/d/companies/emole/__axgnwTM7qQ6yWVM5Xp-oj4Ktt_DIrJD9_GP6l9gcNJM",
+      "https://emole.co.jp/emolehp/news/IaRN8W9I"
+    ]
+  },
+  {
+    "username": "trombonechef",
+    "display_name": "HealthyTipsForU",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "United States (account flags suggest USA)",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": null,
+    "is_ai_generated": "yes",
+    "production_model": "Solo creator using AI animation tools to produce serialized anthropomorphic fruit drama. Account originally posted health/kitchen tip content before pivoting to AI-animated drama in late February 2026. The 'sad fruit story' format: strawberry woman cheating on husband with eggplant boss — became the originating content for the viral 'Cheating AI Fruit' TikTok trend. 13+ episodes published through mid-March 2026.",
+    "revenue_model": "TikTok Creator Fund + possible brand deals / account monetization. No app or subscription product. No company entity identified. Estimated earning potential ~$7,825/month per TokPortal passport data (based on follower/engagement metrics).",
+    "monetization_notes": "206K followers, 7.1% engagement rate. Strawberry-eggplant baby drama video: 26M+ views. Spawned widespread imitation ('Fruit Love Island', many copycats). Identity of creator unknown — no real name disclosed publicly. Instagram: @trombone.chef. Creator described as a 'TikToker' only.",
+    "notable_series": [
+      {"title": "Sad Fruit Story", "note": "13+ part AI-animated series; strawberry wife cheats with eggplant boss; triggered viral Cheating AI Fruit meme trend; first video Feb 28 2026; 26M+ views on best episode"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": "https://knowyourmeme.com/memes/cheating-ai-fruit",
+      "other_socials": ["https://www.instagram.com/trombone.chef/"],
+      "news": [
+        "https://dailydot.com/ai-slop-videos-of-cheating-fruit-are-taking-over-tiktok",
+        "https://www.nbcnews.com/pop-culture/viral/ai-fruit-love-island-tiktok-slop-popularity-rcna264946",
+        "https://tribune.com.pk/story/2598971/cheating-fruit-ai-trend-gains-millions-of-views-on-tiktok"
+      ]
+    },
+    "summary": "HealthyTipsForU (@trombonechef) is an anonymous US solo creator who accidentally pioneered the 'Cheating AI Fruit' viral format on TikTok on February 28, 2026. The account primarily posts AI-animated anthropomorphic fruit/food drama series. The creator's real identity is undisclosed. With 206K followers and 26M+ views on peak content, it is culturally significant as the originator of a major 2026 meme format despite being an individual with no corporate backing.",
+    "confidence": "medium",
+    "sources": [
+      "https://knowyourmeme.com/memes/cheating-ai-fruit",
+      "https://dailydot.com/ai-slop-videos-of-cheating-fruit-are-taking-over-tiktok",
+      "https://www.nbcnews.com/pop-culture/viral/ai-fruit-love-island-tiktok-slop-popularity-rcna264946",
+      "https://www.tiktok.com/@trombonechef"
+    ]
+  },
+  {
+    "username": "galateatv_official",
+    "display_name": "GalateaTV",
+    "entity_type": "platform_app",
+    "parent_company": "Inkitt GmbH (Germany) / Inkitt Inc. (USA)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "Total raised: $120.9M across 6 rounds. Most recent: Series C $37M (Feb 2024, led by Khosla Ventures / Vinod Khosla). Post-money valuation: ~$400M.",
+    "country_hq": "Berlin, Germany (Inkitt GmbH HQ); San Francisco, CA, USA (US operations)",
+    "founded_year": 2013,
+    "team_size_est": "51-200 (est.)",
+    "num_creators_est": null,
+    "is_ai_generated": "partial",
+    "production_model": "Book-to-screen adaptation studio. Inkitt runs a self-publishing fiction platform (Galatea reading app, 50M+ users) and adapts viral novels into vertical short drama series for its video app. GalateaTV was rebranded to CandyJarTV in late 2024. A separate microdrama app focused on AI-generated action series was also launched. Episodes scripted and produced (not pure AI-generated), adapted from successful Inkitt novels.",
+    "revenue_model": "Subscription + in-app purchases across the Galatea reading app and CandyJarTV video app. 80M episodes/month watched on CandyJar. ~1M paid subscribers. Each web novel generating ~$1M/week in sales. Revenue doubled YoY; 'almost profitable'.",
+    "monetization_notes": "GalateaTV rebranded to CandyJarTV (formerly GalateaTV) in late 2024. TikTok @galateatv_official still markets as 'GalateaTV'. Known series: 'The Billionaire's Baby', 'Boss's Secret Baby', 'Gideon' (werewolf), 'Mafia Temptation', 'Beautiful Mistake', 'Mason'. CEO: Ali Albazaz. Co-founder/CIO: Emma Tonner (one of first 10 employees). Founded in Berlin, 2013.",
+    "notable_series": [
+      {"title": "The Billionaire's Baby", "note": "Fake marriage + heir trope; flagship title"},
+      {"title": "Boss's Secret Baby", "note": "Secret-baby CEO romance"},
+      {"title": "Gideon", "note": "Werewolf/luna series"},
+      {"title": "Mafia Temptation", "note": "Mafia romance"},
+      {"title": "Beautiful Mistake", "note": "Romance drama"},
+      {"title": "Mason", "note": "Romance series"}
+    ],
+    "links": {
+      "website": "https://www.inkitt.com/galatea-app",
+      "app_store": "https://apps.apple.com/us/app/candyjartv-ex-galateatv/id6466786430",
+      "wikipedia": null,
+      "other_socials": [],
+      "news": [
+        "https://www.publishersweekly.com/pw/by-topic/international/international-book-news/article/94456-inkitt-nets-another-37-million-for-ai-powered-publishing.htm",
+        "https://www.c21media.net/news/inkitt-launches-microdrama-app-focused-on-action-series-generated-by-ai/",
+        "https://www.crunchbase.com/organization/inkitt",
+        "https://www.romanceataglance.com/podcast/galateatv"
+      ]
+    },
+    "summary": "GalateaTV (now CandyJarTV) is the short-drama streaming app of Inkitt GmbH, a Berlin/SF-based fiction-to-screen company founded in 2013 by Ali Albazaz. Inkitt has raised $120.9M total ($37M Series C in Feb 2024 at ~$400M valuation). It adapts popular romance novels from its 50M-user reading platform into vertical drama series. The TikTok account @galateatv_official continues to use the old brand name despite the CandyJarTV rebrand in late 2024.",
+    "confidence": "high",
+    "sources": [
+      "https://www.crunchbase.com/organization/inkitt",
+      "https://www.publishersweekly.com/pw/by-topic/international/international-book-news/article/94456-inkitt-nets-another-37-million-for-ai-powered-publishing.htm",
+      "https://play.google.com/store/apps/details?id=com.inkitt.app.galateatv.android",
+      "https://apps.apple.com/us/app/candyjartv-ex-galateatv/id6466786430"
+    ]
+  },
+  {
+    "username": "phimvietyeah1",
+    "display_name": "Phim Việt YeaH1",
+    "entity_type": "network_subaccount",
+    "parent_company": "YeaH1 Group Corporation (HOSE: YEG)",
+    "ownership": "public",
+    "stock_ticker": "YEG (Ho Chi Minh Stock Exchange / HoSE)",
+    "funding": "Publicly listed since 2018. Sony holds 49% stake in YeaH1's music label subsidiary.",
+    "country_hq": "Ho Chi Minh City, Vietnam",
+    "founded_year": 2006,
+    "team_size_est": "200-500 (est. for full group)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Second major TikTok channel in YeaH1's multi-account matrix strategy. @phimvietyeah1 and @yeah1shorts target different viewer segments with overlapping but distinct Vietnamese original short-drama content. Posts clips from series like 'Dỗ Dành Vợ Yêu' (Coaxing My Beloved Wife). YeaH1 produces dramas for North American and Vietnamese markets as a strategic push.",
+    "revenue_model": "YeaH1 Group is a diversified media company; short drama revenue comes through ad-supported platforms (TikTok, YouTube), brand integrations, and platform licensing. Multi-account TikTok matrix multiplies reach and monetization opportunities.",
+    "monetization_notes": "~200K followers (unconfirmed). Distinct from @yeah1shorts (230.3K followers). Together these accounts amplify YeaH1's short drama output. Group 2025 revenue: 1.65 trillion VND. Pioneer in Vietnam short drama, 1Creators Company founded June 20 2025 to connect celebrities, communities, and brands.",
+    "notable_series": [
+      {"title": "Dỗ Dành Vợ Yêu (Coaxing My Beloved Wife)", "note": "Romance office drama posted via phimvietyeah1"},
+      {"title": "Dẫn Dụ Em Vào Lòng", "note": "Romance series from YeaH1's short drama slate"},
+      {"title": "Mẹ Lao Công Học Yêu", "note": "Slice-of-life Vietnamese drama"}
+    ],
+    "links": {
+      "website": "https://yeah1group.com/",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.facebook.com/thichmigoi/",
+        "https://www.youtube.com/@PhimYeaH1"
+      ],
+      "news": [
+        "https://stockanalysis.com/quote/hose/YEG/",
+        "https://missionmedia.asia/why-sonys-49-stake-signals-a-new-way-to-scale-in-vietnam/"
+      ]
+    },
+    "summary": "Phim Việt YeaH1 (@phimvietyeah1) is YeaH1 Group's secondary Vietnamese short-drama TikTok account, sister to @yeah1shorts, both operated by Vietnam's largest listed media company (HOSE: YEG, founded 2006). The multi-account strategy targets different segments of Vietnam's growing short-drama audience. Same parent, same content slate, different audience funnel.",
+    "confidence": "high",
+    "sources": [
+      "https://yeah1group.com/about-us?locale=en",
+      "https://stockanalysis.com/quote/hose/YEG/",
+      "https://www.facebook.com/thichmigoi/"
+    ]
+  },
+  {
+    "username": "dramasangatofficial",
+    "display_name": "Drama Sangat Official",
+    "entity_type": "broadcaster",
+    "parent_company": "Likely Media Prima Berhad (Malaysia) operating the Drama Sangat TV3 brand; the 'Official' TikTok variant may be a secondary account of the same entity. However, a separate Indonesian aggregator using the 'Drama Sangat' name cannot be ruled out.",
+    "ownership": "public",
+    "stock_ticker": "MEDIA (Bursa Malaysia) — if Media Prima is the operator",
+    "funding": "Media Prima Berhad is publicly listed on Bursa Malaysia (stock: MEDIA). If this is an independent Indonesian aggregator, funding is unknown.",
+    "country_hq": "Malaysia (Media Prima HQ: Bangsar, Kuala Lumpur) — OR Indonesia if operated independently",
+    "founded_year": null,
+    "team_size_est": "unknown",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "AMBIGUOUS. The primary @dramasangat account is established as TV3 Malaysia's 'Drama Sangat' brand under Media Prima Berhad — Malaysia's largest media conglomerate operating TV3, NTV7, 8TV, TV9. @dramasangatofficial may be: (a) a secondary official TikTok account of the same Malaysian brand, or (b) a separate Indonesian aggregator that adopted the 'Drama Sangat' name (common Malay/Indonesian phrase meaning 'very drama'). Input data describes it as an Indonesian short-drama aggregator for Chinese-origin content dubbed in Bahasa Indonesia.",
+    "revenue_model": "If Media Prima: broadcast advertising, streaming subscriptions, content licensing. If independent Indonesian aggregator: TikTok Creator Fund + brand deals. Media Prima is a major advertising-supported broadcaster.",
+    "monetization_notes": "~200K TikTok followers (unconfirmed). The main @dramasangat account has 1.8M followers and 84.5M likes, clearly tied to Malaysia's TV3/TV9 Drama Squad (verified via Instagram @dramasangat = 'TV3 | TV9 Drama Squad'). @dramasangatofficial identity is less clear. 'Drama Sangat' as a channel launched on MY TV broadcasting in 2020 and moved to digital-only streaming in 2022 in Malaysia.",
+    "notable_series": [],
+    "links": {
+      "website": "https://www.mediaprima.com.my/",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Drama_Sangat",
+      "other_socials": [
+        "https://www.instagram.com/dramasangat/",
+        "https://x.com/dramasangat"
+      ],
+      "news": [
+        "https://www.singtel.com/personal/products-services/tv/channel-updates/launch-of-drama-sangat-tv3",
+        "https://malaysia-tv.net/drama-sangat/"
+      ]
+    },
+    "summary": "Drama Sangat Official (@dramasangatofficial) is ambiguous. The 'Drama Sangat' brand is primarily Malaysian TV3's drama slot/channel owned by Media Prima Berhad (Bursa Malaysia: MEDIA), the largest Malaysian media conglomerate. The main @dramasangat TikTok is confirmed as 'TV3 | TV9 Drama Squad' with 1.8M followers. @dramasangatofficial is likely a secondary official account of the same Media Prima entity, though the input data frames it as an Indonesian aggregator. Full disambiguation requires direct inspection of the TikTok account bio.",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Drama_Sangat",
+      "https://www.mediaprima.com.my/",
+      "https://www.instagram.com/dramasangat/?hl=en",
+      "https://malaysia-tv.net/drama-sangat/"
+    ]
+  }
+]

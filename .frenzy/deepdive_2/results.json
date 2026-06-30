@@ -1,0 +1,465 @@
+[
+  {
+    "username": "dharmannstudios",
+    "display_name": "Dhar Mann Studios",
+    "entity_type": "studio",
+    "parent_company": null,
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "Self-funded; seeking $300M+ growth capital as of 2025; no external VC rounds found",
+    "country_hq": "US (Burbank, CA)",
+    "founded_year": 2018,
+    "team_size_est": "~200 full-time staff; ~2,000 actors contracted annually",
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Fully vertically integrated in-house studio. 125,000 sq-ft three-stage facility in Burbank. 5 scripted episodes released per week, 8 shooting crews working simultaneously. 30-day ideation-to-publication cycle. Emmy-winner Toni Gray joined as Head of Production in 2025.",
+    "revenue_model": "Platform ad-revenue sharing (YouTube primary), brand partnership deals, content licensing, FAST channel via Samsung, co-production with Fox Entertainment/Holywater",
+    "monetization_notes": "Dhar Mann ranked #2 on Forbes Top Creators 2025 list with ~$65M estimated annual earnings. Deals include NFL, Old Navy, Samsung (13-episode original slate). Fox Entertainment partnership for 40 narrative titles on Holywater platform (announced Jan 2026). Studio seeking M&A and raising growth capital. 136M+ combined cross-platform followers as of July 2025.",
+    "notable_series": [
+      {
+        "title": "Dhar Mann Studios Scripted Moral Shorts",
+        "note": "Episodic short-form scripted morality dramas distributed across YouTube, TikTok, Instagram, Facebook; >1B monthly views and >100B cumulative views"
+      }
+    ],
+    "links": {
+      "website": "https://www.dharmann.com",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Dhar_Mann",
+      "other_socials": [
+        "https://www.youtube.com/@DharMann",
+        "https://www.tiktok.com/@dharmannstudios"
+      ],
+      "news": [
+        "https://www.marketingbrew.com/stories/2025/08/13/dhar-mann-studios-coming-for-hollywood-expansion",
+        "https://finance.yahoo.com/news/dhar-mann-named-2-forbes-213100834.html"
+      ]
+    },
+    "summary": "Dhar Mann Studios is a privately-held, vertically integrated scripted content studio founded by Dhar Mann in 2018. It produces 5 episodes per week of morality-lesson short films, distributing primarily on YouTube and TikTok. It is not a platform — it creates original IP. Revenue is driven by platform ad-share, brand deals, and licensing. Sean Atkins (former MTV president) joined as CEO in 2024. Forbes ranks Dhar Mann as the #2 creator by earnings in 2025 (~$65M). The studio is pursuing Hollywood-level expansion via Samsung, Fox Entertainment, and M&A.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dhar_Mann",
+      "https://finance.yahoo.com/news/dhar-mann-named-2-forbes-213100834.html",
+      "https://www.marketingbrew.com/stories/2025/08/13/dhar-mann-studios-coming-for-hollywood-expansion",
+      "https://www.crunchbase.com/organization/dhar-mann-studios",
+      "https://scalablepod.com/p/dhar-mann-opens-the-doors-to-his-studio-and-more-brand-deals"
+    ]
+  },
+  {
+    "username": "drew_talbert",
+    "display_name": "Drew Talbert",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "US (Los Angeles, CA)",
+    "founded_year": 2020,
+    "team_size_est": "1 (solo creator)",
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo self-produced. Plays all 10+ recurring characters himself (Nicole, Terry, Pickles, Brad, Amber, Joey, etc.) in a fictional restaurant setting ('Bistro Huddy') filmed as a workplace sitcom. No external crew identified. Background is 22+ years of real restaurant work and improv training at Groundlings Theater LA.",
+    "revenue_model": "TikTok Creator Fund / Creator Rewards, brand partnerships, YouTube ad revenue, Patreon subscriptions, Cameo, live improv performances",
+    "monetization_notes": "Bistro Huddy has 252.9M TikTok likes. YouTube channel also active. Recent episodes regularly hit 2–4M views. Featured on TikTok's 2026 Discover List. Estimated annual income ranges widely by source (upper six figures to speculative high millions). Also an improv coach at Groundlings Theater LA.",
+    "notable_series": [
+      {
+        "title": "Bistro Huddy",
+        "note": "Ongoing serialized workplace sitcom set in fictional LA restaurant; fan wiki exists at bistro-huddy.fandom.com; >252M likes on TikTok"
+      }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@drew_talbert",
+        "https://www.linkedin.com/in/drewtalbert",
+        "https://www.facebook.com/drewtalbertfb/",
+        "https://www.cameo.com/drewtalbert"
+      ],
+      "news": [
+        "https://www.nbcnews.com/tech/internet/bistro-huddy-one-tiktoks-favorite-restaurants-completely-made-rcna165801",
+        "https://www.dexerto.com/tiktok/what-is-bistro-huddy-tiktokers-fictional-restaurant-goes-viral-2868236/"
+      ]
+    },
+    "summary": "Drew Talbert is a Nashville-born, LA-based solo creator/actor with 22+ years of restaurant industry experience. He started 'Bistro Huddy' on TikTok during COVID lockdown (2020), playing all characters himself in a serialized workplace sitcom set in a fictional LA restaurant named after his son Hudson. Also an improv coach at the Groundlings Theater. Individual creator with no known corporate entity. TikTok 2026 Discover List feature confirms continued platform prominence.",
+    "confidence": "high",
+    "sources": [
+      "https://bistro-huddy.fandom.com/wiki/Drew_Talbert",
+      "https://www.nbcnews.com/tech/internet/bistro-huddy-one-tiktoks-favorite-restaurants-completely-made-rcna165801",
+      "https://www.linkedin.com/in/drewtalbert",
+      "https://www.cameo.com/drewtalbert",
+      "https://theburntchefjournals.podbean.com/e/from-waiting-tables-to-viral-tales-drew-talbert-s-bistro-huddy-journey/"
+    ]
+  },
+  {
+    "username": "ladyso.th",
+    "display_name": "Lady SO",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Thailand (Bangkok)",
+    "founded_year": null,
+    "team_size_est": "unknown (likely small production team for mini-drama shoots)",
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Thai-language live-action mini-drama series creator. Self-produces serialized romance and slice-of-life short dramas posted natively on TikTok. Also accepts commissioned brand partnership content (e.g., Macao Government Tourism Office-commissioned series 'Switch Happen').",
+    "revenue_model": "Brand-commissioned content, TikTok creator monetization, brand partnerships",
+    "monetization_notes": "Commissioned by the Macao Government Tourism Office (MGTO) to create the Thai series 'Switch Happen' for Southeast Asia market expansion. 'Switch Happen' recorded >85M views and ~500K interactions. Series 'Love Between Time and Space' cited as having >100M views total. Real identity not publicly disclosed.",
+    "notable_series": [
+      {
+        "title": "Switch Happen",
+        "note": "Commissioned by Macao Government Tourism Office; 85M+ views; incorporates Macao landmarks as plot settings"
+      },
+      {
+        "title": "Love Between Time and Space",
+        "note": "Original serialized romance; cited as >100M total views"
+      }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@ladyso.th",
+        "https://www.facebook.com/people/Ladysoth/100089924064391/"
+      ],
+      "news": [
+        "https://marketech-apac.com/macao-tourism-office-rolls-out-localised-tiktok-drama-series-to-deepen-southeast-asia-reach/",
+        "https://www.gov.mo/en/news/374637/"
+      ]
+    },
+    "summary": "Lady SO (@ladyso.th) is Thailand's top TikTok mini-drama creator with 5.7M followers. Real name not publicly disclosed. Creates Thai-language serialized romance and slice-of-life mini-dramas. Attracted high-profile brand partnerships including a commissioned tourism promotion series for Macao ('Switch Happen', 85M+ views). Appears to be a solo creator, possibly with a small production team, based in Bangkok.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.gov.mo/en/news/374637/",
+      "https://marketech-apac.com/macao-tourism-office-rolls-out-localised-tiktok-drama-series-to-deepen-southeast-asia-reach/",
+      "https://www.tiktok.com/@ladyso.th",
+      "https://www.facebook.com/people/Ladysoth/100089924064391/"
+    ]
+  },
+  {
+    "username": "nicholas_flannery",
+    "display_name": "Nicholas Flannery",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "UK (London)",
+    "founded_year": 2021,
+    "team_size_est": "1 (solo creator)",
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo self-produced. Plays all characters himself in serialized scripted comedy-drama vignettes. No external cast or crew identified. Characters include 'Rich White Lady', CEO affair storylines, parodies of film characters. Former law student turned full-time creator.",
+    "revenue_model": "Brand partnerships, TikTok Creator Rewards, sponsored content, potential talent agency representation",
+    "monetization_notes": "Won TikTok UK Entertainment Creator of the Year 2024. Cited by TechCrunch May 2025 as leading the TikTok web-series revival. 5.5M TikTok followers, 922K+ Instagram. Estimated annual income $385K–$562K across platforms. Went viral within one month of joining TikTok. Made reference to content income allowing him to avoid traditional employment during his TikTok award acceptance speech.",
+    "notable_series": [
+      {
+        "title": "Rich White Lady",
+        "note": "Character-driven comedy about a drama-loving, wine-drinking wealthy woman dealing with marital infidelity; ongoing serialized arcs; multiple compilation compilations on YouTube"
+      },
+      {
+        "title": "CEO Affair Series",
+        "note": "Serialized workplace drama storylines featuring affair/betrayal arcs played solo by Flannery"
+      }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@nicholas_flannery",
+        "https://www.instagram.com/nicholasflannery/"
+      ],
+      "news": [
+        "https://www.the-sun.com/tech/13021814/nicholas-flannery-tiktok-entertainment-creator-award-winner-who/",
+        "https://amy-movie.com/blog/29-year-old-tiktoker-nicholas-flannery-rise-to-stardom/"
+      ]
+    },
+    "summary": "Nicholas Flannery is a British solo TikTok creator born December 17, 1995 in London. Former law student who pivoted to content creation. Known for playing all characters himself in serialized comedy-drama TikTok series, most notably the 'Rich White Lady' franchise. Won TikTok UK Entertainment Creator of the Year 2024. No corporate entity or production company identified — operates as an individual. Cited as a leader of TikTok's web-series revival format.",
+    "confidence": "high",
+    "sources": [
+      "https://www.the-sun.com/tech/13021814/nicholas-flannery-tiktok-entertainment-creator-award-winner-who/",
+      "https://www.famousbirthdays.com/people/nicholas-flannery.html",
+      "https://wikifamouspeople.com/nicholas-flannery-tiktok-star-wiki-biography-age-girlfriends-family-facts-and-more/",
+      "https://hafi.pro/income/nicholasflannery",
+      "https://www.tiktok.com/@nicholas_flannery/video/7445007288286317856"
+    ]
+  },
+  {
+    "username": "dramawaveapp",
+    "display_name": "DramaWave",
+    "entity_type": "platform_app",
+    "parent_company": "Kunlun Tech Co., Ltd. (via Skywork AI subsidiary)",
+    "ownership": "subsidiary",
+    "stock_ticker": "300418.SZ (parent Kunlun Tech, Shenzhen Stock Exchange)",
+    "funding": "N/A — division of publicly listed Kunlun Tech; parent posted net loss of RMB 1.59B in 2024 investing heavily in AI R&D",
+    "country_hq": "China (Beijing — parent HQ); targets Western markets (US, Canada, UK, Germany, France)",
+    "founded_year": 2024,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "Dual model: (1) Traditional content licensing and investment via Inkeverse (a short drama producer), (2) AI-generated content via SkyReels platform — automates script generation, character design, scene synthesis, and video production. Kunlun open-sourced SkyReels-V3 in 2026.",
+    "revenue_model": "In-app purchases, subscription, advertising",
+    "monetization_notes": "Launched October 2024; ARR exceeded $240M as of Q2 2025; 10M+ MAUs; 30M+ downloads; ranked #2 globally by MAUs in April 2025; strong Korean-flavored content catalog. Rapidly scaled advertising from ~1,000 daily creatives (Nov 2024) to 40,000+ (Feb 2025). Parent company Kunlun Tech 2025 revenue surged 44.78% to 8.2B yuan.",
+    "notable_series": [
+      {
+        "title": "SkyReels AI-generated short dramas",
+        "note": "AI-produced content via Kunlun's SkyReels platform; world's first AI short drama platform integrating large-scale video and 3D models"
+      }
+    ],
+    "links": {
+      "website": "https://mydramawave.com",
+      "app_store": "https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@dramawaveapp",
+        "https://www.linkedin.com/company/dramawave",
+        "https://play.google.com/store/apps/details?id=com.dramawave.app"
+      ],
+      "news": [
+        "https://appgrowing.net/blog/en/dramawave/",
+        "https://www.webull.com/news/13407737315156992",
+        "https://sensortower.com/blog/state-of-short-drama-apps-2025"
+      ]
+    },
+    "summary": "DramaWave is a short drama streaming platform owned by Kunlun Tech (SZ: 300418), one of China's listed AI/tech conglomerates. Launched October 2024, it targets Western audiences with both licensed Korean/Chinese short dramas and AI-generated content via the SkyReels system. Grew to $240M+ ARR and 10M MAUs within 6 months. The platform is notable for being an early commercial deployment of AI-generated serialized drama at scale.",
+    "confidence": "high",
+    "sources": [
+      "https://appgrowing.net/blog/en/dramawave/",
+      "https://www.webull.com/news/13407737315156992",
+      "https://sensortower.com/blog/state-of-short-drama-apps-2025",
+      "https://www.bloomberg.com/quote/300418:CH",
+      "https://www.ciw.news/p/kunlun-tech-ai-innovation"
+    ]
+  },
+  {
+    "username": "aidramalabs_anime2",
+    "display_name": "AnimeVerse",
+    "entity_type": "studio",
+    "parent_company": "909works (contact entity; full corporate identity unknown)",
+    "ownership": "unknown",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "yes",
+    "production_model": "Fully AI-generated anime drama content. Operates as a multi-account TikTok network under the 'aidramalabs' brand umbrella (accounts include aidramalabs_anime2, aidramalabs.anime, aidramalabs.daily, aidramalabs.pulse, aidramalabs.maste). All inquiries routed through 909works.info@gmail.com. Content appears to be AI-animated serialized action drama.",
+    "revenue_model": "TikTok creator monetization, account rental (via TokPortal), brand partnerships/collaborations",
+    "monetization_notes": "Flagship account aidramalabs_anime2 has 5.4M followers, 1.45% engagement rate, avg 33.5K views per post. TokPortal estimates ~$3,465/month in account rental income potential. Network also includes aidramalabs.anime (22.1M likes, 1.4M followers), aidramalabs.daily (3.4M followers), aidramalabs.pulse (2M followers). Powered by Fish Audio for voice generation. Owner identity and country not publicly disclosed.",
+    "notable_series": [
+      {
+        "title": "The Erased Seven",
+        "note": "Serialized AI-animated anime action-drama about a librarian-turned-assassin with erased memories; flagship series of the aidramalabs network"
+      }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@aidramalabs_anime2",
+        "https://www.tiktok.com/@aidramalabs.anime",
+        "https://www.tiktok.com/@aidramalabs.daily",
+        "https://www.instagram.com/aidramalabs_anime/"
+      ],
+      "news": [
+        "https://www.tokportal.com/passport/aidramalabs_anime2"
+      ]
+    },
+    "summary": "AnimeVerse (@aidramalabs_anime2) is the largest account in the 'aidramalabs' AI anime drama network on TikTok. All accounts share the contact entity 909works (909works.info@gmail.com). Content is fully AI-generated anime drama, notably 'The Erased Seven'. The owner's real identity and country are unknown — the operation runs anonymously behind the 909works email. Monetizes via TikTok creator funds, brand deals, and account rental marketplace (TokPortal). The aidramalabs network collectively has ~12M followers across accounts.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tokportal.com/passport/aidramalabs_anime2",
+      "https://www.tiktok.com/@aidramalabs_anime2",
+      "https://www.tiktok.com/@aidramalabs.anime",
+      "https://www.tiktok.com/@aidramalabs.daily"
+    ]
+  },
+  {
+    "username": "dramabox_es",
+    "display_name": "DramaBox Streaming de Dramas",
+    "entity_type": "network_subaccount",
+    "parent_company": "Dianzhong Technology Co., Ltd. (Beijing) / StoryMatrix Pte. Ltd. (Singapore subsidiary)",
+    "ownership": "subsidiary",
+    "stock_ticker": null,
+    "funding": "No external funding found; self-funded through Dianzhong Technology",
+    "country_hq": "Singapore (operating entity) / China (ultimate parent)",
+    "founded_year": 2023,
+    "team_size_est": "unknown (operates as marketing subaccount of DramaBox)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Marketing account distributing clips from DramaBox's catalog of Chinese-produced and licensed micro-dramas, dubbed in Spanish for Latin American and Spanish-speaking audiences. Content acquisition-based: DramaBox initially licensed Chinese dramas, then shifted to original production (partnered with US firm Purple Filter in 2024).",
+    "revenue_model": "Drives app installs to DramaBox platform; monetizes via in-app purchases and subscriptions on the parent DramaBox app",
+    "monetization_notes": "Parent platform DramaBox had $323M revenue in 2024, $120M in Q1 2025, 44M MAUs (H1 2025), 100M+ total downloads by Aug 2025. Selected for Disney Accelerator 2025. Spanish-language TikTok account has ~5.1M followers. CNBC reported DramaBox as reshaping Latin America's media landscape (Feb 2026). DramaBox/ReelShort together hold ~50% of the ~$3.2B ex-China micro-drama revenue.",
+    "notable_series": [
+      {
+        "title": "DramaBox Spanish catalog",
+        "note": "Various Chinese-origin micro-dramas dubbed in Spanish; titles not individually named in this TikTok account"
+      }
+    ],
+    "links": {
+      "website": "https://www.dramabox.com",
+      "app_store": "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219",
+      "wikipedia": "https://en.wikipedia.org/wiki/DramaBox",
+      "other_socials": [
+        "https://www.tiktok.com/@dramabox_es",
+        "https://www.instagram.com/dramabox_espanol/",
+        "https://www.youtube.com/@dramaboxapp"
+      ],
+      "news": [
+        "https://www.cnbc.com/2026/02/01/how-chinas-short-video-streamers-are-reshaping-latin-americas-media.html",
+        "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/"
+      ]
+    },
+    "summary": "DramaBox Streaming de Dramas (@dramabox_es) is the Spanish-language TikTok marketing account for DramaBox, a major micro-drama platform owned by Beijing-based Dianzhong Technology (Singapore operating entity: StoryMatrix). The account serves Latin American and Spanish audiences with dubbed content to drive app installs. DramaBox is the world's third-largest short drama app by downloads, with $323M in 2024 revenue and 100M+ total downloads. Selected for Disney Accelerator 2025.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DramaBox",
+      "https://www.cnbc.com/2026/02/01/how-chinas-short-video-streamers-are-reshaping-latin-americas-media.html",
+      "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/",
+      "https://en.everybodywiki.com/DramaBox",
+      "https://tracxn.com/d/companies/dramabox/__xCxO4-GWG2Kx0oQ_eEe2Lok-CeUhUUseDCE-_Qdf35w"
+    ]
+  },
+  {
+    "username": "shortmaxapp_global",
+    "display_name": "ShortMax Global",
+    "entity_type": "network_subaccount",
+    "parent_company": "Jiaxing Jiuzhou Culture Media Co., Ltd. (Jiu Zhou Wen Hua)",
+    "ownership": "subsidiary",
+    "stock_ticker": null,
+    "funding": "No external funding found; bootstrapped",
+    "country_hq": "China (Jiaxing, Zhejiang province; creative bases in Shanghai, Hangzhou, Jiaxing, Chongqing)",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": "300+ production studio partners; 10+ screenwriting firms",
+    "is_ai_generated": "no",
+    "production_model": "Licenses/commissions Chinese-produced micro-dramas. Dubs and localizes for Southeast Asian and global markets (Bahasa Indonesia, Thai, Vietnamese, English). This 'global' account specifically serves SEA audiences. Content supplier to TikTok's PineDrama app.",
+    "revenue_model": "In-app purchases, subscriptions; drives installs to ShortMax app; TikTok Minis and PineDrama content supply agreements",
+    "monetization_notes": "This is the SEA-facing TikTok account (4.6M followers) vs @shortmaxapp (4.6M, English/US-focused). Top markets for ShortMax are Indonesia, Thailand, Philippines. ShortMax overall achieved 3,888% YoY revenue growth (2023-2024), $7.2M/month as of May 2025 (279% MoM surge), 30M+ peak MAUs, 200+ countries. Parent company collaborates with 300+ production studios.",
+    "notable_series": [
+      {
+        "title": "ShortMax SEA catalog",
+        "note": "Mixed-genre micro-dramas localized in Bahasa Indonesia, Thai, Vietnamese; romance, fantasy, CEO drama genres"
+      }
+    ],
+    "links": {
+      "website": "https://apps.apple.com/us/app/shortmax-watch-dramas-show/id6464002625",
+      "app_store": "https://apps.apple.com/us/app/shortmax-watch-dramas-show/id6464002625",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@shortmaxapp_global",
+        "https://www.tiktok.com/@shortmaxapp"
+      ],
+      "news": [
+        "https://www.inzhejiang.com.cn/Culture/202511/t20251105_31326110.shtml",
+        "https://sensortower.com/blog/state-of-short-drama-apps-2025",
+        "https://tracxn.com/d/companies/shortmax/__upBpRaK0A2KhB5daV5es0KisTrTWEqRn4kCjhWjM2cE"
+      ]
+    },
+    "summary": "ShortMax Global (@shortmaxapp_global) is the Southeast Asia-targeted TikTok marketing account for the ShortMax micro-drama app, operated by Jiaxing Jiuzhou Culture Media Co., Ltd. It is a sister account to the English-facing @shortmaxapp, both with 4.6M followers. ShortMax is the fastest-growing short drama app by revenue in 2025 (3,888% YoY growth). The 'global' account focuses on SEA localization (Indonesian, Thai, Vietnamese). No external funding; bootstrapped.",
+    "confidence": "medium",
+    "sources": [
+      "https://tracxn.com/d/companies/shortmax/__upBpRaK0A2KhB5daV5es0KisTrTWEqRn4kCjhWjM2cE",
+      "https://sensortower.com/blog/state-of-short-drama-apps-2025",
+      "https://www.inzhejiang.com.cn/Culture/202511/t20251105_31326110.shtml",
+      "https://www.businessofapps.com/insights/the-2025-short-drama-report/"
+    ]
+  },
+  {
+    "username": "shortmaxapp",
+    "display_name": "ShortMax",
+    "entity_type": "platform_app",
+    "parent_company": "Jiaxing Jiuzhou Culture Media Co., Ltd. (Jiu Zhou Wen Hua)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "No external funding raised; bootstrapped",
+    "country_hq": "China (Jiaxing, Zhejiang)",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": "300+ production studio partners; 10+ screenwriting firms",
+    "is_ai_generated": "no",
+    "production_model": "Acquires/commissions Chinese-produced micro-dramas; dubs and localizes for English-speaking markets. CEO: Liu Jin Long; Founder: Wang Jiacheng. Creative bases in Shanghai, Hangzhou, Jiaxing, Chongqing. Also operates as content supplier to TikTok Minis and PineDrama. In-app binge-hour events and gamification features.",
+    "revenue_model": "In-app purchases, subscriptions, in-app gamification, binge-hour events, TikTok Minis and PineDrama supply agreements",
+    "monetization_notes": "Fastest-growing short drama app by revenue 2023–2024: 3,888% YoY growth. $7.2M/month as of May 2025 (279% MoM surge). Available in 200+ countries. 30M+ peak MAUs. Top markets: US, Indonesia, Thailand, Philippines. Featured alongside Dreame and StardustTV as TikTok Minis content supplier. No external VC funding; entirely bootstrapped.",
+    "notable_series": [
+      {
+        "title": "Billionaire/CEO romance catalog",
+        "note": "Core content: werewolf/luna, mafia/alpha, secret-baby, revenge, Cinderella, time-travel/reborn genre micro-dramas"
+      }
+    ],
+    "links": {
+      "website": "https://apps.apple.com/us/app/shortmax-watch-dramas-show/id6464002625",
+      "app_store": "https://apps.apple.com/us/app/shortmax-watch-dramas-show/id6464002625",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@shortmaxapp",
+        "https://www.tiktok.com/@shortmaxapp_global"
+      ],
+      "news": [
+        "https://sensortower.com/blog/state-of-short-drama-apps-2025",
+        "https://www.businessofapps.com/insights/the-2025-short-drama-report/",
+        "https://tracxn.com/d/companies/shortmax/__upBpRaK0A2KhB5daV5es0KisTrTWEqRn4kCjhWjM2cE"
+      ]
+    },
+    "summary": "ShortMax (@shortmaxapp) is the primary English-market TikTok account for the ShortMax micro-drama app. Operated by Jiaxing Jiuzhou Culture Media Co., Ltd. (Jiaxing, China). The fastest-growing short drama platform by revenue in 2025 (3,888% YoY). Bootstrapped (no VC). CEO Liu Jin Long, Founder Wang Jiacheng. Specializes in billionaire/CEO romance, werewolf, mafia micro-dramas. Content supplier to TikTok Minis and PineDrama. 30M+ peak MAUs across 200+ countries.",
+    "confidence": "high",
+    "sources": [
+      "https://tracxn.com/d/companies/shortmax/__upBpRaK0A2KhB5daV5es0KisTrTWEqRn4kCjhWjM2cE",
+      "https://sensortower.com/blog/state-of-short-drama-apps-2025",
+      "https://www.businessofapps.com/insights/the-2025-short-drama-report/",
+      "https://www.inzhejiang.com.cn/Culture/202511/t20251105_31326110.shtml",
+      "https://devtechnosys.com/insights/develop-an-app-like-shortmax/"
+    ]
+  },
+  {
+    "username": "stardusttv_official",
+    "display_name": "StardustTV",
+    "entity_type": "platform_app",
+    "parent_company": null,
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "No external funding found",
+    "country_hq": "Hong Kong (Tuen Mun, N.T.; China-backed operations)",
+    "founded_year": 2024,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "Full-stack micro-drama production: owns scripts, signs and casts actors, films and produces original content, handles post-production. Operates as MCN/studio hybrid. Uses AI-assisted production for larger scenes, safer action sequences, and imaginative storytelling. Also manages private domain operations and distribution. Over 100 script copyrights in reserve.",
+    "revenue_model": "In-app purchases, subscriptions, advertising; content supplier to TikTok Minis",
+    "monetization_notes": "Operated by Hongxing Media Co., Limited (HK registered). App released July 3, 2024. ~$2M/month revenue as of late 2025; 10M+ downloads. Revenue declined 23.80% MoM in Aug 2025. Main app ID: com.shdj.test. Also operates as TikTok Minis content supplier alongside ShortMax and Dreame. Has two TikTok accounts: @stardusttv_official and @stardusttvapp_shortdrama. Business covers novels, micro-drama, TV production, artist management, advertising, tech R&D, MCN Darren operations.",
+    "notable_series": [
+      {
+        "title": "CEO romance and mystery series",
+        "note": "Core catalog: CEO romance, thriller, mystery, revenge, billionaire/Cinderella, secret-baby micro-drama series"
+      }
+    ],
+    "links": {
+      "website": "https://www.stardusttv.net",
+      "app_store": "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@stardusttv_official",
+        "https://play.google.com/store/apps/details?id=com.shdj.test"
+      ],
+      "news": [
+        "https://blog.insightrackr.com/en/docs/Aug-2025-Top-Short-Drama-Apps",
+        "https://mwm.ai/apps/stardusttv-short-drama-movie/6502377927"
+      ]
+    },
+    "summary": "StardustTV (@stardusttv_official) is a short drama streaming app operated by Hongxing Media Co., Limited, a Hong Kong-registered company with Chinese mainland backing. Launched July 2024. Revenue ~$2M/month (late 2025), down 23.8% MoM in Aug 2025. Full-stack studio model: owns IP, signs actors, produces original content with AI-assisted production tools. 10M+ downloads. TikTok Minis content supplier. Smaller player than DramaBox/ShortMax but vertically integrated with its own production operation.",
+    "confidence": "medium",
+    "sources": [
+      "https://zhll.com/dir/2867.html",
+      "https://www.stardusttv.net/partnercompany.html",
+      "https://appadvice.com/app/stardusttv-short-drama-movie/6502377927",
+      "https://blog.insightrackr.com/en/docs/Aug-2025-Top-Short-Drama-Apps",
+      "https://appmagic.rocks/publisher/hongxing-media-co-limited/2_1759709772/"
+    ]
+  }
+]

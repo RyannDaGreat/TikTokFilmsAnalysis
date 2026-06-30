@@ -1,0 +1,398 @@
+[
+  {
+    "username": "flextv_english",
+    "display_name": "FlexTV English",
+    "entity_type": "platform_app",
+    "parent_company": "Mega Matrix Inc. (via FunVerse Holding Ltd. → Yuder Pte. Ltd.)",
+    "ownership": "public",
+    "stock_ticker": "MPU (NYSE American)",
+    "funding": "Publicly listed; 2024 full-year revenue $36.2M (gross profit $21M); 2025 revenue $26.1M",
+    "country_hq": "Singapore (FlexTV platform); Palo Alto, CA (Mega Matrix HQ)",
+    "founded_year": "2022 (FlexTV app); Mega Matrix acquired 60% Jan 2024, 100% Aug 2024",
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown (platform produces originals in-house + licenses third-party content)",
+    "is_ai_generated": "no",
+    "production_model": "In-house original live-action English and Thai dramas produced in US, UK, Australia, Thailand; also licenses and translates third-party content. TikTok account used as marketing funnel driving users to pay-per-episode app.",
+    "revenue_model": "Coins/microtransaction paywall (unlock episodes), tiered subscription, advertising. Coins sold in packs ($0.99–$99.99). 1M paying users out of 10M total active users (ARPU $31.22/paying user).",
+    "monetization_notes": "TikTok account is a top-of-funnel acquisition channel: free short clips build audience, then drive users to FlexTV app where first 5–10 episodes are free and subsequent episodes require coin purchase. Also partnered with Telkomsel (Indonesia) for premium bundling package.",
+    "notable_series": [
+      {"title": "The Mafia Boss's Runaway Bride", "note": "Promoted as global exclusive on FlexTV English TikTok channel"},
+      {"title": "Married the Mafioso I Saved", "note": "Featured mafia-romance drama on the channel"},
+      {"title": "Mafia Boss & His White Rose", "note": "Mafia/billionaire romance series"}
+    ],
+    "links": {
+      "website": "https://a.flextv.cc/",
+      "app_store": "https://apps.apple.com/us/app/flextv-short-dramas-reels-tv/id1645515419",
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@flextv_english"],
+      "news": [
+        "https://www.prnewswire.com/news-releases/mega-matrix-corp-announces-completion-of-acquisition-of-the-parent-of-flextv-a-short-drama-streaming-platform-302224261.html",
+        "https://www.stocktitan.net/news/MPU/mega-matrix-inc-announces-2024-year-end-financial-yrmrcvomyg5p.html"
+      ]
+    },
+    "summary": "FlexTV English is the English-language TikTok marketing channel for FlexTV, a Singapore-based short-drama streaming app owned by NYSE-listed Mega Matrix Inc. (MPU). The app monetizes via a coin paywall and subscriptions; it reported $36.2M revenue in 2024. Content skews heavily toward mafia/billionaire romance, produced in-house across US, UK, AU, and Thailand. The TikTok account functions as free advertising to funnel viewers into the paid app ecosystem.",
+    "confidence": "high",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/mega-matrix-corp-announces-completion-of-acquisition-of-the-parent-of-flextv-a-short-drama-streaming-platform-302224261.html",
+      "https://www.stocktitan.net/news/MPU/mega-matrix-inc-announces-2024-year-end-financial-yrmrcvomyg5p.html",
+      "https://news.futunn.com/en/post/38768367/mega-matrix-announces-unaudited-revenue-generated-from-flextv-including-top",
+      "https://megamatrix.io/about"
+    ]
+  },
+  {
+    "username": "johnhevjszo",
+    "display_name": "Unknown (bio: High stakes drama)",
+    "entity_type": "network_subaccount",
+    "parent_company": "Unknown entity operating as '909works' (contact: 909works.info@gmail.com)",
+    "ownership": "unknown",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "unknown",
+    "founded_year": "unknown",
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "yes",
+    "production_model": "Account is one of multiple obfuscated-handle TikTok accounts sharing the same 909works.info@gmail.com contact email and identical 'High stakes drama / Epic adventure' bio. The network includes branded accounts like aidramalabs.daily (3.4M followers), aidramalabs.pulse, aidramalabs.anime, and numerous overflow accounts. Currently shows zero published videos despite ~947K followers, suggesting a parking/staging account. Content when active is AI-generated drama.",
+    "revenue_model": "unknown; likely TikTok Creator Rewards Program and/or affiliate/traffic arbitrage across the account network",
+    "monetization_notes": "The 909works.net website is an unrelated Kyoto, Japan design studio (web/print/photo). The 909works.info@gmail.com contact used across these drama accounts is not traceable to a registered company. The entity running this account network remains unidentified. Zero transparency into ownership or revenue.",
+    "notable_series": [],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@johnhevjszo"],
+      "news": []
+    },
+    "summary": "An obfuscated-handle TikTok staging/overflow account linked to an anonymous operator using the contact email 909works.info@gmail.com. The same entity runs a network of aidramalabs.* branded accounts totaling millions of followers producing AI-generated drama content. No corporate identity, country of origin, or revenue details are publicly traceable. Currently has zero published videos despite ~947K followers.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tokportal.com/tool/tiktok-profile-analytics-checker/johnhevjszo",
+      "https://www.tokportal.com/tool/tiktok-profile-analytics-checker/aidramalabs.live",
+      "https://909works.net/"
+    ]
+  },
+  {
+    "username": "gio.castle",
+    "display_name": "Gio Castle",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "United States",
+    "founded_year": "2020 (began posting TikTok Jan 9, 2020)",
+    "team_size_est": "1 (solo)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator producing short comedy skits themed around popular anime franchises (Naruto, My Hero Academia, Dragon Ball Z). Recurring characters and situations across videos create serialized continuity. Self-produced, low-budget live-action/comedy format.",
+    "revenue_model": "TikTok Creator Rewards Program, brand deals, merchandise",
+    "monetization_notes": "Self-managed; no known management company or MCN affiliation publicly documented. Born January 8, 1999. Married to Claudia. Also posts couples comedy content.",
+    "notable_series": [
+      {"title": "Anime comedy skits (Naruto, MHA)", "note": "Recurring characters and episodic continuity across short TikTok videos"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@gio.castle"],
+      "news": [
+        "https://izea.com/resources/anime-influencers/",
+        "https://wikifamouspeople.com/gio-castle/"
+      ]
+    },
+    "summary": "Gio Castle is a US-based solo creator (born Jan 8, 1999) posting self-produced anime comedy skits on TikTok since January 2020. Content centers on Naruto, My Hero Academia, and Dragon Ball Z with recurring characters that give videos a serialized feel. No company affiliation. ~933.8K followers, ~40M likes. Revenue likely from TikTok Creator Rewards and brand deals.",
+    "confidence": "medium",
+    "sources": [
+      "https://wikifamouspeople.com/gio-castle/",
+      "https://www.famousbirthdays.com/people/gio-castle.html",
+      "https://izea.com/resources/anime-influencers/"
+    ]
+  },
+  {
+    "username": "nchammer_23",
+    "display_name": "nchammer_23",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "United States",
+    "founded_year": "2020 (began posting TikTok May 2020)",
+    "team_size_est": "1 (solo, with podcast co-host)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator producing anime analysis, explanation, and theory videos. Primary focus is Naruto (jutsu, characters, power systems) and One Piece (Devil Fruits). Also covers Bleach, Demon Slayer, JJK, HxH, AoT, Chainsaw Man, MHA, One Punch Man via secondary YouTube channel 'The Weeb Commander'. Videos function as episodic analytical series.",
+    "revenue_model": "TikTok Creator Rewards Program, YouTube ad revenue (multiple channels), merchandise (WeebAlliance online store), podcast (Otakus Anonymous with co-host)",
+    "monetization_notes": "Diversified creator economy model across TikTok, YouTube, merch, and podcast. No MCN or management company publicly disclosed. Real name: Nick Conner.",
+    "notable_series": [
+      {"title": "Devil Fruits series (One Piece)", "note": "Serialized episodic breakdown of all Devil Fruit types and powers"},
+      {"title": "Jutsu Techniques series (Naruto)", "note": "Deep analysis of ninjutsu power systems in episodic format"},
+      {"title": "Otakus Anonymous", "note": "Co-hosted anime podcast covering seasonal anime and news"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@nchammer_23",
+        "https://www.instagram.com/nchammer23/",
+        "https://www.youtube.com/c/NCHammer23"
+      ],
+      "news": [
+        "https://youtube.fandom.com/wiki/NCHammer_23"
+      ]
+    },
+    "summary": "Nick Conner (NCHammer 23) is a US-based solo anime analyst who has built a cross-platform presence via TikTok (~926.8K followers), YouTube, Instagram, a merch store (WeebAlliance), and podcast (Otakus Anonymous). His TikTok content functions as serialized episodic analysis — Deep Fruit breakdowns, jutsu explanations — rather than drama, but the episodic format is structurally serial. Revenue comes from Creator Rewards, YouTube ads, merch, and podcast.",
+    "confidence": "high",
+    "sources": [
+      "https://www.famousbirthdays.com/people/nick-conner.html",
+      "https://www.tiktok.com/@nchammer_23",
+      "https://www.youtube.com/c/NCHammer23",
+      "https://youtube.fandom.com/wiki/NCHammer_23"
+    ]
+  },
+  {
+    "username": "nobadbcoyg2",
+    "display_name": "Unknown (bio: High stakes drama)",
+    "entity_type": "network_subaccount",
+    "parent_company": "Unknown entity operating as '909works' (contact: 909works.info@gmail.com)",
+    "ownership": "unknown",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "unknown",
+    "founded_year": "unknown",
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "yes",
+    "production_model": "Structurally identical to @johnhevjszo: obfuscated handle, same 909works.info@gmail.com contact, same 'High stakes drama / Epic adventure' bio. Part of a multi-account TikTok network (aidramalabs.* branded accounts) producing AI-generated drama. Currently shows zero published videos despite ~921K followers. Likely a traffic/follower parking account within the 909works network.",
+    "revenue_model": "unknown",
+    "monetization_notes": "Same anonymous operator as @johnhevjszo. TokPortal confirms matching bio and email. The 909works.net company is an unrelated Kyoto design studio — the gmail contact does not correspond to any publicly registered drama production entity.",
+    "notable_series": [],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@nobadbcoyg2"],
+      "news": []
+    },
+    "summary": "Second obfuscated-handle account in the 909works network, structurally identical to @johnhevjszo. ~921K followers, zero published videos, same bio and contact email as the broader aidramalabs AI drama account network. Operator identity unknown; no public company, website, or financial information available.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tokportal.com/tool/tiktok-profile-analytics-checker/nobadbcoyg2",
+      "https://www.tiktok.com/@aidramalabs.daily"
+    ]
+  },
+  {
+    "username": "hooraemedia",
+    "display_name": "HOORAE Media",
+    "entity_type": "studio",
+    "parent_company": "HOORAE Media (independent); $40M/5-yr exclusive deal with HBO/HBO Max/Warner Bros. (signed March 2021)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "Private. $40M HBO/WarnerMedia deal (March 2021, 5-year term). TikTok/PineDrama co-development deal (April 2026, terms undisclosed).",
+    "country_hq": "United States (Los Angeles, CA)",
+    "founded_year": "2020 (as HOORAE; predecessor Issa Rae Productions founded 2011)",
+    "team_size_est": "~23 staff (as of early 2021)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Premium Hollywood-quality live-action microdrama production. HOORAE Digital (a sub-division) handles short-form/digital content. Screen Time was a 27-episode, ~1-min-per-episode vertical thriller co-developed with TikTok/PineDrama, distributed free ad-supported. Cast drawn from network TV (Rap Sh!t, Queen Sugar, Shrinking).",
+    "revenue_model": "Production fees from HBO/WB deal; co-development fees from TikTok deal; ad revenue share on PineDrama (ad-supported free distribution); IP licensing; talent/management via ColorCreative; audio via Raedio",
+    "monetization_notes": "Screen Time broke PineDrama records: 20M views in 24 hours, 75M in first week, highest 7-day watch time of any series on platform. TikTok deal positions HOORAE for additional slate of co-developed micro-series across comedy, thriller, action, and fantasy genres. The TikTok partnership is explicitly 'first of its kind' for Hollywood production companies.",
+    "notable_series": [
+      {"title": "Screen Time", "note": "27-episode vertical thriller on TikTok/PineDrama; 20M views in 24hr, 75M views in first week (April 2026); broke all PineDrama viewership records"}
+    ],
+    "links": {
+      "website": "https://hoorae.com",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Hoorae_Media",
+      "other_socials": ["https://www.tiktok.com/@hooraemedia"],
+      "news": [
+        "https://www.thewrap.com/creative-content/tv-shows/issa-rae-microdrama-screen-time-tiktok-partnership-pinedrama/",
+        "https://www.thewrap.com/creative-content/tv-shows/issa-rae-microdrama-screen-time-ratings-viewership-tiktok-pinedrama-exclusive/",
+        "https://newsroom.tiktok.com/tiktok-bolsters-micro-series-content-with-first-of-its-kind-partnership-with-hoorae",
+        "https://www.tubefilter.com/2026/04/10/hoorae-issa-rae-microdrama-tiktok-screen-time/"
+      ]
+    },
+    "summary": "HOORAE Media (founded by Issa Rae, 2020) is the highest-profile Hollywood production company to enter TikTok micro-drama. Their debut series Screen Time (April 2026) set all-time PineDrama records with 75M views in its first week. The company operates under an HBO exclusive deal ($40M/5yr) while simultaneously building a TikTok-native content division (HOORAE Digital). Revenue comes from production fees, the HBO deal, TikTok co-development, and ad-supported distribution on PineDrama.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hoorae_Media",
+      "https://www.thewrap.com/creative-content/tv-shows/issa-rae-microdrama-screen-time-tiktok-partnership-pinedrama/",
+      "https://www.thewrap.com/creative-content/tv-shows/issa-rae-microdrama-screen-time-ratings-viewership-tiktok-pinedrama-exclusive/",
+      "https://newsroom.tiktok.com/tiktok-bolsters-micro-series-content-with-first-of-its-kind-partnership-with-hoorae",
+      "https://www.tubefilter.com/2026/04/10/hoorae-issa-rae-microdrama-tiktok-screen-time/"
+    ]
+  },
+  {
+    "username": "dollyday800",
+    "display_name": "Dolly Day",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "United States (presumed)",
+    "founded_year": "unknown (account active as of 2024)",
+    "team_size_est": "1 (solo)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator posting serialized long-form storytime videos (~10 min each) structured like TV episodes with cliffhangers. Content draws from claimed personal dating/relationship experiences spanning 20+ years; names and details changed. Targets 50+ dating audience. 53+ part main series. Self-shot, minimal production.",
+    "revenue_model": "TikTok Creator Rewards Program, TikTok Shop affiliate sales (fashion/lifestyle items), possible brand deals",
+    "monetization_notes": "Account shows TikTok Shop activity alongside storytime content. Controversy exists around whether stories are original — another creator (Matthew Maines) alleged content was borrowed from his stories without credit. No management company or MCN affiliation identified. Real full name not publicly disclosed.",
+    "notable_series": [
+      {"title": "Dating storytime series (53+ parts)", "note": "Serialized relationship drama series targeting 50+ audience; each episode ~10 min with cliffhangers and community debate in comments"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@dollyday800"],
+      "news": []
+    },
+    "summary": "Dolly Day (@dollyday800) is a US-based solo creator with ~897K followers building a serialized storytime drama franchise targeting the 50+ dating/relationships audience. Her 53-part series mimics TV episodic structure with cliffhangers and community discussion. Revenue comes from TikTok Creator Rewards and TikTok Shop. Some controversy exists around story originality. Real identity not publicly disclosed beyond 'Dolly Day.'",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@dollyday800",
+      "https://www.tiktok.com/discover/dolly-day-controversy",
+      "https://www.tiktok.com/discover/dolly-day-debunked"
+    ]
+  },
+  {
+    "username": "sabrina.cinoman.brier",
+    "display_name": "Sabrina Brier",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "United States (New York / Connecticut)",
+    "founded_year": "2021 (began posting TikTok)",
+    "team_size_est": "1 (solo; represented by Creative Artists Agency)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator, Groundlings-trained actress. Self-produced character-based comedy skits featuring a recurring universe of privileged, self-involved characters ('Extremely Passive Aggressive Roommate' and others). Ongoing interpersonal drama across videos creates serial narrative continuity. Low-budget, self-shot.",
+    "revenue_model": "TikTok Creator Rewards Program, brand deals (Subway, Nuuly, Bumble), acting fees (Abbott Elementary S3, Command Z), audiobook royalties (Simon & Schuster 'That Friend', Jan 2025)",
+    "monetization_notes": "Full name: Sabrina Plon Brier, born August 4, 1994. Mother is playwright Susan Cinoman; father is a cardiologist. Smith College theater grad (2017). Guest starred on Abbott Elementary S3 via direct DM to Quinta Brunson (who followed her on Instagram). Represented by CAA. Named to Variety New York Power List. Audiobook 'That Friend' (audio-only narrative, Simon & Schuster, Jan 2025) represents novel content diversification strategy.",
+    "notable_series": [
+      {"title": "Extremely Passive Aggressive Roommate", "note": "Signature recurring character driving serialized interpersonal comedy skits; spawned internet meme"},
+      {"title": "That Friend (audiobook)", "note": "Audio-only narrative published by Simon & Schuster January 2025; about an influencer/advice podcaster in NYC"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Sabrina_Brier",
+      "other_socials": [
+        "https://www.tiktok.com/@sabrina.cinoman.brier",
+        "https://www.imdb.com/name/nm9288206/"
+      ],
+      "news": [
+        "https://www.bostonglobe.com/2024/03/18/arts/tiktok-sabrina-brier-abbott-elementary/",
+        "https://www.complex.com/pop-culture/a/cmplxtara-mahadevan/sabrina-brier-season-3-cast-abbott-elementary",
+        "https://www.hollywoodreporter.com/lifestyle/arts/sabrina-brier-interview-tiktok-audiobook-1236126986/"
+      ]
+    },
+    "summary": "Sabrina Brier (b. 1994) is a Groundlings-trained actress and solo TikTok creator who turned self-produced privilege-satire skits into a Hollywood entry point. Her 'Extremely Passive Aggressive Roommate' character became a meme; she guest starred on Abbott Elementary S3 after DMing Quinta Brunson. Revenue: brand deals, acting fees, and a pioneering audio-only novel from Simon & Schuster (Jan 2025). Represented by CAA. One of the clearest examples of TikTok→traditional entertainment pipeline.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sabrina_Brier",
+      "https://www.bostonglobe.com/2024/03/18/arts/tiktok-sabrina-brier-abbott-elementary/",
+      "https://www.hollywoodreporter.com/lifestyle/arts/sabrina-brier-interview-tiktok-audiobook-1236126986/",
+      "https://www.simonandschuster.com/authors/Sabrina-Brier/218665146"
+    ]
+  },
+  {
+    "username": "maihani.4",
+    "display_name": "毎日はにかむ僕たちは。",
+    "entity_type": "network_subaccount",
+    "parent_company": "Nippon Television Network (NTV) / NTV Holdings — via Viral Pocket division (launched Feb 2026); co-produced with QREATION and other studios",
+    "ownership": "public",
+    "stock_ticker": "9404 (Tokyo Stock Exchange — Nippon Television Holdings)",
+    "funding": "NTV HD is a publicly listed broadcaster (founded 1953); Viral Pocket is a newly launched internal division (Feb 2026) — no separate funding disclosed",
+    "country_hq": "Tokyo, Japan",
+    "founded_year": "2023 (TikTok account launched March 2023)",
+    "team_size_est": "unknown (NTV Viral Pocket division; co-produced with QREATION, Arks, ShortStop Inc.)",
+    "num_creators_est": "6 (six-actress ensemble cast noted in available coverage)",
+    "is_ai_generated": "no",
+    "production_model": "Official NTV short drama account under the Viral Pocket vertical video division. Co-produced with QREATION (production company credited on multiple episodes) and other partner studios. Vertical content released on TikTok; horizontal versions on YouTube. Content centers on sweet youth romance / everyday emotional moments among young women. Branded content integrations (e.g., Nissui food products → 10M organic views in 2 weeks). Dual content strategy: TikTok-native vertical drama + branded IP development.",
+    "revenue_model": "Branded content sponsorships integrated into episodes, IP development and licensing, marketing solutions for brands via Viral Pocket, possible ad revenue on YouTube",
+    "monetization_notes": "2.6 billion total organic views since March 2023 launch. 62M TikTok likes. Viral Pocket (Feb 2026) is NTV's formal commercial vehicle for this content: offers brands end-to-end production, project design, and performance-metric-driven marketing (retention, completion rates). NTV HD (TSE: 9404) also owns Hulu Japan. The Maihani account was a proving ground that led directly to the creation of Viral Pocket as a business unit.",
+    "notable_series": [
+      {"title": "毎日はにかむ僕たちは (Mainichi Hanikamu Bokutachi wa / 'Maihani')", "note": "2.6B total organic views since March 2023; NTV's first TikTok vertical drama; sweet youth romance ensemble with 6-actress cast"},
+      {"title": "Branded episode: Nissui (food manufacturer)", "note": "Egg-free product integration in food allergy narrative; 10M organic views in 2 weeks"}
+    ],
+    "links": {
+      "website": "https://www.ntv.co.jp/",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Nippon_Television",
+      "other_socials": [
+        "https://www.tiktok.com/@maihani.4",
+        "https://www.youtube.com/@maihani.4",
+        "https://www.instagram.com/maihani.4/",
+        "https://x.com/maihani_4"
+      ],
+      "news": [
+        "https://tokytunes.com/news-tunes-3220/",
+        "https://www.c21media.net/news/nippon-tv-pushes-into-vertical-video-with-launch-of-microdrama-arm-viral-pocket/",
+        "https://variety.com/2026/tv/news/nippon-tv-viral-pocket-microdramas-1236665094/",
+        "https://worldscreen.com/nippon-tv-opens-vertical-video-division/"
+      ]
+    },
+    "summary": "毎日はにかむ僕たちは (Maihani) is Nippon Television's official TikTok vertical short drama account, launched March 2023. With 2.6B total views and 62M likes, it became NTV's flagship proof-of-concept for TikTok-native drama and directly spawned the Viral Pocket division (Feb 2026) — NTV's commercial vertical video business offering branded content production and IP development. Co-produced with QREATION and partner studios. TSE-listed NTV Holdings (9404) is the ultimate parent.",
+    "confidence": "high",
+    "sources": [
+      "https://tokytunes.com/news-tunes-3220/",
+      "https://www.c21media.net/news/nippon-tv-pushes-into-vertical-video-with-launch-of-microdrama-arm-viral-pocket/",
+      "https://variety.com/2026/tv/news/nippon-tv-viral-pocket-microdramas-1236665094/",
+      "https://senalnews.com/en/content/nippon-tv-launches-viral-pocket-new-division-for-vertical-video"
+    ]
+  },
+  {
+    "username": "galatea.stories",
+    "display_name": "Galatea by Inkitt",
+    "entity_type": "platform_app",
+    "parent_company": "Inkitt GmbH (Berlin, Germany)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "$117M total raised (6 rounds, 31 investors). Series C: $37M (Feb 2024), led by Khosla Ventures; co-investors NEA, Kleiner Perkins, Redalpine. Prior rounds also include these VCs.",
+    "country_hq": "Berlin, Germany (Saarbrücker Str. 36, 10405 Berlin)",
+    "founded_year": "2014 (Inkitt founded); Galatea app launched ~2019; CandyJar (video drama rebrand) by 2023",
+    "team_size_est": "unknown",
+    "num_creators_est": "33 million platform users (Inkitt + Galatea combined); 1M paid subscribers across Galatea and CandyJar",
+    "is_ai_generated": "partial",
+    "production_model": "Three-layer pipeline: (1) Inkitt self-publishing platform collects user-written stories; (2) AI + data analytics identify top performers by reader engagement; (3) best stories adapted into video micro-dramas on CandyJar (formerly GalateaTV). Typical production cost $100K–$300K per series over ~4 months — 1% of a traditional pilot budget. 5.5M CandyJar users averaging 40 min/day. 1.75M viewing hours/month. TikTok account (@galatea.stories) promotes the Galatea reading app and CandyJar dramas.",
+    "revenue_model": "Freemium subscription (unlimited ad-free streaming via CandyJar premium); in-app purchases; advertising on free tier; Galatea reading app subscriptions (unlimited books/audiobooks)",
+    "monetization_notes": "CEO: Ali Albazaz. Co-founders: Ali Albazaz, Linda Leow, Denis Stepanov. Inkitt is the 11th most bestseller-generating publisher globally (per company claims) with a 40x higher hit rate than traditional publishers. AI is used for story selection and refinement, not content generation — hence 'partial' AI. CandyJar rebranded from GalateaTV. Partner with The All-American Rejects for first-ever microdrama series from a musical act (May 2026). Also partnered for 'Keily: Homecoming Dweeb' red carpet premiere. TikTok @galatea.stories promotes reading app and routes to CandyJar for video content.",
+    "notable_series": [
+      {"title": "Filthy Rich Husband", "note": "Romance novel adapted to video series; promoted across Galatea TikTok/Instagram"},
+      {"title": "Life Is Not a Game", "note": "43-episode series on CandyJar"},
+      {"title": "The Arrangement", "note": "54-episode series on CandyJar"},
+      {"title": "Keily: Homecoming Dweeb", "note": "Milestone CandyJar series with red carpet premiere (2025)"},
+      {"title": "The All-American Rejects microdrama", "note": "First microdrama from a musical act; CandyJar x AAR (May 2026)"}
+    ],
+    "links": {
+      "website": "https://candyjar.com/",
+      "app_store": "https://apps.apple.com/us/app/candyjartv-drama-shorts/id6466786430",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@galatea.stories",
+        "https://www.instagram.com/galatea.stories/",
+        "https://www.facebook.com/galatea.stories/"
+      ],
+      "news": [
+        "https://techcrunch.com/2024/02/26/inkitt-ai-publishing-37-million/",
+        "https://www.globenewswire.com/news-release/2026/05/26/3301383/0/en/candyjar-and-the-all-american-rejects-make-history-with-the-first-ever-microdrama-series-from-a-musical-act.html",
+        "https://www.prnewswire.com/news-releases/red-carpet-premiere-for-keily-homecoming-dweeb-marks-milestone-for-candyjar-by-inkitt-302475687.html",
+        "https://thebusinessofentertainment.substack.com/p/this-is-the-industrialization-of"
+      ]
+    },
+    "summary": "Galatea by Inkitt (@galatea.stories) is the TikTok channel for Inkitt GmbH (Berlin, 2014), a privately held publishing/entertainment platform with $117M in VC funding (Khosla, NEA, Kleiner Perkins). Inkitt's AI pipeline selects top romance stories from its 33M-user writing platform, adapts them to video micro-dramas on CandyJar (formerly GalateaTV), and monetizes via subscription and advertising. 5.5M CandyJar users, 1M paid subscribers. The TikTok account promotes both the reading app and video dramas.",
+    "confidence": "high",
+    "sources": [
+      "https://techcrunch.com/2024/02/26/inkitt-ai-publishing-37-million/",
+      "https://nordic9.com/news/inkitt-in-a-37-million-series-c-led-by-khosla-ventures-joined-by-previous-backers-nea-and-kleiner-perkins/",
+      "https://candyjar.com/",
+      "https://www.globenewswire.com/news-release/2026/05/26/3301383/0/en/candyjar-and-the-all-american-rejects-make-history-with-the-first-ever-microdrama-series-from-a-musical-act.html",
+      "https://thebusinessofentertainment.substack.com/p/this-is-the-industrialization-of"
+    ]
+  }
+]

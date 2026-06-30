@@ -1,0 +1,302 @@
+[
+  {
+    "username": "reelshortapp",
+    "display_name": "ReelShort",
+    "platform": "ReelShort",
+    "genre": "platform official / romance / werewolf / billionaire / mafia",
+    "language": "en",
+    "why_notable": "#1 revenue short drama app globally (Q1 2025, $130M revenue). Main clip-promotion channel. 10.5M followers makes this the largest short-drama app account on TikTok.",
+    "approx_followers": "10.5M",
+    "source_url": "https://www.tiktok.com/@reelshortapp"
+  },
+  {
+    "username": "reelshort_official",
+    "display_name": "ReelShort",
+    "platform": "ReelShort",
+    "genre": "platform official (secondary/older account)",
+    "language": "en",
+    "why_notable": "Older or secondary official ReelShort handle confirmed in TikTok search results. Much smaller reach than the main @reelshortapp account.",
+    "approx_followers": "10.8K",
+    "source_url": "https://www.tiktok.com/@reelshort_official"
+  },
+  {
+    "username": "reelshort_video",
+    "display_name": "ReelShort APP",
+    "platform": "ReelShort",
+    "genre": "platform clip / regional (Arabic-language metadata)",
+    "language": "ar",
+    "why_notable": "Arabic-region ReelShort clip account, confirmed in TikTok search results with Arabic lang tag. Shows ReelShort's MENA market reach.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@reelshort_video"
+  },
+  {
+    "username": "dramaboxshorts",
+    "display_name": "DramaBox - Stream Drama Shorts",
+    "platform": "DramaBox",
+    "genre": "platform official / romance / CEO / revenge",
+    "language": "en",
+    "why_notable": "Highest-follower handle for DramaBox at 13.3M — the largest individual short drama account by follower count found in this research. DramaBox is the #2 app globally ($120M Q1 2025).",
+    "approx_followers": "13.3M",
+    "source_url": "https://www.tiktok.com/@dramaboxshorts"
+  },
+  {
+    "username": "dramabox_us",
+    "display_name": "DramaBox US",
+    "platform": "DramaBox",
+    "genre": "platform official / US market",
+    "language": "en",
+    "why_notable": "US-focused official DramaBox account, separate from the main @dramaboxshorts global account. Appears in official DramaBox Instagram cross-references.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@dramabox_us"
+  },
+  {
+    "username": "dramabox_es",
+    "display_name": "DramaBox - Streaming de Dramas",
+    "platform": "DramaBox",
+    "genre": "platform official / Spanish-language",
+    "language": "es",
+    "why_notable": "DramaBox's Spanish-language account for Latin America and Spain. 5.2M followers, 5M likes — largest regional non-English short drama account found in research.",
+    "approx_followers": "5.2M",
+    "source_url": "https://www.tiktok.com/@dramabox_es"
+  },
+  {
+    "username": "dramabox_pt",
+    "display_name": "DramaBox - Stream Mini Dramas",
+    "platform": "DramaBox",
+    "genre": "platform official / Portuguese-language",
+    "language": "pt",
+    "why_notable": "DramaBox's Portuguese/Brazilian account with 2M followers. Companion Instagram @dramabox_portuguese has 1M followers. Strong Brazilian market presence.",
+    "approx_followers": "2M",
+    "source_url": "https://www.tiktok.com/@dramabox_pt"
+  },
+  {
+    "username": "dramaboxexclusive",
+    "display_name": "DramaBox Exclusive",
+    "platform": "DramaBox",
+    "genre": "platform affiliated / exclusive content clips",
+    "language": "en",
+    "why_notable": "DramaBox sub-account posting exclusive drama clips alongside the main accounts. Confirmed as distinct handle in TikTok search results.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@dramaboxexclusive"
+  },
+  {
+    "username": "dramabox.3",
+    "display_name": "DramaBox",
+    "platform": "DramaBox",
+    "genre": "platform affiliated / numbered clip sub-account",
+    "language": "en",
+    "why_notable": "One of several numbered DramaBox sub-accounts appearing in TikTok search results for drama clips. Part of DramaBox's multi-account content saturation strategy.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@dramabox.3"
+  },
+  {
+    "username": "goodshort_video",
+    "display_name": "GoodShort",
+    "platform": "GoodShort",
+    "genre": "platform official / romance / revenge / billionaire",
+    "language": "en",
+    "why_notable": "Main official TikTok for GoodShort. 1.9M followers, 6.5M likes. Hides promo codes in videos that users redeem in the GoodShort app for prizes.",
+    "approx_followers": "1.9M",
+    "source_url": "https://www.tiktok.com/@goodshort_video"
+  },
+  {
+    "username": "goodshort_drama",
+    "display_name": "GoodShort Drama",
+    "platform": "GoodShort",
+    "genre": "platform official / drama sub-account",
+    "language": "en",
+    "why_notable": "Official GoodShort drama clip sub-account with 615.7K followers. Posts searchable series codes directing users to the GoodShort app. Frequently tagged alongside @goodshort_video and @goodshort_billionaire.",
+    "approx_followers": "615.7K",
+    "source_url": "https://www.tiktok.com/@goodshort_drama"
+  },
+  {
+    "username": "goodshort_billionaire",
+    "display_name": "GoodShort Billionaire",
+    "platform": "GoodShort",
+    "genre": "platform official / billionaire romance sub-account",
+    "language": "en",
+    "why_notable": "GoodShort genre sub-account focused on billionaire romance dramas. Cross-tagged as part of the official GoodShort account cluster by third-party creators.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@goodshort_billionaire"
+  },
+  {
+    "username": "shortmaxapp",
+    "display_name": "ShortMax",
+    "platform": "ShortMax",
+    "genre": "platform official / romance / supernatural / CEO drama",
+    "language": "en",
+    "why_notable": "Main ShortMax platform account with 4.6M followers. ShortMax posted 3,888% YoY revenue growth 2023-2024 — fastest of any major short drama app.",
+    "approx_followers": "4.6M",
+    "source_url": "https://www.tiktok.com/@shortmaxapp"
+  },
+  {
+    "username": "shortmaxapp_global",
+    "display_name": "ShortMax Global",
+    "platform": "ShortMax",
+    "genre": "platform official / global market",
+    "language": "en",
+    "why_notable": "ShortMax's dedicated global-facing account with 3.7M followers. Posts multi-genre clips in English targeting international audiences. Runs heavy TikTok ads.",
+    "approx_followers": "3.7M",
+    "source_url": "https://www.tiktok.com/@shortmaxapp_global"
+  },
+  {
+    "username": "shortmaxapp_official",
+    "display_name": "ShortMax Official",
+    "platform": "ShortMax",
+    "genre": "platform official / series-specific episode clips",
+    "language": "en",
+    "why_notable": "Third ShortMax TikTok handle posting official series content. Confirmed via direct video URLs (e.g. /video/7339450112143265055 and /7649293381159488781).",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@shortmaxapp_official"
+  },
+  {
+    "username": "moboreelsdramaseries",
+    "display_name": "MoboReels Drama Series",
+    "platform": "MoboReels",
+    "genre": "platform official / drama series clips",
+    "language": "en",
+    "why_notable": "Primary TikTok presence for MoboReels with 111K followers, 869.8K likes. Posts drama clips with in-app search codes. Most MoboReels promotion flows through this account.",
+    "approx_followers": "111K",
+    "source_url": "https://www.tiktok.com/@moboreelsdramaseries"
+  },
+  {
+    "username": "flextv_english",
+    "display_name": "FlexTV English",
+    "platform": "FlexTV",
+    "genre": "platform official / CEO romance / billionaire hero / flash marriage",
+    "language": "en",
+    "why_notable": "Main English FlexTV TikTok account with ~964K followers. Posts episode clips linking to flextvmarket.com. FlexTV also runs Spanish-language content discoverable via #FlexTVEspanol.",
+    "approx_followers": "964.4K",
+    "source_url": "https://www.tiktok.com/@flextv_english"
+  },
+  {
+    "username": "netshortdramas",
+    "display_name": "Netshort",
+    "platform": "NetShort",
+    "genre": "platform official / romance / CEO drama",
+    "language": "en",
+    "why_notable": "Official NetShort TikTok account with 3.3M followers, 2.5M likes. NetShort is also one of the short drama platforms available as a TikTok Mini within the TikTok app.",
+    "approx_followers": "3.3M",
+    "source_url": "https://www.tiktok.com/@netshortdramas"
+  },
+  {
+    "username": "dramawaveapp",
+    "display_name": "DramaWave - Dramas & Reels",
+    "platform": "DramaWave",
+    "genre": "platform official / romance / action / supernatural",
+    "language": "en",
+    "why_notable": "DramaWave's official TikTok with 5.4M followers, 1.2M likes. DramaWave became #2 globally by downloads in April 2025 (53M cumulative). Per their own positioning, TikTok is their most important social channel.",
+    "approx_followers": "5.4M",
+    "source_url": "https://www.tiktok.com/@dramawaveapp"
+  },
+  {
+    "username": "serealplus_romance",
+    "display_name": "Sereal+ Romance",
+    "platform": "Sereal+",
+    "genre": "platform affiliated / romance drama / billionaire / rebirth",
+    "language": "en",
+    "why_notable": "Sereal+'s English-language romance-focused TikTok sub-account. Posts billionaire romance, contract marriage, and rebirth drama clips with Sereal+ app download links.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@serealplus_romance"
+  },
+  {
+    "username": "serealplusapp",
+    "display_name": "Sereal+",
+    "platform": "Sereal+",
+    "genre": "platform official / multi-language short drama",
+    "language": "id/en",
+    "why_notable": "Main Sereal+ app account covering Indonesian, English, Korean, Japanese, and Spanish short dramas. Strong Southeast Asia presence. Confirmed via video /video/7367356053182319888.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@serealplusapp"
+  },
+  {
+    "username": "flickreels_dramatime",
+    "display_name": "FlickReels-Drama Time",
+    "platform": "FlickReels",
+    "genre": "platform official / romance / Chinese drama / revenge",
+    "language": "en",
+    "why_notable": "Main FlickReels TikTok account with 2.8M followers. FlickReels was flagged as a rapidly rising short drama platform in early 2025 alongside DramaWave and NetShort. Claims 12M+ cross-platform fans.",
+    "approx_followers": "2.8M",
+    "source_url": "https://www.tiktok.com/@flickreels_dramatime"
+  },
+  {
+    "username": "stardusttvapp_shortdrama",
+    "display_name": "StardustTV Short Drama",
+    "platform": "StardustTV",
+    "genre": "platform official / multi-genre / ad-supported / multilingual",
+    "language": "multi (en/ja/th/zh)",
+    "why_notable": "StardustTV's official TikTok. Fully free ad-supported platform; part of TikTok Minis ecosystem alongside ShortMax. Posts multilingual drama clips including Japanese and Thai.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@stardusttvapp_shortdrama"
+  },
+  {
+    "username": "starshort_japan",
+    "display_name": "StarShort Japan",
+    "platform": "StarShort",
+    "genre": "platform affiliated / Japanese-language market",
+    "language": "ja",
+    "why_notable": "StarShort's dedicated Japanese TikTok account confirmed via video URL. Posts Japanese-subtitled short drama clips and search codes for the StarShort app.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@starshort_japan"
+  },
+  {
+    "username": "snackshort_drama",
+    "display_name": "SnackShort Drama",
+    "platform": "SnackShort",
+    "genre": "platform affiliated / drama clips",
+    "language": "en",
+    "why_notable": "SnackShort drama clip account confirmed in TikTok search results. SnackShort produces original mini drama series and distributes clips via TikTok. Also has a YouTube channel with English content.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@snackshort_drama"
+  },
+  {
+    "username": "snackshort_official_ba0",
+    "display_name": "SnackShort Official",
+    "platform": "SnackShort",
+    "genre": "platform official / episode clips",
+    "language": "en/pt",
+    "why_notable": "SnackShort official account confirmed via direct video URL (/video/7622893531887160597). Posts both English and Portuguese episode clips suggesting Brazil market targeting.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@snackshort_official_ba0"
+  },
+  {
+    "username": "snackshortdrama",
+    "display_name": "SnackShort Drama",
+    "platform": "SnackShort",
+    "genre": "platform affiliated / drama clips (alternate handle)",
+    "language": "en",
+    "why_notable": "Alternate SnackShort drama account (without underscore) confirmed to exist via TikTok discover page. Part of SnackShort's multi-account presence.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@snackshortdrama"
+  },
+  {
+    "username": "dramaboxfree07",
+    "display_name": "DramaBox Free",
+    "platform": "DramaBox",
+    "genre": "platform affiliated / free content promoter",
+    "language": "en",
+    "why_notable": "DramaBox affiliate/promo account promoting free-access drama content to drive app installs. Appears alongside official DramaBox accounts in TikTok search.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@dramaboxfree07"
+  },
+  {
+    "username": "dramabox322",
+    "display_name": "dramabox",
+    "platform": "DramaBox",
+    "genre": "platform affiliated / numbered clip sub-account",
+    "language": "en",
+    "why_notable": "Numbered DramaBox clip sub-account confirmed in TikTok search results alongside other DramaBox handles. Part of DramaBox's large multi-account network.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@dramabox322"
+  },
+  {
+    "username": "dramabox_us_0",
+    "display_name": "DramaBox US",
+    "platform": "DramaBox",
+    "genre": "platform affiliated / US-adjacent clip account",
+    "language": "fr/en",
+    "why_notable": "Secondary US-market DramaBox clip account observed posting French-titled content (e.g. 'Continuer à regarder'), suggesting cross-market targeting of Francophone audiences.",
+    "approx_followers": "unknown",
+    "source_url": "https://www.tiktok.com/@dramabox_us_0"
+  }
+]

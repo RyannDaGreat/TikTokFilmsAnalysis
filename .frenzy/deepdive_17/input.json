@@ -1,0 +1,122 @@
+[
+  {
+    "username": "dramaboxfree07",
+    "display_name": "DramaBox Free",
+    "genres": [
+      "platform affiliated / free content promoter"
+    ],
+    "languages": [
+      "en"
+    ],
+    "approx_followers": "unknown",
+    "why_notable": "DramaBox affiliate/promo account promoting free-access drama content to drive app installs. Appears alongside official DramaBox accounts in TikTok search."
+  },
+  {
+    "username": "dramabox322",
+    "display_name": "dramabox",
+    "genres": [
+      "platform affiliated / numbered clip sub-account"
+    ],
+    "languages": [
+      "en"
+    ],
+    "approx_followers": "unknown",
+    "why_notable": "Numbered DramaBox clip sub-account confirmed in TikTok search results alongside other DramaBox handles. Part of DramaBox's large multi-account network."
+  },
+  {
+    "username": "dramabox_us_0",
+    "display_name": "DramaBox US",
+    "genres": [
+      "platform affiliated / US-adjacent clip account"
+    ],
+    "languages": [
+      "fr/en"
+    ],
+    "approx_followers": "unknown",
+    "why_notable": "Secondary US-market DramaBox clip account observed posting French-titled content (e.g. 'Continuer à regarder'), suggesting cross-market targeting of Francophone audiences."
+  },
+  {
+    "username": "pinedramas",
+    "display_name": "PineDrama - Short Dramas",
+    "genres": [
+      "romance, thriller, drama series, mixed genres"
+    ],
+    "languages": [
+      "en"
+    ],
+    "approx_followers": "unknown",
+    "why_notable": "TikTok's own officially launched standalone short drama app (Jan 2026, US and Brazil). Vertical-scroll format exclusively for fictional episodic series. TikTok Original micro-series hub, home to Hoorae's 'Screen Time' and Sam Morgan's unnamed TikTok original."
+  },
+  {
+    "username": "disneychannel",
+    "display_name": "Disney Channel",
+    "genres": [
+      "YA vertical drama, comedy drama, franchise spinoff"
+    ],
+    "languages": [
+      "en"
+    ],
+    "approx_followers": "very large (tens of millions, general entertainment account)",
+    "why_notable": "Major entertainment brand that entered the short vertical drama space in Feb 2026 with 'Locker Diaries'—a 11-episode vertical anthology featuring Zombies, Descendants, and Phineas & Ferb characters in school-hallway-framed bite-size stories. Distributed on TikTok, YouTube, Instagram, Disney+."
+  },
+  {
+    "username": "uksammo",
+    "display_name": "Sam Morgan",
+    "genres": [
+      "romance drama, mafia drama (actor)"
+    ],
+    "languages": [
+      "en"
+    ],
+    "approx_followers": "unknown",
+    "why_notable": "British-American actor named in industry press for starring in TikTok's first in-house original scripted vertical series (2026, produced by 24K Onions). Previous roles: 'No Mercy for the Cuckoo', 'The Lady Boss' Small Town Valentine', 'A Mistaken Baby With the Mafia Enemy'."
+  },
+  {
+    "username": "dramaduck",
+    "display_name": "DramaDuck",
+    "genres": [
+      "romance, C-drama, multi-platform drama (aggregator)"
+    ],
+    "languages": [
+      "en"
+    ],
+    "approx_followers": "unknown",
+    "why_notable": "Aggregator/promoter account that directs viewers to full drama collections via MoboReels app using episode codes (e.g. 'Explore Short Dramas with MoboReels App'). Active cross-platform drama discovery account."
+  },
+  {
+    "username": "shortmaxapp_spanish",
+    "display_name": "ShortMax App Spanish",
+    "genres": [
+      "romance/drama/revenge short dramas in Spanish"
+    ],
+    "languages": [
+      "es"
+    ],
+    "approx_followers": "unknown (active promotional account)",
+    "why_notable": "Official ShortMax Spanish TikTok presence; promotes series like 'Heredera Verdadera' and romantic/revenge dramas to Latin American audiences; part of fast-growing ShortMax platform"
+  },
+  {
+    "username": "dam_series3",
+    "display_name": "Dam Series",
+    "genres": [
+      "Chinese micro-dramas subtitled/dubbed in Spanish"
+    ],
+    "languages": [
+      "es"
+    ],
+    "approx_followers": "unknown (tens of thousands based on search prominence)",
+    "why_notable": "High-activity Spanish-subtitled Chinese short drama distributor; regularly posts complete episodes with hashtags #dramascortos #subespañol; appears in top search results for 'drama corto español completo'"
+  },
+  {
+    "username": "dramacortoscompleto",
+    "display_name": "Drama Cortos Completo",
+    "genres": [
+      "drama corto completo aggregator (Chinese dubbed in Spanish)"
+    ],
+    "languages": [
+      "es"
+    ],
+    "approx_followers": "unknown (active, high search visibility)",
+    "why_notable": "One of the most search-visible Spanish-language complete short drama accounts; posts full episodes of dubbed Chinese micro-dramas in Spanish; surfaced consistently in multiple queries for 'drama corto español completo'"
+  }
+]

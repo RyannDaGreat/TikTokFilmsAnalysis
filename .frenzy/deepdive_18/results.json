@@ -1,0 +1,384 @@
+[
+  {
+    "username": "yoyocortos_mx",
+    "display_name": "Yoyo Cortos",
+    "entity_type": "network_subaccount",
+    "parent_company": "NETSTORY PTE. LTD.",
+    "ownership": "subsidiary",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "Singapore (parent); account targets Mexico/Latin America",
+    "founded_year": null,
+    "team_size_est": "unknown",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Official or affiliate TikTok channel promoting the NetShort app; redistributes licensed Chinese short dramas dubbed into Spanish to drive app downloads. Content includes vertically-shot micro-series (~60–90 s episodes) sourced from NetShort's catalogue.",
+    "revenue_model": "App download and subscription funnel for NetShort; affiliate or official promotional account",
+    "monetization_notes": "Videos consistently link to NetShort app install; 'New Episodes Daily on NetShort App' CTAs visible in video titles. NetShort reached $57M+ cumulative revenue by April 2025 (launched July 2024), grew 171% QoQ in Q1 2025.",
+    "notable_series": [
+      {"title": "Mi Jefe Mi Amor", "note": "Popular Chinese drama dubbed in Spanish; dedicated audience on TikTok discover pages"},
+      {"title": "El Doctor Contra Los Serranos", "note": "Viral series with dedicated discover-page following"},
+      {"title": "Del Gusano al Dragón Celeste", "note": "Chinese fantasy drama dubbed in Spanish"},
+      {"title": "De Concubina A Emperatriz", "note": "Historical romance Chinese drama in Spanish"},
+      {"title": "Irreplaceable Love, Empty Vows", "note": "Romance drama promoted via account"}
+    ],
+    "links": {
+      "website": "https://netshort.com/",
+      "app_store": "https://apps.apple.com/us/app/netshort-popular-dramas-tv/id6504849169",
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@yoyocortos_mx"],
+      "news": [
+        "https://medium.com/real-reel/netshort-app-2025-deep-dive-c68b01e68d36",
+        "https://sensortower.com/blog/state-of-short-drama-apps-2025"
+      ]
+    },
+    "summary": "TikTok account that promotes Chinese short dramas dubbed into Spanish, funneling viewers to the NetShort streaming app. Parent entity NETSTORY PTE. LTD. (Singapore) launched NetShort in July 2024 and reached $57M+ cumulative revenue by April 2025. The account operates in the Mexican/LatAm market and has generated significant discover-page traffic around titles like 'Mi Jefe Mi Amor' and 'El Doctor Contra Los Serranos'.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@yoyocortos_mx",
+      "https://netshort.com/",
+      "https://play.google.com/store/apps/details?id=com.netshort.abroad&hl=en",
+      "https://tracxn.com/d/companies/netshort/__I9bovVjC_6_jVDq0tCoQQfAv8NXoG0Xc9pEf7AmmlAk",
+      "https://medium.com/real-reel/netshort-app-2025-deep-dive-c68b01e68d36"
+    ]
+  },
+  {
+    "username": "novelascolombia",
+    "display_name": "Novelas Colombia",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Colombia (likely)",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Fan aggregator / clip-sharing account for traditional Colombian telenovelas (RCN, Caracol TV era content). Does not produce original content; reposts or clips scenes from existing Colombian novelas.",
+    "revenue_model": "TikTok creator fund; possibly affiliate referrals to streaming apps",
+    "monetization_notes": "Colombia is a key production hub for Spanish-language vertical micro-dramas in 2024–2025 (Dos Ke Tres Films, Into Films, 8K Films produce originals for ReelShort with 170M+ views on top series). This account aggregates traditional novela content rather than those new vertical originals.",
+    "notable_series": [],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@novelascolombia"],
+      "news": []
+    },
+    "summary": "Fan/aggregator TikTok account sharing clips from classic and contemporary Colombian telenovelas. No traceable corporate entity behind it. Exists in the same niche as the growing Colombian vertical micro-drama ecosystem but does not appear to be directly linked to any production company.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@novelascolombia"
+    ]
+  },
+  {
+    "username": "novelascolombia1",
+    "display_name": "Novelas Colombia",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Colombia (likely)",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Secondary/backup account of the same type as novelascolombia — fan aggregator of Colombian novela clips. Likely created because the primary account hit limits or was restricted.",
+    "revenue_model": "TikTok creator fund; possibly affiliate",
+    "monetization_notes": "Same niche as novelascolombia. Colombia has become a key vertical-drama production hub: Dos Ke Tres Films (9 micro-dramas, 900M+ views for ReelShort), 8K Films ('La marca del amor verdadero' 101M views), and Into Films are all active. These accounts aggregate older telenovela content rather than those new productions.",
+    "notable_series": [],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@novelascolombia1"],
+      "news": [
+        "https://www.produ.com/television/noticias/desde-colombia-para-reelshort-como-into-films-y-dos-ke-tres-films-han-adaptado-con-exito-melodrama-al-formato-vertical/"
+      ]
+    },
+    "summary": "Secondary Colombian novela clip-sharing account, apparently a backup of @novelascolombia. No identifiable corporate entity. The Colombian vertical drama production scene (Dos Ke Tres Films, 8K Films, Into Films) is well-documented but does not appear directly connected to this account.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@novelascolombia1",
+      "https://www.produ.com/television/noticias/desde-colombia-para-reelshort-como-into-films-y-dos-ke-tres-films-han-adaptado-con-exito-melodrama-al-formato-vertical/"
+    ]
+  },
+  {
+    "username": "shhxhx23",
+    "display_name": "Short Drama Reviews",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Solo Spanish-language creator posting guides, reviews, and quick-picks of short drama series available on apps like DramaBox, ShortMax, ReelShort, FlexTV. Uses hashtag #ShortDramaReview consistently.",
+    "revenue_model": "TikTok creator fund; likely app affiliate referral codes",
+    "monetization_notes": "Part of a growing 'drama review' creator niche in Spanish on TikTok. TikTok discover pages dedicated to 'Short Drama Review en Español' consistently surface this account. Account is active as of mid-2025 based on video IDs.",
+    "notable_series": [],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@shhxhx23"],
+      "news": []
+    },
+    "summary": "Spanish-language TikTok review creator posting guides and reviews of short drama series (dramas cortos). Solo operation with consistent #ShortDramaReview content; active in mid-2025. No corporate entity found; username suggests personal/pseudonymous account.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@shhxhx23/video/7648550650485214494",
+      "https://www.tiktok.com/discover/popular-short-drama-reviews-en-espa%C3%B1ol"
+    ]
+  },
+  {
+    "username": "dramabox_br_1",
+    "display_name": "DramaBox - Mini Dramas",
+    "entity_type": "network_subaccount",
+    "parent_company": "StoryMatrix Pte. Ltd. (wholly owned subsidiary of Dianzhong Technology Co., Ltd., Beijing)",
+    "ownership": "subsidiary",
+    "stock_ticker": null,
+    "funding": "unknown (private)",
+    "country_hq": "Singapore (StoryMatrix HQ)",
+    "founded_year": 2022,
+    "team_size_est": "unknown",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Official DramaBox Brazil supplementary TikTok account. Platform initially licensed translated Chinese duanju; since 2024 also co-produces originals (e.g. partnership with U.S. studio Purple Filter). Brazilian market served alongside the primary @dramabox_pt account (2.2M followers).",
+    "revenue_model": "In-app purchases (virtual coins) + subscription",
+    "monetization_notes": "DramaBox 2024 revenue: $323M. 50M+ monthly active users globally as of March 2025; 100M+ downloads by August 2025. Part of Disney Accelerator program (July 2025). World's second-largest vertical drama platform. Brazil is an active market with Portuguese-language content.",
+    "notable_series": [
+      {"title": "Various Portuguese-dubbed Chinese dramas", "note": "Platform carries hundreds of series in PT-BR"},
+      {"title": "Dramas curtos virais", "note": "Account promotes top viral titles including 'Aquí están los dramas cortos más virales del mundo' clips"}
+    ],
+    "links": {
+      "website": "https://www.dramabox.com/",
+      "app_store": "https://apps.apple.com/us/app/dramabox-filmes-e-dramas/id6445905219?l=pt-BR",
+      "wikipedia": "https://en.wikipedia.org/wiki/DramaBox",
+      "other_socials": [
+        "https://www.tiktok.com/@dramabox_br_1",
+        "https://www.tiktok.com/@dramabox_pt",
+        "https://www.youtube.com/channel/UCP4UAj7IK-eyDnyh5C7UO-A"
+      ],
+      "news": [
+        "https://canaltech.com.br/apps/app-de-dramas-curtos-o-que-e-e-como-funciona-o-dramabox/",
+        "https://en.wikipedia.org/wiki/DramaBox"
+      ]
+    },
+    "summary": "Official alternate DramaBox TikTok account for the Brazilian market, operated by Singapore-based StoryMatrix (subsidiary of Beijing's Dianzhong Technology). DramaBox is the world's second-largest vertical drama platform with $323M 2024 revenue and 50M+ MAU. This account complements the primary Portuguese-language account @dramabox_pt.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DramaBox",
+      "https://www.dramabox.com/",
+      "https://play.google.com/store/apps/details?id=com.storymatrix.drama&hl=en_US",
+      "https://canaltech.com.br/apps/app-de-dramas-curtos-o-que-e-e-como-funciona-o-dramabox/"
+    ]
+  },
+  {
+    "username": "shortmax_brasil",
+    "display_name": "ShortMax Brasil",
+    "entity_type": "platform_app",
+    "parent_company": "Jiaxing Jiuzhou Culture Media Co., Ltd. (China); registered in US as Shortmax Innovations Inc. (Corona, CA; CEO: Liqing Wang)",
+    "ownership": "subsidiary",
+    "stock_ticker": null,
+    "funding": "unfunded per Tracxn (bootstrapped/self-funded)",
+    "country_hq": "China (Jiaxing, Zhejiang); US entity in Corona, CA",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": "300+ production studio partners",
+    "is_ai_generated": "no",
+    "production_model": "Official ShortMax Brazil TikTok. ShortMax translates popular Chinese micro-dramas and produces regional originals. Collaborates with 10+ screenwriting firms and 300+ production studios. Creative bases in Shanghai, Hangzhou, Jiaxing, and Chongqing. Also a content supplier to TikTok Minis/PineDrama (ByteDance).",
+    "revenue_model": "In-app purchases + subscription; content supply deals with TikTok",
+    "monetization_notes": "ShortMax posted 3,888% YoY revenue growth 2023→2024. 30M+ peak MAU; 200M+ downloads; 200+ countries. $7.2M monthly revenue as of May 2025. Promo codes visible in video descriptions (e.g. 'hle677'). ByteDance partnership as content supplier adds B2B revenue layer.",
+    "notable_series": [
+      {"title": "Princesa à solta", "note": "Romance micro-series promoted on this account"},
+      {"title": "Entre a filha e a guerra", "note": "Action/drama series (Beth Keller storyline) promoted on this account"},
+      {"title": "O Amor Nos Uniu", "note": "Portuguese-language series actively promoted"}
+    ],
+    "links": {
+      "website": "https://www.shorttv.live/",
+      "app_store": "https://apps.apple.com/us/app/shortmax-watch-dramas-show/id6464002625",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@shortmax_brasil",
+        "https://www.instagram.com/shortmax_app/",
+        "https://www.youtube.com/channel/UC1agiDBwuxrjoMNrwDOfNdA"
+      ],
+      "news": [
+        "https://sensortower.com/blog/state-of-short-drama-apps-2025",
+        "https://www.businessofapps.com/insights/the-2025-short-drama-report/",
+        "http://zhejiang.chinadaily.com.cn/jiaxing/2025-11/03/c_1137850.htm"
+      ]
+    },
+    "summary": "Official ShortMax Brazil TikTok, one of the fastest-growing short drama platforms globally (3,888% revenue growth YoY). Parent entity is Jiaxing Jiuzhou Culture Media Co., Ltd. with US entity Shortmax Innovations Inc. CEO Liqing Wang. Notable for ByteDance content partnership. Targets Brazil with Portuguese-dubbed and original content.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@shortmax_brasil/video/7604421681574153492",
+      "https://tracxn.com/d/companies/shortmax/__upBpRaK0A2KhB5daV5es0KisTrTWEqRn4kCjhWjM2cE",
+      "https://www.bizprofile.net/ca/corona/shortmax-innovations-inc",
+      "http://zhejiang.chinadaily.com.cn/jiaxing/2025-11/03/c_1137850.htm",
+      "https://sensortower.com/blog/state-of-short-drama-apps-2025"
+    ]
+  },
+  {
+    "username": "dramas.brazil",
+    "display_name": "DRAMAS BRASIL",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Brazil (likely)",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Fan aggregator/community account sharing Brazilian and Portuguese-language short drama clips. Does not produce original content; aggregates viral moments from apps like DramaBox, ShortMax, ReelShort for Brazilian audience.",
+    "revenue_model": "TikTok creator fund; possibly app affiliate codes",
+    "monetization_notes": "Part of growing Brazilian 'dorameira' community. Brazil is one of the top non-English markets for vertical micro-dramas. ReelShort's first 100% Brazilian original series ('A Vida Secreta do Meu Marido Bilionário', starring Jessika Alves) indicates strong local demand.",
+    "notable_series": [],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@dramas.brazil"],
+      "news": []
+    },
+    "summary": "Brazilian fan aggregator TikTok account for short drama content. No identifiable corporate entity. Serves the growing Brazilian vertical drama community ('dorameiras'). Low findability; minimal public data beyond TikTok profile existence.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@dramas.brazil"
+    ]
+  },
+  {
+    "username": "dramabrasil",
+    "display_name": "Drama Brasil",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Brazil (likely)",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Brazilian vertical drama clip aggregator. Surfaces content from platforms like ReelShort ('O Retorno do Atacante Perdido') and other vertical micro-series. Community-oriented fanpage.",
+    "revenue_model": "TikTok creator fund; possibly affiliate",
+    "monetization_notes": "Distinguishable from @dramas.brazil (different username). A 2023-era video ('Single Soon') is indexed, suggesting account predates the 2024 short drama boom. May have pivoted to vertical drama aggregation more recently.",
+    "notable_series": [
+      {"title": "O Retorno do Atacante Perdido", "note": "Brazilian vertical micro-series surfaced by this account in searches"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@dramabrasil"],
+      "news": []
+    },
+    "summary": "Brazilian drama clip aggregator TikTok account with activity going back to at least 2023. No corporate entity found. Distinct from @dramas.brazil. Minimal public data available beyond confirmed TikTok presence.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@dramabrasil",
+      "https://www.tiktok.com/@dramabrasil/video/7273093951572233478"
+    ]
+  },
+  {
+    "username": "flextvtiktok",
+    "display_name": "FlexTV",
+    "entity_type": "platform_app",
+    "parent_company": "Mega Matrix Inc. (via FunVerse Holding Ltd. > Yuder Pte., Ltd.)",
+    "ownership": "public",
+    "stock_ticker": "MPU",
+    "funding": "Public company (NYSE American: MPU); 60% stake acquired January 2024, 100% August 2024",
+    "country_hq": "Singapore (Yuder Pte. Ltd. operating entity)",
+    "founded_year": 2022,
+    "team_size_est": "unknown",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Produces original English and Thai dramas; translates into 17+ languages including Spanish (Español) and Portuguese-Brazil. Free full-episode model on web with in-app premium. 10M total active users, 1M paying users (2024). Acquired rights to third-party content and produces originals.",
+    "revenue_model": "Subscription + in-app purchases + online advertising; social sharing rewards (referral incentive); ~$3.15 ARPU / $31.22 ARPUU",
+    "monetization_notes": "Mega Matrix 2024 total revenue $36.2M; $31.6M from membership/top-up streaming, $3.7M from advertising. Asia-Pacific 44.89% of revenue, US/Canada 37.11%. Awarded 'TOP 10 National Micro-Short Drama Overseas Platforms' by China's National Radio and Television Administration (2025). PRODU listed FlexTV alongside ReelShort and DramaBox as a key platform entering Latin America.",
+    "notable_series": [
+      {"title": "Mr. Williams! Madame Is Dying", "note": "177.8M views on FlexTV — top performing title"},
+      {"title": "Mi Refugio en Ruinas", "note": "Spanish-language series ('My Ruins as Refuge'); Lara and Julián storyline"},
+      {"title": "La Novia Fugitiva del Jefe de la Mafia", "note": "Spanish-dubbed drama for LatAm audience"},
+      {"title": "El Vigilante es un Millonario", "note": "Spanish-language title promoted via TikTok"},
+      {"title": "Justice in Blood", "note": "English-language original"},
+      {"title": "A Flash Marriage With The Billionaire Tycoon", "note": "English-language title"}
+    ],
+    "links": {
+      "website": "https://www.flextv.cc/",
+      "app_store": "https://apps.apple.com/us/app/flextv-short-drama-reels-tv/id1645515419",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@flextvtiktok",
+        "https://www.youtube.com/channel/UCdGvFACExdumHTZ-asW1v0A"
+      ],
+      "news": [
+        "https://www.prnewswire.com/news-releases/mega-matrix-corp-announces-completion-of-acquisition-of-the-parent-of-flextv-a-short-drama-streaming-platform-302224261.html",
+        "https://www.technologyreview.com/2024/02/27/1088980/chinese-short-drama-tiktok-flextv/",
+        "https://www.prnewswire.com/news-releases/mega-matrix-inc-announces-2024-year-end-financial-results-302414090.html"
+      ]
+    },
+    "summary": "Official TikTok for FlexTV, the short drama platform owned by NYSE American-listed Mega Matrix Inc. (ticker: MPU). Acquired 100% by Mega Matrix in 2024 (via Singapore subsidiary Yuder Pte.). FlexTV offers free full-episode streaming in 17+ languages including Spanish and Portuguese. 2024 total revenue $36.2M across 10M active users. Top title 'Mr. Williams! Madame Is Dying' hit 177.8M views. Strong Latin America push via Spanish-dubbed titles.",
+    "confidence": "high",
+    "sources": [
+      "https://www.flextv.cc/",
+      "https://www.prnewswire.com/news-releases/mega-matrix-corp-announces-completion-of-acquisition-of-the-parent-of-flextv-a-short-drama-streaming-platform-302224261.html",
+      "https://www.prnewswire.com/news-releases/mega-matrix-inc-announces-2024-year-end-financial-results-302414090.html",
+      "https://www.technologyreview.com/2024/02/27/1088980/chinese-short-drama-tiktok-flextv/",
+      "https://stockanalysis.com/stocks/mpu/"
+    ]
+  },
+  {
+    "username": "aidramalabs.one",
+    "display_name": "unknown",
+    "entity_type": "studio",
+    "parent_company": "909works (contact: 909works.info@gmail.com)",
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "United States (TikTok accounts tagged US)",
+    "founded_year": null,
+    "team_size_est": "unknown (small team or solo)",
+    "num_creators_est": null,
+    "is_ai_generated": "yes",
+    "production_model": "One account in a cluster of AI Drama Labs-branded TikTok channels all operated under the 909works umbrella. The network creates AI-generated short drama content — 'silent dramas told through emotion' (per YouTube channel description). Sub-accounts are themed (e.g. .daily = nightmare/horror drama, .pulse = emotional/romance, .anime = anime-style AI, .live = general). The .one variant appears to be a newer or experimental domain-suffix account in the cluster.",
+    "revenue_model": "TikTok creator fund; brand deals/collaborations (email solicited in all account bios); account rental (TokPortal passport listings for sibling accounts indicate $3,534–$8,316/mo rental value)",
+    "monetization_notes": "Network-wide follower base is substantial: aidramalabs.daily (3.4M), aidramalabs_pulse0 (2.7M), aidramalabs_anime2 (3.5M), aidramalabs.pulse (2M), aidramalabs.live (591K). The .one account itself has minimal indexed data; confidence on its specific metrics is low. All accounts share identical bio ('High stakes drama💖Epic adventure✨ Collabs & inquiries: 909works.info@gmail.com').",
+    "notable_series": [
+      {"title": "Moving into nightmares", "note": "Featured series on aidramalabs.daily sibling account; horror/thriller AI drama"},
+      {"title": "High stakes drama / Epic adventure", "note": "Umbrella content category across all accounts"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@aidramalabs.one",
+        "https://www.tiktok.com/@aidramalabs.daily",
+        "https://www.tiktok.com/@aidramalabs.pulse",
+        "https://www.youtube.com/channel/UCYgmiB2FdJ0bk5-g0BCmR1A"
+      ],
+      "news": [
+        "https://www.tokportal.com/tool/tiktok-profile-analytics-checker/aidramalabs.live",
+        "https://www.tokportal.com/passport/aidramalabs_anime2"
+      ]
+    },
+    "summary": "One account in the 909works-operated 'AI Drama Labs' TikTok network — a US-based studio producing AI-generated short drama content. The network spans at least 6 themed sub-accounts with a combined following of ~13M+ across the cluster. All accounts share the same 909works contact email. The .one suffix is a domain-variant account; specific follower count and content details for this exact handle were not findable in public indices. The parent network is well-documented.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@aidramalabs.one",
+      "https://www.tiktok.com/@aidramalabs.daily",
+      "https://www.tokportal.com/tool/tiktok-profile-analytics-checker/aidramalabs.live",
+      "https://www.tokportal.com/passport/aidramalabs_anime2",
+      "https://www.youtube.com/channel/UCYgmiB2FdJ0bk5-g0BCmR1A"
+    ]
+  }
+]

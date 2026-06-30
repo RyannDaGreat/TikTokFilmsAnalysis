@@ -39,3 +39,11 @@ Dead ends: mobile app API (needs native X-Argus signer via libsscronet.so — no
 
 ### The "proxy thingy" (user pointer)
 rp's `download_youtube_video(proxy=True)` → `_ensure_warp_proxy_running()` (r.py:56909): idempotent free Cloudflare WARP SOCKS5 proxy at `socks5h://127.0.0.1:49876` to dodge datacenter "are you a bot" blocks. Wired into scrape_tiktok.py as opt-in `--proxy`. CAVEAT: auto-install Linux-only; one shared egress (not rotation). Directly addresses the Akamai IP-reputation wall from agent 6. Proxy path labeled `untested` on macOS.
+
+## 2026-06-30 — Top-200 dataset + catalog report built
+- Discovery frenzy (10 agents) -> 298 raw -> 206 unique -> top 200 (drama_accounts.json).
+- Scrape: switched to scrape_account_fast (yt-dlp --flat-playlist -J = all videos+stats+thumbs in ONE call; per-video-page path was O(videos), fatal for reelshort=6928 vids). 170/200 scraped; 30 platform sub-accounts have IP-ticket-guard-blocked feeds + no public mix -> 0 videos (kept via discovery+deepdive). Bug fixed: yt-dlp prints literal `null` for blocked/empty feeds -> json.loads None -> .get crash; now guarded + falls back to mix/item_list (full stats, not ticket-guarded).
+- Deep-dive batch swarm: FIRST attempt failed — prompt header "BATCH SWARM AGENT" made each agent self-spawn ~5 sub-agents -> ~100 concurrent -> server rate-limit cascade + session limit. FIX: "single researcher, do NOT use Agent tool", run in waves of 5. 200/200 deep-dive coverage achieved.
+- Revenue model: est TikTok Creator-Rewards payout = qualified_views(>=60s) * RPM/1000 (default $0.50/1k, adjustable). Funnel accounts (platform_app/broadcaster) flagged — real revenue is app IAP, not this.
+- Deliverables: dataset/catalog.json (160M, full per-episode), catalog.json.gz (26M, committed), report/index.html (sortable/drill-down/RPM-slider catalog), registered with Report Catalog as vertical_drama_200 (port 49889). Catalog GitHub push needs user's git auth.
+- Totals: 200 accounts, 83.9B episode views, ~$19.7M est TikTok payout @ $0.50 RPM.

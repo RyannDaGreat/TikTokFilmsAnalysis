@@ -1,0 +1,407 @@
+[
+  {
+    "username": "dramapops_official",
+    "display_name": "DramaPops",
+    "entity_type": "platform_app",
+    "parent_company": "Codeway Dijital Hizmetler Anonim Sirketi",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unfunded (bootstrapped); ~$150M/year revenue across full portfolio",
+    "country_hq": "Turkey (Istanbul); operating entity DEEP FLOW SOFTWARE SERVICES - FZCO in Dubai, UAE",
+    "founded_year": 2019,
+    "team_size_est": "522 (Codeway total, all apps)",
+    "num_creators_est": "unknown; content appears to be licensed/original in-app productions",
+    "is_ai_generated": "no",
+    "production_model": "Short-form vertical drama episodes licensed or produced for exclusive in-app distribution; original DramaPops verticals noted by users",
+    "revenue_model": "In-app purchases, subscriptions (paywall per episode)",
+    "monetization_notes": "App launched late 2024; hit ~$600K/month in first 8 months, ~$700K/month by April 2026. TikTok account drives downloads. Codeway runs 100+ live ad creatives on Facebook/Meta for UA.",
+    "notable_series": [
+      {"title": "DramaPops Originals (various)", "note": "App exclusive vertical dramas spanning romance, mystery, thriller; user reviews cite original plot lines vs competitors"}
+    ],
+    "links": {
+      "website": "https://static.verticalshortdrama.com",
+      "app_store": "https://apps.apple.com/us/app/drama-pops-reel-shorts-tv/id6503891345",
+      "wikipedia": null,
+      "other_socials": ["https://www.instagram.com/dramapopsapp/", "https://www.facebook.com/p/Drama-Pops-61564640259692/"],
+      "news": [
+        "https://thegrowthhackinglab.com/case-studies/drama-pops-600k-monthly-revenue-8-months-old/",
+        "https://thegrowthhackinglab.com/case-studies/codeway-150-million-revenue-16-apps/"
+      ]
+    },
+    "summary": "DramaPops is the short-drama app of Codeway, a bootstrapped Turkish mobile-app studio (522 employees, ~$150M/year portfolio revenue) founded in 2019 by Anil Simsek and Tolunay Tosun. The app launched late 2024 via their UAE entity DEEP FLOW SOFTWARE SERVICES - FZCO, and scaled to ~$700K/month by April 2026. The @dramapops_official TikTok account is used for marketing and audience acquisition.",
+    "confidence": "high",
+    "sources": [
+      "https://thegrowthhackinglab.com/case-studies/codeway-150-million-revenue-16-apps/",
+      "https://thegrowthhackinglab.com/case-studies/drama-pops-600k-monthly-revenue-8-months-old/",
+      "https://apps.apple.com/us/app/drama-pops-reel-shorts-tv/id6503891345",
+      "https://mwm.ai/apps/drama-pops-reel-shorts-tv/6503891345",
+      "https://play.google.com/store/apps/details?id=com.deepvision.shortdrama"
+    ]
+  },
+  {
+    "username": "dramabox_pt",
+    "display_name": "DramaBox - Stream Mini Dramas (Portuguese)",
+    "entity_type": "platform_app",
+    "parent_company": "Beijing Dianzhong Technology Co., Ltd. (via Singapore subsidiary StoryMatrix PTE. LTD.)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "Later Stage VC; Disney Accelerator participant (July 2025); fundraising goal ~$100M at ~$500M valuation",
+    "country_hq": "China (Beijing) / Singapore (StoryMatrix operating entity)",
+    "founded_year": 2022,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown; platform hosts hundreds of licensed series",
+    "is_ai_generated": "no",
+    "production_model": "Chinese-produced vertical drama (duanju) licensed and dubbed/subtitled for international markets; Portuguese-language account targets Brazil and Portugal",
+    "revenue_model": "In-app purchases (per-episode paywall), subscriptions",
+    "monetization_notes": "2024 revenue $323M; 100M+ downloads by August 2025; 44M monthly active users H1 2025. Portuguese-speaking Brazil is a key growth market. @dramabox_pt has 2M TikTok followers for PT-language audience.",
+    "notable_series": [
+      {"title": "Divorced at the Wedding Day", "note": "Flagship title mentioned in Wikipedia"},
+      {"title": "440+ series in Brazil", "note": "Scale of Portuguese-language catalog per ReelShort competitive analysis"}
+    ],
+    "links": {
+      "website": "https://www.dramaboxapp.com/",
+      "app_store": "https://apps.apple.com/us/app/dramabox-stream-drama-shorts/id6445905219",
+      "wikipedia": "https://en.wikipedia.org/wiki/DramaBox",
+      "other_socials": [],
+      "news": [
+        "https://themoneytimes.media/2026/01/09/disney-backed-dramabox-is-seeking-new-funding-as-it-tries-to-win-the-micro-drama-race-in-the-us/",
+        "https://theankler.com/microdramas-art-hook-audiences-dramabox-disney-accelerator/",
+        "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/"
+      ]
+    },
+    "summary": "DramaBox is a Chinese-Singaporean micro-drama platform (duanju) developed by Beijing Dianzhong Technology and operated internationally by Singapore subsidiary StoryMatrix PTE. LTD. Launched April 2023, it reached $323M revenue in 2024, 100M+ downloads by August 2025, and secured Disney Accelerator selection in July 2025. @dramabox_pt is the company's Portuguese-language TikTok account targeting the rapidly growing Brazil/Portugal market.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DramaBox",
+      "https://themoneytimes.media/2026/01/09/disney-backed-dramabox-is-seeking-new-funding-as-it-tries-to-win-the-micro-drama-race-in-the-us/",
+      "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/",
+      "https://play.google.com/store/apps/details/DramaBox_Stream_Drama_Shorts?id=com.storymatrix.drama"
+    ]
+  },
+  {
+    "username": "aidramalabs.pulse",
+    "display_name": "Magical Vibe",
+    "entity_type": "solo_creator",
+    "parent_company": "909works (unregistered or opaque network; contact only via 909works.info@gmail.com)",
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown (TikTok accounts geolocated to US)",
+    "founded_year": null,
+    "team_size_est": "unknown; likely 1-5 person operation",
+    "num_creators_est": "1 network operating ~10+ TikTok accounts under aidramalabs.* and related handles",
+    "is_ai_generated": "yes",
+    "production_model": "AI-generated anime/illustrated drama content; same operator runs multiple branded accounts (aidramalabs.daily, aidramalabs.anime, aidramalabs.pulse, drama.pro28, etc.) with shared bio 'High stakes drama, Epic adventure'",
+    "revenue_model": "TikTok Creator Rewards Program; possibly affiliate or app referral links",
+    "monetization_notes": "Network leverages multiple accounts to maximize Creator Rewards payouts. No product, storefront, or declared sponsor found. Operator identity is not publicly disclosed. The 909works.net website belongs to an unrelated Japanese web designer named Shuhei Miyazawa.",
+    "notable_series": [
+      {"title": "Magical Vibe AI anime drama series", "note": "Magic/fantasy-toned AI anime romance drama; flagship content for this account"},
+      {"title": "Moving Into Nightmares", "note": "Horror/drama AI series on aidramalabs.daily sub-account"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@aidramalabs.daily",
+        "https://www.tiktok.com/@aidramalabs.anime",
+        "https://www.youtube.com/channel/UC_54C9Ao8s9VtGBuWvnPKIw"
+      ],
+      "news": []
+    },
+    "summary": "Magical Vibe (@aidramalabs.pulse) is one of ~10+ TikTok accounts operated under the 909works network, a small AI content farm of unknown individual or team identity. All accounts share the same bio ('High stakes drama, Epic adventure') and list 909works.info@gmail.com as contact. Content is AI-generated anime/illustrated drama. The operator has no public corporate presence.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@aidramalabs.pulse",
+      "https://www.tiktok.com/@aidramalabs.daily",
+      "https://www.tokportal.com/tool/tiktok-profile-analytics-checker/aidramalabs.live"
+    ]
+  },
+  {
+    "username": "webtoonofficial",
+    "display_name": "WEBTOON",
+    "entity_type": "platform_app",
+    "parent_company": "Webtoon Entertainment Inc. (NASDAQ: WBTN); majority owned by Naver Corporation (62.4%) and LY Corporation (23.7%); Disney holds 2% (as of Sept 2025)",
+    "ownership": "public",
+    "stock_ticker": "NASDAQ: WBTN",
+    "funding": "Public (IPO June 2024); $1.69B revenue in 2022; Naver-backed since 2004",
+    "country_hq": "South Korea (origin); US (Los Angeles, Delaware incorporated HQ for public entity)",
+    "founded_year": 2004,
+    "team_size_est": "1,800 employees (as of December 31, 2024)",
+    "num_creators_est": "tens of thousands of webtoon creators on platform globally",
+    "is_ai_generated": "no",
+    "production_model": "First-party serialized webtoon-to-video adaptation: produced 20 video episodes each for 14 serialized webtoon series (e.g. The Mafia Nanny, Jackson's Diary, Morgana and Oz, Star Catcher). Vertical short-form format dubbed for TikTok distribution.",
+    "revenue_model": "Paid content (per-episode or subscription), advertising, IP business (licensing webtoon IP to film/TV)",
+    "monetization_notes": "TikTok channel (@webtoonofficial) used to distribute short-form animated/dubbed webtoon episodes as a direct audience funnel back to the main WEBTOON app/website. Not a separate revenue entity — it is the platform's own marketing and content distribution arm.",
+    "notable_series": [
+      {"title": "The Mafia Nanny", "note": "One of 14 webtoon IPs adapted into 20-episode TikTok vertical video series"},
+      {"title": "Jackson's Diary", "note": "Serialized webtoon adaptation on TikTok"},
+      {"title": "Morgana and Oz", "note": "Fantasy webtoon adapted for TikTok"},
+      {"title": "Star Catcher", "note": "Serialized webtoon adapted for TikTok vertical format"}
+    ],
+    "links": {
+      "website": "https://www.webtoons.com/",
+      "app_store": "https://apps.apple.com/us/app/webtoon/id503355169",
+      "wikipedia": "https://en.wikipedia.org/wiki/Webtoon_(platform)",
+      "other_socials": ["https://www.instagram.com/webtoon/", "https://twitter.com/webtoonofficial"],
+      "news": [
+        "https://www.dcfmodeling.com/blogs/history/wbtn-history-mission-ownership",
+        "https://ir.webtoon.com/"
+      ]
+    },
+    "summary": "WEBTOON's official TikTok is the brand/marketing account of Webtoon Entertainment Inc. (NASDAQ: WBTN), a publicly traded South Korean-American webcomic platform majority-owned by Naver Corporation. The channel produced 20-episode serialized vertical video adaptations of 14 webtoon IPs to grow mobile audience on TikTok, functioning as a first-party content distribution funnel.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Webtoon_(platform)",
+      "https://www.dcfmodeling.com/blogs/history/wbtn-history-mission-ownership",
+      "https://www.macrotrends.net/stocks/charts/WBTN/webtoon-entertainment/number-of-employees",
+      "https://ir.webtoon.com/"
+    ]
+  },
+  {
+    "username": "goodshort_video",
+    "display_name": "GoodShort",
+    "entity_type": "platform_app",
+    "parent_company": "SINGAPORE NEW READING TECHNOLOGY PTE. LTD. (est. 2019/2020, Singapore)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown; no public funding rounds found",
+    "country_hq": "Singapore (Chinese-origin corporate structure)",
+    "founded_year": 2020,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown; platform hosts thousands of drama episodes across multiple genres",
+    "is_ai_generated": "no",
+    "production_model": "Chinese-produced vertical micro-drama (duanju), dubbed or subtitled for English and other markets; adapted from web novels; also licensed from third-party studios. Hides in-app episode codes in TikTok videos (e.g. redeemable for free episodes in the GoodShort app).",
+    "revenue_model": "In-app purchases (per-episode unlock), subscriptions",
+    "monetization_notes": "GoodShort embeds episode codes in TikTok videos that viewers redeem in the app — a friction-minimizing conversion tactic. Portfolio also includes GoodNovel (web fiction) and GoodFM (audio). Entire market generating ~$7.8B by 2026.",
+    "notable_series": [
+      {"title": "Blood and Bones of the Disowned Daughter", "note": "Known flagship title; reverse-Cinderella revenge genre"},
+      {"title": "Reverse-Cinderella narratives", "note": "Key genre cluster distinguishing GoodShort's content identity"}
+    ],
+    "links": {
+      "website": "https://www.goodshort.com/",
+      "app_store": "https://apps.apple.com/us/app/goodshort-short-dramas-hub/id6448176203",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@goodshort_drama",
+        "https://www.tiktok.com/@goodshort_cdrama",
+        "https://www.tiktok.com/@goodshort_billionaire"
+      ],
+      "news": [
+        "https://www.real-reel.com/top-vertical-drama-apps-us-reelshort-dramabox/"
+      ]
+    },
+    "summary": "GoodShort is a Chinese-origin micro-drama streaming app published by Singapore New Reading Technology Pte. Ltd. (a Singapore company also behind GoodNovel and GoodFM). The @goodshort_video TikTok is its primary English-language marketing channel, featuring revenue-driving tactics like in-video episode codes redeemable in-app. No confirmed Chinese parent entity identified publicly.",
+    "confidence": "high",
+    "sources": [
+      "https://appadvice.com/app/goodshort-short-dramas-hub/6448176203",
+      "https://play.google.com/store/apps/details/GoodShort_Movies_Dramas?id=com.newreading.goodreels",
+      "https://apps.apple.com/us/developer/singapore-new-reading-technology-pte-ltd/id1503128131",
+      "https://goodshort.world/"
+    ]
+  },
+  {
+    "username": "dramasangat",
+    "display_name": "Drama Sangat",
+    "entity_type": "broadcaster",
+    "parent_company": "Media Prima Berhad (Bursa Malaysia: 4502)",
+    "ownership": "public",
+    "stock_ticker": "Bursa Malaysia: 4502",
+    "funding": "Public company (Media Prima listed on Bursa Malaysia)",
+    "country_hq": "Malaysia (Bangsar, Kuala Lumpur)",
+    "founded_year": 2017,
+    "team_size_est": "unknown (part of Media Prima which is Malaysia's largest media conglomerate)",
+    "num_creators_est": "not applicable; drama programming block commissioning Malaysian production companies",
+    "is_ai_generated": "no",
+    "production_model": "Malaysian-language (Malay/Bahasa Malaysia) TV drama programming block on TV3 and TV9 (both Media Prima channels), launched 2017. TikTok account (@dramasangat) promotes these dramas, highlights episode finales, and now produces original vertical short dramas for TikTok. First vertical drama 'Benci Jadi Cinta' crossed 4.6M views.",
+    "revenue_model": "Broadcast TV advertising; digital streaming (Tonton platform); TikTok live content and brand partnerships",
+    "monetization_notes": "The input.json misidentifies this as Indonesian — it is Malaysian (Malay language, not Indonesian). Drama Sangat is Media Prima's drama brand under TV3/TV9. First vertical drama 'Benci Jadi Cinta' reached 4.6M views; 'Keluarga Antara Insan' reached 3.1M in Samsung collaboration. The account bio reads 'TV3 | TV9 Drama Squad' on Instagram. TikTok actor casting auditions held at Malaysian universities in 2025.",
+    "notable_series": [
+      {"title": "Bukan Ipar Sempurna", "note": "Featured in a 'Final Episod' viral moment on TikTok (drama Akasia/TV3)"},
+      {"title": "Benci Jadi Cinta", "note": "First Media Prima vertical short drama; 4.6M views"},
+      {"title": "Separuh Nafas Cinta", "note": "Vertical drama released Dec 2025, reinforcing TikTok vertical strategy"},
+      {"title": "Keluarga Antara Insan", "note": "Samsung-sponsored vertical drama; 3.1M views"}
+    ],
+    "links": {
+      "website": "https://www.tonton.com.my/",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Drama_Sangat",
+      "other_socials": ["https://www.instagram.com/dramasangat/"],
+      "news": [
+        "https://www.contentasia.tv/features/strong-year-end-malaysias-media-prima-tv-networks-ceo-nini-yusof-highlights-2025-wins-new",
+        "https://www.innocirc.com/portfolio/dramasangat/"
+      ]
+    },
+    "summary": "Drama Sangat is Media Prima Berhad's Malay-language drama programming brand, launched in 2017 and associated with TV3 and TV9. The @dramasangat TikTok account (1.8M followers, 84.5M likes) promotes Malaysian broadcast dramas and is now producing original vertical short dramas for TikTok. Media Prima is Malaysia's largest broadcaster, publicly listed on Bursa Malaysia (4502). Note: the input.json labels this 'Indonesian' but it is Malaysian.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Drama_Sangat",
+      "https://en.wikipedia.org/wiki/TV3_(Malaysian_TV_network)",
+      "https://www.contentasia.tv/features/strong-year-end-malaysias-media-prima-tv-networks-ceo-nini-yusof-highlights-2025-wins-new",
+      "https://www.instagram.com/dramasangat/"
+    ]
+  },
+  {
+    "username": "gokko5club",
+    "display_name": "ごっこ倶楽部 (Gokko Club)",
+    "entity_type": "studio",
+    "parent_company": null,
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "$8.28M total raised; Series B; investors: JAFCO, Nippon TV, W Fund, Septeni, i-nest capital",
+    "country_hq": "Japan",
+    "founded_year": 2021,
+    "team_size_est": "85 full-time staff",
+    "num_creators_est": "85+ staff; predominantly in-house production collective",
+    "is_ai_generated": "no",
+    "production_model": "In-house vertical short drama studio; produces 200+ original short dramas per year (targeting 1-3 minute format); one-stop production (planning, scripting, filming, editing, marketing). Also produces branded dramas for corporate clients.",
+    "revenue_model": "Corporate branded drama commissions; own POPCORN app distribution; content licensing; social media monetization",
+    "monetization_notes": "Major corporate clients: Toyota, JAL, NTV, docomo, JR West, Persol, Ajinomoto, Mizkan. Launched POPCORN drama distribution app in February 2025. 10B+ cumulative views across platforms. Nippon TV is both investor and client. TikTok Awards Japan 2025 nominee (Short Drama of the Year).",
+    "notable_series": [
+      {"title": "200+ original vertical dramas/year", "note": "Slice-of-life, everyday romance, youth drama under 'small everyday love' theme"},
+      {"title": "Corporate drama series for Toyota", "note": "Branded drama content for major Japanese enterprises"},
+      {"title": "Corporate drama series for JAL", "note": "Japan Airlines branded short drama collaboration"}
+    ],
+    "links": {
+      "website": "https://gokkoclub.jp/",
+      "app_store": null,
+      "wikipedia": "https://ja.wikipedia.org/wiki/%E3%81%94%E3%81%A3%E3%81%93%E5%80%B6%E6%A5%BD%E9%83%A8",
+      "other_socials": [
+        "https://twitter.com/gokko5club",
+        "https://www.instagram.com/gokko5club/"
+      ],
+      "news": [
+        "https://www.crunchbase.com/organization/gokko-club",
+        "https://mail.beijingimpact.com/bizchina/2822-gokko-brings-smartphone-short-dramas-to-japan-by-partnering-with-a-chinese-company.html"
+      ]
+    },
+    "summary": "GOKKO Inc. (ごっこ倶楽部) is Japan's leading indie vertical short-drama studio, founded May 2021, incorporated February 2022. CEO Satoshi Tanaka leads 85 full-time staff producing 200+ original dramas/year. Raised $8.28M (Series B) from JAFCO, Nippon TV, W Fund, and others. Revenue comes from corporate drama commissions (Toyota, JAL, NTV) and their own POPCORN app (launched Feb 2025). Japan #1 in short drama by views, followers, and likes. TikTok Awards Japan 2025 nominee.",
+    "confidence": "high",
+    "sources": [
+      "https://gokkoclub.jp/",
+      "https://www.crunchbase.com/organization/gokko-club",
+      "https://sg.wantedly.com/companies/company_9258938",
+      "https://mugenlabo-magazine.kddi.com/list/2022-gokko/"
+    ]
+  },
+  {
+    "username": "drama.pro28",
+    "display_name": "The Lore Master",
+    "entity_type": "solo_creator",
+    "parent_company": "909works (same unidentified network as @aidramalabs.pulse)",
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown (US-geolocated TikTok)",
+    "founded_year": null,
+    "team_size_est": "unknown; likely 1-5 person operation shared with aidramalabs network",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "yes",
+    "production_model": "AI-generated drama/lore/worldbuilding content; part of the same 909works multi-account network as @aidramalabs.pulse. This account is not branded as 'aidramalabs' but shares the same contact email (909works.info@gmail.com).",
+    "revenue_model": "TikTok Creator Rewards Program; possibly affiliate links",
+    "monetization_notes": "24.6M likes indicates strong engagement. Content focuses on lore and worldbuilding narrative rather than anime-aesthetic AI drama. Positioned differently from the aidramalabs.* accounts to target a different audience segment while using the same production infrastructure.",
+    "notable_series": [
+      {"title": "The Lore Master series", "note": "Worldbuilding / lore-focused AI drama narrative; 1.8M followers, 24.6M likes"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.youtube.com/channel/UCDqg_rzjjZryUQSM8yd6zdw"
+      ],
+      "news": []
+    },
+    "summary": "The Lore Master (@drama.pro28) is a TikTok AI-drama account (1.8M followers, 24.6M likes) operated by the anonymous 909works network — the same entity behind the aidramalabs.* account cluster. Contact is 909works.info@gmail.com. The account differentiates by focusing on drama/lore/worldbuilding rather than anime aesthetics, but uses the same AI-generated content pipeline. Operator identity is not publicly disclosed.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@drama.pro28",
+      "https://www.youtube.com/channel/UCDqg_rzjjZryUQSM8yd6zdw"
+    ]
+  },
+  {
+    "username": "willy_kanga_",
+    "display_name": "Willy Kanga",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Nigeria (born Abuja)",
+    "founded_year": null,
+    "team_size_est": "1 (solo)",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Hand-drawn animation / illustrated serial drama; original scripted animated skits with social commentary, humor, and satire; distributed natively on TikTok, Instagram, Facebook, and YouTube.",
+    "revenue_model": "Brand deals, sponsorships, platform creator monetization (TikTok gifts, YouTube AdSense), social media earnings",
+    "monetization_notes": "Nigeria is excluded from TikTok's Creator Rewards Program; monetization primarily through brand collaborations and live gifts. Estimated net worth $150K-$300K. TikTok Animator of the Year 2024 (Sub-Saharan Africa). 2025 Jabu Alumni Awards Content Creator of the Year. Studies Architecture at Joseph Ayo Babalola University. Aspires to mainstream animation production.",
+    "notable_series": [
+      {"title": "Animated skits (general)", "note": "Satirical scripted animated shorts on governance, societal norms, and trending issues"},
+      {"title": "If Titanic Were Nigerian", "note": "Viral humorous animation reimagining Titanic in Nigerian context"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Willy_Kanga",
+      "other_socials": [
+        "https://www.instagram.com/willy_kanga",
+        "https://www.youtube.com/@willykanga",
+        "https://www.facebook.com/willykanga"
+      ],
+      "news": [
+        "https://guardian.ng/life/whatsnew-entertainment-celebrity-gist-and-so-on/willy-kanga-the-nigerian-animator-transforming-digital-storytelling/",
+        "https://tribuneonlineng.com/willy-kanga-wins-tiktok-animator-of-the-year-award-for-scripted-drama-animation/amp/",
+        "https://independent.ng/willy-kanga-nigerias-award-winning-animator-blending-humor-social-commentary/"
+      ]
+    },
+    "summary": "Willy Kanga is the professional name of Williams Jesse Etombi (born April 28, 1998, Abuja, Nigeria), a solo Nigerian animator and digital content creator producing hand-drawn scripted animated drama for social media. He won TikTok Animator of the Year 2024 in Sub-Saharan Africa. Architecture student turned creator. Monetizes via brand deals and platform earnings. A standout as the leading African creator in the vertical animated drama space with cross-platform reach (TikTok 1.7M, Instagram 447K, Facebook 800K).",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willy_Kanga",
+      "https://guardian.ng/life/whatsnew-entertainment-celebrity-gist-and-so-on/willy-kanga-the-nigerian-animator-transforming-digital-storytelling/",
+      "https://tribuneonlineng.com/willy-kanga-wins-tiktok-animator-of-the-year-award-for-scripted-drama-animation/amp/"
+    ]
+  },
+  {
+    "username": "thatgirlsydjo",
+    "display_name": "Sydney Jo Robinson",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "United States",
+    "founded_year": null,
+    "team_size_est": "1 (sole creator, writer, editor, performer)",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Live-action micro-drama written, directed, edited, and performed entirely by Sydney Robinson. She plays all characters. Episodic format (5+ seasons as of 2026). All production solo or near-solo.",
+    "revenue_model": "Brand integrations, sponsorships, TikTok Creator Rewards; TV deal in development",
+    "monetization_notes": "Confirmed brand partners: Domino's Pizza, Hilton Worldwide, TripAdvisor, Pantene. Named Ad Age #1 trend of 2025. TikTok Rising Star nominee Dec 2025. Grew from 260K to 1.6M followers in 2025 after 'The Group Chat' launch. First episode reached 29M-35M views. TV pilot written and show bible created; in discussions with multiple production companies.",
+    "notable_series": [
+      {"title": "The Group Chat", "note": "Multi-season scripted micro-drama about a female friend group's text chain and in-person fallout. All characters played by Robinson. S1 launched March 30, 2025; first video ~35M views. Guest voice: Charlie Puth. Season 5 dropped Jan 2026. 77M total views by April 2025."},
+      {"title": "The Group Chat (TV pilot)", "note": "TV adaptation pilot written; Robinson in development meetings with production companies as of Feb 2026"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Group_Chat",
+      "other_socials": [],
+      "news": [
+        "https://www.tvinsider.com/1243368/the-group-chat-tiktok-sydney-jo-robinson-interview/",
+        "https://betches.com/who-is-sydney-robinson-the-group-chat-tiktok-explainer/",
+        "https://www.thefader.com/2025/04/09/the-group-chat-tiktok-sydney-robinson",
+        "https://www.dailydot.com/culture/the-group-chat-tiktok/",
+        "https://nationaltoday.com/us/ca/beverly-hills/news/2026/02/10/tiktok-star-sydney-jo-robinson-adapts-the-group-chat-for-tv/"
+      ]
+    },
+    "summary": "Sydney Jo Robinson is the sole creator, writer, director, and performer of 'The Group Chat,' a multi-season scripted TikTok micro-drama about a female friend group. Launched March 2025, the first episode hit ~35M views, with 77M total views by April 2025 and 5 seasons by January 2026. Monetizes via brand integrations (Domino's, Hilton, Pantene), TikTok earnings, and is in TV development with a completed pilot script. Named Ad Age #1 trend of 2025.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Group_Chat",
+      "https://www.tvinsider.com/1243368/the-group-chat-tiktok-sydney-jo-robinson-interview/",
+      "https://www.thefader.com/2025/04/09/the-group-chat-tiktok-sydney-robinson",
+      "https://www.dailydot.com/culture/the-group-chat-tiktok/"
+    ]
+  }
+]

@@ -1,0 +1,391 @@
+[
+  {
+    "username": "gracewswanson",
+    "display_name": "Grace Woods Swanson",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "US",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Actor hired per-project by short-drama platforms (ReelShort, VeYou). Also credited as Executive Producer on select titles, suggesting back-end deal participation or co-production arrangements. Collaborates frequently on-set with director Noah Fearnley.",
+    "revenue_model": "Per-project acting/EP fees from platforms. TikTok used as personal marketing and cross-promotion vehicle.",
+    "monetization_notes": "No direct monetization product. Revenue flows from platform contracts (ReelShort, VeYou). Won ReelShort Best Actress award, which boosts casting leverage and likely rate. ~45K TikTok followers is modest; used for industry visibility rather than creator-fund income.",
+    "notable_series": [
+      {"title": "True Luna (Season 2)", "note": "Lead as Emma Parker on ReelShort; werewolf/luna genre"},
+      {"title": "Snatched A Billionaire to Be My Husband", "note": "Lead as Cora Lane; won ReelShort Best Actress"},
+      {"title": "Caldwell Academy", "note": "Lead as Katie; high-school drama with Noah Fearnley"},
+      {"title": "Driven to Love", "note": "Lead as Ginny; available on VeYou platform"},
+      {"title": "30 Days to Love", "note": "Romantic comedy on VeYou; divorce-to-reconciliation premise"},
+      {"title": "I Wish It Were You", "note": "ReelShort title"}
+    ],
+    "links": {
+      "website": "https://grace-swanson.com",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.instagram.com/gracewswanson/", "https://resumes.actorsaccess.com/graceswanson", "https://www.imdb.com/name/nm12867081/"],
+      "news": ["https://www.reelshort.com/fandom/grace-woods-swanson-actress-01-2/"]
+    },
+    "summary": "Grace Woods Swanson is an LA-based actor (Northwestern BFA 2022, studied at BADA London) and occasional executive producer in the vertical short-drama space. She is one of ReelShort's most recognizable English-language female leads, having starred in 6+ series across ReelShort and VeYou. TikTok is used as a personal brand and promo channel rather than as a standalone content business. No agency publicly identified in searches; EP credits suggest some back-end involvement.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.reelshort.com/fandom/grace-woods-swanson-actress-01-2/",
+      "https://www.imdb.com/name/nm12867081/",
+      "https://resumes.actorsaccess.com/graceswanson",
+      "https://www.imdb.com/title/tt33090782/characters/nm12867081"
+    ]
+  },
+  {
+    "username": "mangatoon_story",
+    "display_name": "MangaToon Story",
+    "entity_type": "platform_app",
+    "parent_company": "MangaToon HK Limited",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "$10–11M (Seed 2018, Series A Dec 2018)",
+    "country_hq": "CN",
+    "founded_year": 2018,
+    "team_size_est": 143,
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Platform account that promotes in-house serialized webtoon/manga stories. Content is created by contracted or platform-hosted comic artists; TikTok account posts story teasers and episode hooks to drive installs and chapter reads.",
+    "revenue_model": "Freemium reading app: free chapters to hook users, then in-app coin/token purchases to unlock subsequent episodes. Subscription option available. iOS and Android app.",
+    "monetization_notes": "Revenue ~$3M ARR in 2024 (estimate, 46–143 employees). Investors: Engage Capital, Vision Plus Capital, 01VC, LianShang Literature. COO Jerry Yuan (ex-Pinduoduo, ex-Nielsen). CEO name not publicly confirmed in reliable sources — data vendors have likely confused a manga title for a person. HQ registered in Hong Kong; operational base Shanghai.",
+    "notable_series": [
+      {"title": "So Icy My CEO Husband", "note": "Popular serialized romance title on the platform (121+ episodes)"},
+      {"title": "Various CEO/romance/fantasy manga", "note": "Platform hosts 1000s of serialized titles across genres"}
+    ],
+    "links": {
+      "website": "https://mangatoon.mobi",
+      "app_store": "https://apps.apple.com/app/mangatoon",
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@mangatoon_story"],
+      "news": [
+        "https://getlatka.com/companies/mangatoon",
+        "https://tracxn.com/d/companies/mangatoon/__aAfnUl6pfKfSIf84lPD9vnR7oj4smxAK4rLHEyYwUG4"
+      ]
+    },
+    "summary": "MangaToon is a Shanghai-based (HK-registered) mobile webtoon/manga reading platform founded in 2018. It raised ~$10–11M in two 2018 rounds from Engage Capital, Vision Plus Capital, 01VC, and LianShang Literature. With ~143 staff and ~$3M estimated ARR, it is a mid-tier player in the fragmented global webcomic market. The TikTok account promotes serialized romance and fantasy stories to drive platform installs. Not publicly traded. CEO identity unclear from public sources; COO is Jerry Yuan.",
+    "confidence": "medium",
+    "sources": [
+      "https://getlatka.com/companies/mangatoon",
+      "https://tracxn.com/d/companies/mangatoon/__aAfnUl6pfKfSIf84lPD9vnR7oj4smxAK4rLHEyYwUG4",
+      "https://www.ltddir.com/companies/mangatoon-hk-limited/",
+      "https://www.cbinsights.com/company/mangatoon/people"
+    ]
+  },
+  {
+    "username": "erictaylorguilmette",
+    "display_name": "Eric Taylor Guilmette",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "US",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Full-time vertical drama actor who also produces select titles. Contracts individually with major platforms per series. Has moved into producer/creator role on titles like 'Campus Rivals' (Vigloo) and 'Love & Blood'. Also a romance novel cover model (200+ covers) and published poet.",
+    "revenue_model": "Per-project acting fees from short drama platforms. Producer back-end on self-initiated titles. Secondary income from novel cover modeling and poetry sales. TikTok used for cross-promotion.",
+    "monetization_notes": "~39K TikTok followers. Represented by Arise Artists Agency (not Zero Gravity Management as initially noted in input). Described as leading 30+ vertical series on all major platforms. Poetry debut 'sex and oatmeal' (Aug 2025) hit #1 on Amazon New Releases in Poetry.",
+    "notable_series": [
+      {"title": "You Belong With Me", "note": "ReelShort; his most-cited title"},
+      {"title": "The Unwanted Mate", "note": "ShortMax; werewolf/alpha genre"},
+      {"title": "Campus Rivals", "note": "Vigloo; also produced"},
+      {"title": "Love & Blood", "note": "Vampire series; co-created and produced (Sept 2025)"},
+      {"title": "Tails of Christmas", "note": "Feature film; Great American Family & Amazon Prime (Nov 2024)"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.imdb.com/name/nm12187579/",
+        "https://www.backstage.com/u/erictaylorguilmette/"
+      ],
+      "news": [
+        "https://www.imdb.com/title/tt36311582/"
+      ]
+    },
+    "summary": "Eric Taylor Guilmette is a Massachusetts-born, LA-based actor, producer, and poet who has built one of the most prolific careers in English-language vertical short drama. He has led 30+ series across ReelShort, ShortMax, Vigloo, and other platforms, and has moved into producing/co-creating original IP. Represented by Arise Artists Agency. His TikTok at ~39K is primarily used for industry cross-promotion. No corporate entity publicly identified.",
+    "confidence": "high",
+    "sources": [
+      "https://www.imdb.com/name/nm12187579/",
+      "https://www.imdb.com/name/nm12187579/bio/",
+      "https://www.backstage.com/u/erictaylorguilmette/"
+    ]
+  },
+  {
+    "username": "flixbox.we",
+    "display_name": "FlixBox",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Content aggregation/curation account. Posts clips and promotional material from third-party mafia/alpha/billionaire romance short drama series — primarily in the darker 'forced/captive' sub-genre. Does not appear to produce original content.",
+    "revenue_model": "Likely TikTok Creator Fund and/or affiliate traffic referral to host platforms. No app or website identified. The 'FlixBox: HD Movies & Shows' Android app found in searches is an unrelated general-streaming app by VidX Video Player.",
+    "monetization_notes": "~30K followers (input estimate). Per search results the TikTok profile shows ~11.9K followers and 81.3K likes (possible discrepancy or growth since last crawl). No linked app, company registration, or corporate entity found. Identity of account operator unknown. Not to be confused with the unrelated FlixBox HD Movies Android app.",
+    "notable_series": [
+      {"title": "Alpha Beast Forbidden Debt Captive Drama", "note": "Featured content; captive/alpha-beast sub-genre"},
+      {"title": "Chained to the Don: Forced Obsession", "note": "Featured content; mafia captive trope"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@flixbox.we"],
+      "news": []
+    },
+    "summary": "FlixBox (@flixbox.we) appears to be an individual-operated TikTok curation account focused on the 'dark romance' end of micro-drama (mafia captive, alpha-beast tropes). No company, website, app, or owner identity was discoverable. It should not be conflated with the unrelated 'FlixBox: HD Movies & Shows' Android app. Very limited public footprint beyond TikTok.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@flixbox.we"
+    ]
+  },
+  {
+    "username": "aistoriess7",
+    "display_name": "aistoriess7",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "yes",
+    "production_model": "Solo or micro-team creator using FlashLoop (AI video generator by La Viral Studio, Montreal) to generate serialized AI story-drama clips. Content published natively to TikTok. Series include emotional/revenge drama and fantasy story formats. Account bio promotes FlashLoop tool.",
+    "revenue_model": "TikTok Creator Fund. Possibly acts as a paid showcase/affiliate for FlashLoop given bio promotion of the tool. No subscription product or own app identified.",
+    "monetization_notes": "28K followers with reported 251K average views per video and 3.12% engagement — strong over-performance for account size. FlashLoop (the tool used) is by La Viral Studio, Montreal QC; freemium SaaS offering access to Kling 3.0, Sora 2, Google Veo 3, etc. Account operator identity unknown. No corporate entity behind the channel identified.",
+    "notable_series": [
+      {"title": "Sister Found, Revenge Taken", "note": "Emotional AI revenge drama; example title posted to TikTok"}
+    ],
+    "links": {
+      "website": "https://www.flashloop.app",
+      "app_store": "https://apps.apple.com/us/app/flashloop-ai-video-generator/id6746771178",
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@aistoriess7"],
+      "news": []
+    },
+    "summary": "aistoriess7 is a TikTok account producing AI-generated serialized story-drama using FlashLoop, a Montreal-based AI video generation platform (La Viral Studio). The account punches well above its 28K-follower weight with ~251K average views. Owner identity and country are unknown. Content is fully AI-generated. The account functions as a proof-of-concept for AI-generated micro-drama and may double as an informal showcase for FlashLoop.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@aistoriess7",
+      "https://www.flashloop.app/",
+      "https://apps.apple.com/us/app/flashloop-ai-video-generator/id6746771178",
+      "https://mwm.ai/apps/flashloop-ai-video-generator/6746771178"
+    ]
+  },
+  {
+    "username": "novelasdobrasil",
+    "display_name": "Novelas Do Brasil",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "BR",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Fan-operated clip-sharing account. Reposts or re-edits clips from Brazilian TV novelas into vertical mobile-friendly format. Part of the broader 'novelinhas verticais' (vertical novela) trend in Brazil. No original production.",
+    "revenue_model": "TikTok Creator Fund (if eligible). Possibly also drives traffic to Instagram (@novelasdobrasil). No app or paid product identified.",
+    "monetization_notes": "23.6K TikTok followers, 293.4K likes. Portuguese-language account. Linked Instagram: instagram.com/novelasdobrasil. Fan-page model — operator is almost certainly an individual enthusiast, not a broadcaster or production company. No business registration found.",
+    "notable_series": [
+      {"title": "Brazilian novela clips (various)", "note": "Reposts clips from Rede Globo and other Brazilian broadcasters in vertical format; no specific series owned"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@novelasdobrasil", "https://www.instagram.com/novelasdobrasil"],
+      "news": []
+    },
+    "summary": "Novelas Do Brasil is a Brazilian fan-operated TikTok account sharing clips from Brazilian telenovelas in vertical format. It has 23.6K followers and 293.4K likes. The account is part of the organic 'novelinhas verticais' trend where fans reformat traditional TV soap operas for mobile. No production company, funding, or business entity was found; this is almost certainly an individual fan page.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@novelasdobrasil"
+    ]
+  },
+  {
+    "username": "dashflixph",
+    "display_name": "Dashflix - Good Short Dramas",
+    "entity_type": "platform_app",
+    "parent_company": "LEISURE AND MEDIA PLUS CORPORATION",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "PH",
+    "founded_year": 2024,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Short-drama streaming app targeting Philippines and international English viewers. Episodes are 60 seconds each. Content appears to be licensed or co-produced from Filipino and international sources. App is fully free (no paywall mentioned). Updated daily with fresh episodes.",
+    "revenue_model": "Stated as free — likely ad-supported. App ID com.phshort.dashflix. Developer listed as 'PM Dashflix' on Google Play and 'LEISURE AND MEDIA PLUS CORPORATION' on Apple App Store. No subscription tier identified in public sources.",
+    "monetization_notes": "Office at 35th Floor, EcoPrime Building, 32nd St cor 9th Ave, Bonifacio Global City, Taguig 1630, Metro Manila. Notable discrepancy in follower counts: 21.3K on TikTok vs 1M+ Facebook likes (suggesting Facebook is the primary engagement channel). App launched April 2024 on Google Play; version 1.8.3 as of March 2026. Genres: revenge, romance, school life, family drama. Content includes iWantTFC-distributed titles ('The Chambermaid's Daughter'). No funding information publicly available.",
+    "notable_series": [
+      {"title": "The Chambermaid's Daughter", "note": "Trending Filipino micro-drama; also distributed via iWantTFC"},
+      {"title": "Various Filipino and English short dramas", "note": "Full catalog available in-app; genres: romance, revenge, school life"}
+    ],
+    "links": {
+      "website": "https://www.dashflix.com/",
+      "app_store": "https://apps.apple.com/ph/app/dashflix-good-short-dramas/id6478900104",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.facebook.com/dashflixph/",
+        "https://www.instagram.com/dashflixph/",
+        "https://www.youtube.com/@DashflixPhilippines"
+      ],
+      "news": [
+        "https://play.google.com/store/apps/details?id=com.phshort.dashflix"
+      ]
+    },
+    "summary": "Dashflix is a Filipino free short-drama streaming app (com.phshort.dashflix), developed by Leisure and Media Plus Corporation, based in BGC Taguig, Metro Manila. Launched April 2024, it positions itself as a free TikTok-style drama platform with 60-second episodes. Its social strategy is Facebook-first (1M+ likes) with TikTok as a secondary channel (21K followers). No funding or parent company information was publicly available. Represents the emerging Filipino micro-drama app segment alongside iWantTFC.",
+    "confidence": "medium",
+    "sources": [
+      "https://apps.apple.com/ph/app/dashflix-good-short-dramas/id6478900104",
+      "https://play.google.com/store/apps/details?id=com.phshort.dashflix",
+      "https://www.facebook.com/dashflixph/",
+      "https://chrome-stats.com/d/com.phshort.dashflix"
+    ]
+  },
+  {
+    "username": "theanimewayy",
+    "display_name": "TheAnimeWayy",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator producing serialized character matchup predictions, power rankings, and episode reaction content for anime fanbase. Formats function as ongoing engagement series (e.g. 'who wins this fight?', weekly power rankings). No original animation or licensed content.",
+    "revenue_model": "TikTok Creator Fund. No product, app, or paid content identified.",
+    "monetization_notes": "16.8K followers. Content is entirely commentary/editorial — no licensed clips or original animation produced. Owner identity unknown. Format is common in the anime fan-content space (similar to TheAnimeMen on YouTube). Very small footprint outside TikTok.",
+    "notable_series": [
+      {"title": "Power ranking series", "note": "Serialized 'who would win' matchup content across anime universes"},
+      {"title": "Episode reaction series", "note": "Reaction/review content tied to airing anime episodes"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@theanimewayy"],
+      "news": []
+    },
+    "summary": "TheAnimeWayy is a small anime commentary TikTok channel (16.8K followers) producing serialized character matchup and power ranking content. The format mimics a story arc — 'who wins each week' — which creates return viewers. No owner identity, company, or external platform found. Pure TikTok-native creator account with no notable monetization beyond the creator fund.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@theanimewayy",
+      "https://creators.feedspot.com/anime_tiktok_influencers/"
+    ]
+  },
+  {
+    "username": "smozborne",
+    "display_name": "Sam Morgan",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "US",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Actor, director, and musician working in vertical short drama and traditional TV. TikTok account (@smozborne) used as personal cross-promotion channel. Lead in TikTok's first in-house original romantic drama (produced by 24K Onions; distributed free in TikTok's new Originals section). Also works independently with third-party short-drama platforms.",
+    "revenue_model": "Per-project acting/directing fees. TikTok original deal likely includes a fee from TikTok or 24K Onions. Uses TikTok as personal brand channel (~15K followers).",
+    "monetization_notes": "Represented by Brave Artists Management. The TikTok original series is produced by 24K Onions (founded by Yang Bohan and Sun Tianze, AFI graduates; prior credits: 'My Secret With Country Boys', 'Bring It On: My Mafia Life'). The TikTok original launches FREE in a dedicated Originals section — unusual in a space dominated by paywalled content (Deadline, April 2026). Also appeared in CBS Blue Bloods (traditional TV). Plays Andre Voss-Emerson in the TikTok original.",
+    "notable_series": [
+      {"title": "Untitled TikTok Original Romantic Drama", "note": "TikTok's first in-house scripted series; Sam plays Silicon Valley playboy Andre Voss-Emerson; produced by 24K Onions; free on TikTok Originals section (Apr 2026)"},
+      {"title": "No Mercy for the Cuckoo", "note": "Vertical drama"},
+      {"title": "The Maid with His Blood: Came Back to Burn", "note": "Vertical drama"},
+      {"title": "The Lady Boss' Small Town Valentine", "note": "Vertical drama"},
+      {"title": "A Mistaken Baby With the Mafia Enemy", "note": "Vertical drama"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.imdb.com/name/nm6527181/",
+        "https://www.instagram.com/thesammorgan/",
+        "https://filmfreeway.com/sammorgan"
+      ],
+      "news": [
+        "https://deadline.com/2026/04/tiktok-original-scripted-series-sam-morgan-romantic-drama-1236858572/"
+      ]
+    },
+    "summary": "Sam Morgan (@smozborne) is a US-based actor, director, and musician best known in the short-drama space for starring in TikTok's first commissioned original scripted romantic series (Apr 2026, per Deadline). The series is produced by Chinese-American AFI-grad studio 24K Onions and distributed free in TikTok's new Originals section — a meaningful platform strategy shift. Morgan is represented by Brave Artists Management and has appeared in CBS Blue Bloods and 4+ other vertical drama series.",
+    "confidence": "high",
+    "sources": [
+      "https://deadline.com/2026/04/tiktok-original-scripted-series-sam-morgan-romantic-drama-1236858572/",
+      "https://www.imdb.com/name/nm6527181/",
+      "https://www.crawfordtalents.com/sam-morgan"
+    ]
+  },
+  {
+    "username": "reelshort_official",
+    "display_name": "ReelShort",
+    "entity_type": "platform_app",
+    "parent_company": "Crazy Maple Studio (49% owned by COL Group Co. Ltd.)",
+    "ownership": "subsidiary",
+    "stock_ticker": "300364.SZ (COL Group, Shenzhen Stock Exchange)",
+    "funding": "Backed by COL Group; Crazy Maple Studio has sought independent financing since May 2023 reclassification",
+    "country_hq": "US",
+    "founded_year": 2022,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Crazy Maple Studio commissions low-budget live-action short dramas (1–3 min episodes) via studios in China and the US. Content follows formulaic genre templates (werewolf/luna, CEO/billionaire, mafia, Cinderella). Platform hosts ~3,000 titles across 100+ countries. TikTok @reelshort_official is an alternate/secondary account alongside the primary @reelshortapp, used to promote series clips — part of a multi-account localized social strategy.",
+    "revenue_model": "Virtual coin system: users buy coins (in-app purchases) to unlock episodes. Coins can also be earned by watching ads. Carrier subscription bundles in APAC: AIS (Thailand) ~$1/month, Globe (Philippines). Standard rate ~$17.50/month.",
+    "monetization_notes": "Revenue explosive: ~$36M in 2023, ~$400M in 2024, ~$700M+ gross consumer spend in 2025 (H1 2025 revenue alone was $384M per COL financial disclosures, +270% YoY). Q1 2025 in-app purchase revenue $130M. Still loss-making due to heavy marketing spend and content amortization. Downloads: 37M by early 2024; 100M+ by Dec 2024 (ReelShort TV). COL Group holds ~49% equity stake in Crazy Maple Studio but deconsolidated it in May 2023 (voting rights ~47.81%). COL Group preparing Hong Kong secondary listing. Named Time 100 Most Influential Companies 2024. Crazy Maple Studio founded 2017 in Sunnyvale, CA. Formal carrier deals with AIS (Thailand) and Globe (Philippines) signal deliberate APAC telco bundling strategy.",
+    "notable_series": [
+      {"title": "True Luna", "note": "Flagship werewolf/luna series; multi-season; starring Grace Woods Swanson"},
+      {"title": "Various CEO/billionaire, werewolf, mafia, Cinderella titles", "note": "~3,000 titles across 100+ countries; English-language primary market"}
+    ],
+    "links": {
+      "website": "https://www.reelshort.com",
+      "app_store": "https://apps.apple.com/us/app/reelshort/id1635239020",
+      "wikipedia": "https://en.wikipedia.org/wiki/ReelShort",
+      "other_socials": [
+        "https://www.tiktok.com/@reelshortapp",
+        "https://www.tiktok.com/@reelshort_official"
+      ],
+      "news": [
+        "https://deadline.com",
+        "https://variety.com/2025/tv/news/whos-who-in-microdramas-1236560775/",
+        "https://time.com/6979994/crazy-maple-studio/",
+        "https://www.hollywoodreporter.com/business/business-news/reelshort-partners-philippines-globe-southeast-asia-expansion-1236625035/"
+      ]
+    },
+    "summary": "ReelShort is the #1 English-language short-drama platform globally by revenue, operated by Crazy Maple Studio (Sunnyvale, CA, founded 2017), which is 49%-owned by Chinese digital publisher COL Group (SHE: 300364). Launched Aug 2022; by 2025 it generates $700M+ in gross consumer spend from 70M+ monthly users across 100+ countries with ~3,000 titles. Revenue model is virtual coins (in-app purchases + ads). APAC expansion includes formal carrier bundle deals with AIS (Thailand) and Globe (Philippines). @reelshort_official is a secondary TikTok account alongside @reelshortapp — part of a multi-account localized social media strategy. Named TIME 100 Most Influential Companies 2024.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ReelShort",
+      "https://en.wikipedia.org/wiki/COL_Group",
+      "https://time.com/6979994/crazy-maple-studio/",
+      "https://medium.com/real-reel/whos-really-behind-reelshort-why-they-can-make-30m-a-month-in-2025-7f9f7317677d",
+      "https://variety.com/2025/tv/news/whos-who-in-microdramas-1236560775/",
+      "https://www.hollywoodreporter.com/business/business-news/reelshort-partners-philippines-globe-southeast-asia-expansion-1236625035/",
+      "https://thebambooworks.com/soaped-up-by-its-u-s-success-col-group-sets-sail-for-hong-kong/"
+    ]
+  }
+]

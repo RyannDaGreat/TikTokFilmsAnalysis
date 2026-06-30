@@ -1,0 +1,397 @@
+[
+  {
+    "username": "saltytvofficial",
+    "display_name": "SaltyTV",
+    "entity_type": "platform_app",
+    "parent_company": "Snail, Inc. (NASDAQ: SNAL) → Interactive Films LLC",
+    "ownership": "public",
+    "stock_ticker": "SNAL",
+    "funding": "Publicly traded subsidiary; Snail Inc. Q1 2026 revenue $27.3M (up 35.7% YoY)",
+    "country_hq": "US (Culver City, CA)",
+    "founded_year": 2024,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown (in-house US production only)",
+    "is_ai_generated": "no",
+    "production_model": "In-house US production via Interactive Films LLC; all-English cast, original scripted vertical dramas shot in the US",
+    "revenue_model": "Freemium app: ad-supported free tier + coin purchases ($0.99–$99.99) + premium membership ($29.99/month or $99.99/year)",
+    "monetization_notes": "SaltyTV has released 67 short dramas as of late 2025. Several titles received recognition from the International Short Drama Association. App available iOS and Android. Developer ID on App Store: Interactive Films LLC (id1774614446).",
+    "notable_series": [
+      {"title": "My Ex's Best Friend", "note": "International Short Drama Association nominated"},
+      {"title": "Faux Fiancé", "note": "Fake-dating romance; nominated"},
+      {"title": "Hollywood Heartthrob", "note": "Nominated title"},
+      {"title": "Revenge on the Runway", "note": "Fashion-world revenge drama"},
+      {"title": "Power Play", "note": "Hockey romance, fake-dating subplot"},
+      {"title": "Pregnant by the Boss", "note": "Secret-baby genre"}
+    ],
+    "links": {
+      "website": "https://salty-tv.com",
+      "app_store": "https://apps.apple.com/us/app/saltytv/id6737089870",
+      "wikipedia": null,
+      "other_socials": [
+        "https://twitter.com/saltytvofficial",
+        "https://www.instagram.com/saltytvofficial/",
+        "https://www.youtube.com/@Saltyttv"
+      ],
+      "news": [
+        "https://www.globenewswire.com/news-release/2025/10/31/3178304/0/en/Snail-Inc-Positions-U-S-Vertical-Drama-Division-Interactive-Films-for-Global-Growth-with-International-Short-Drama-Award-Nomination.html"
+      ]
+    },
+    "summary": "SaltyTV is a US-produced short-form vertical drama app and TikTok channel operated by Interactive Films LLC, a film/media subsidiary of publicly traded Snail, Inc. (NASDAQ: SNAL). Snail itself is a subsidiary of Olive Wood Global Development Limited. SaltyTV focuses exclusively on English-language, US-cast original content across romance and thriller genres, differentiating itself from the Chinese-origin majority of the micro-drama market. It uses a freemium model with subscriptions and coin purchases.",
+    "confidence": "high",
+    "sources": [
+      "https://apps.apple.com/us/app/saltytv/id6737089870",
+      "https://www.globenewswire.com/news-release/2025/10/31/3178304/0/en/Snail-Inc-Positions-U-S-Vertical-Drama-Division-Interactive-Films-for-Global-Growth-with-International-Short-Drama-Award-Nomination.html",
+      "https://stockanalysis.com/stocks/snal/",
+      "https://investor.snail.com/news-releases/news-release-details/snail-inc-positions-us-vertical-drama-division-interactive-films"
+    ]
+  },
+  {
+    "username": "phimminhstar",
+    "display_name": "Phim ngắn Việt Nam",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Vietnam (likely)",
+    "founded_year": null,
+    "team_size_est": "1–3",
+    "num_creators_est": null,
+    "is_ai_generated": "unknown",
+    "production_model": "Individual or small-team Vietnamese short drama creator; directs viewers to full episodes via TikTok's native paid subscription/Series paywall rather than an external app",
+    "revenue_model": "TikTok native paywall (TikTok Series subscription): viewers pay within TikTok to unlock full episode access",
+    "monetization_notes": "Representative of Vietnamese creators using TikTok's built-in monetization infrastructure instead of building standalone apps. Uses hashtags #phimngan #shortfilm #tiktokviral. The operator/creator identity is not publicly documented in English-language sources.",
+    "notable_series": [],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@phimminhstar"
+      ],
+      "news": []
+    },
+    "summary": "A Vietnamese-language TikTok short drama channel that monetizes via TikTok's native Series paywall, keeping viewers inside the TikTok ecosystem rather than redirecting to an external app. The identity of the individual or team behind the account is not publicly available in English-language sources. Serves as an example of the emerging Vietnamese micro-drama creator economy.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@phimminhstar"
+    ]
+  },
+  {
+    "username": "caylatbrady",
+    "display_name": "Cayla Brady",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "US (Florida / Los Angeles)",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Actress working for short-drama production companies (LoveShots / PineDrama); TikTok used for personal clips, BTS content, and fan engagement",
+    "revenue_model": "Acting fees from drama studios; TikTok Creator Fund / brand deals (estimated)",
+    "monetization_notes": "Born November 27, 1998. Started acting age 7. Earlier credits include Dolphin Tale 2 (2014) and The Nice Guys (2016). Breakthrough in vertical drama format with 'Taming the Mad King' (LoveShots, 2026) opposite Felix Merback, and 'The Summer I Turned Bad'. The TikTok account @caylatbrady is her personal presence, not a studio channel.",
+    "notable_series": [
+      {"title": "Taming the Mad King", "note": "2026 viral hit on LoveShots/ReelShort; enemies-to-lovers; co-stars Felix Merback; IMDb tt39380890"},
+      {"title": "The Summer I Turned Bad", "note": "Prior vertical drama, also with Felix Merback"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.imdb.com/name/nm6053666/",
+        "https://www.tiktok.com/@caylatbrady"
+      ],
+      "news": [
+        "https://md-eksperiment.org/en/post/20260122-taming-the-mad-king-2026-viral-short-drama-plot-and-watching-guide"
+      ]
+    },
+    "summary": "Cayla Brady (b. 1998) is a US actress whose vertical-drama career took off with 'Taming the Mad King' (2026), distributed via the LoveShots and ReelShort apps. Her personal TikTok posts BTS and clips from her projects. Not a studio or production entity — she is talent employed by drama studios. Her on-screen chemistry with co-star Felix Merback drove significant TikTok clip virality.",
+    "confidence": "high",
+    "sources": [
+      "https://www.imdb.com/name/nm6053666/",
+      "https://www.imdb.com/title/tt39380890/",
+      "https://md-eksperiment.org/en/post/20260122-taming-the-mad-king-2026-viral-short-drama-plot-and-watching-guide"
+    ]
+  },
+  {
+    "username": "vanessavonschwarz",
+    "display_name": "Vanessa Von Schwarz",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "US (Los Angeles)",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Actress, director, and writer; stars in vertical drama series produced by third-party studios; also co-starred in TikTok's first internally produced scripted romance (Apr 2026) with Sam Morgan, produced by 24K Onions",
+    "revenue_model": "Acting/directing fees; TikTok creator monetization",
+    "monetization_notes": "Born in Jeddah, Saudi Arabia; German, Mexican, and Native American descent. Background in piano, ballet, gymnastics, and cheerleading. Film school trained (acting, directing, writing). First credited role 2021 (Blind Ghost). Vertical drama breakthrough: 'Your Husband is Mine' (2025) with Kasey Esser — 30M+ views in under a week. TikTok original (Apr 2026) produced by 24K Onions (founded by Yang Bohan & Sun Tianze, Chinese filmmakers with AFI credentials) — first TikTok-distributed free scripted originals series.",
+    "notable_series": [
+      {"title": "Your Husband is Mine", "note": "2025; co-stars Kasey Esser; 30M+ views in first week"},
+      {"title": "TikTok Original Romance (untitled/2026)", "note": "First TikTok-produced free scripted series; co-stars Sam Morgan; produced by 24K Onions; covered by Deadline Apr 2026"},
+      {"title": "Cheer Queen Returns to Slay", "note": "Vertical drama"},
+      {"title": "The Royal Accident", "note": "Vertical drama"},
+      {"title": "The Christmas Contract", "note": "Vertical drama"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.imdb.com/name/nm11279953/",
+        "https://www.tiktok.com/@vanessavonschwarz",
+        "https://www.backstage.com/u/vanessavonschwarz/"
+      ],
+      "news": [
+        "https://deadline.com/2026/04/tiktok-original-scripted-series-sam-morgan-romantic-drama-1236858572/"
+      ]
+    },
+    "summary": "Vanessa Von Schwarz is an LA-based actress/director/writer (born Jeddah, Saudi Arabia) who became a notable figure in the US vertical drama space through 'Your Husband is Mine' (2025) and went on to star in the first TikTok-produced free scripted original series (Apr 2026), produced by 24K Onions. She uses her personal TikTok for acting technique posts and BTS content. Her involvement in TikTok's original series signals the platform's move toward professionally produced content.",
+    "confidence": "high",
+    "sources": [
+      "https://www.imdb.com/name/nm11279953/bio/",
+      "https://deadline.com/2026/04/tiktok-original-scripted-series-sam-morgan-romantic-drama-1236858572/",
+      "https://www.famousbirthdays.com/people/vanessa-von-schwarz.html"
+    ]
+  },
+  {
+    "username": "playlet_app",
+    "display_name": "Playlet",
+    "entity_type": "platform_app",
+    "parent_company": "MicroShowtime Limited (Hong Kong)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown (private Hong Kong company)",
+    "country_hq": "HK (Hong Kong) / US (Los Angeles)",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown (in-house teams across 7+ countries)",
+    "is_ai_generated": "no",
+    "production_model": "Fully in-house production across US, Canada, Australia, Spain, Morocco, New Zealand, and Philippines; exclusively vertical screen dramas; releases 4–6 new self-produced dramas per month",
+    "revenue_model": "Freemium app: daily free coins + watch-ads credits + coin purchases ($4.99–$49.99) + weekly/monthly subscriptions (Weekly Pass $19.99–$24.99, Monthly Pass $49.99)",
+    "monetization_notes": "CEO: Zhou Jian (founder; former CEO of Huanju Entertainment; 15+ years in internet industry across gaming, live streaming, social tools, e-commerce). App launched January 2024. 4M+ members as of 2024. Individual videos have reached 100M+ views. Platform hosts ~50+ short dramas. Apple App Store developer: MicroShowtime Limited (id1712251954). Website: playletmedia.com.",
+    "notable_series": [
+      {"title": "After Being Marked by Alpha", "note": "Werewolf/alpha romance flagship"},
+      {"title": "Knotted by Her Alpha Bosses", "note": "Why-choose omega/alpha romance"}
+    ],
+    "links": {
+      "website": "https://www.playletmedia.com/",
+      "app_store": "https://apps.apple.com/us/app/playlet-watch-short-dramas-tv/id6469587141",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@playlet_app"
+      ],
+      "news": [
+        "https://lapost.us/?p=66460"
+      ]
+    },
+    "summary": "Playlet is a short-drama streaming app owned by MicroShowtime Limited (Hong Kong), a private company led by CEO Zhou Jian. Unlike many competitors that license content, Playlet is entirely self-produced, with in-house teams spanning 7+ countries. It launched in January 2024 and quickly reached 4M+ members. The TikTok account @playlet_app is its marketing presence, primarily promoting werewolf, alpha/omega, mafia, and billionaire romance content to English-language audiences.",
+    "confidence": "high",
+    "sources": [
+      "https://apps.apple.com/us/app/playlet-watch-short-dramas-tv/id6469587141",
+      "https://www.playletmedia.com/about-us",
+      "https://lapost.us/?p=66460",
+      "https://appadvice.com/game/app/playlet-watch-short-dramas-tv/6469587141"
+    ]
+  },
+  {
+    "username": "fanfixstudios",
+    "display_name": "Fanfix Studios",
+    "entity_type": "studio",
+    "parent_company": "Fanfix (owned by SuperOrdinary)",
+    "ownership": "subsidiary",
+    "stock_ticker": null,
+    "funding": "Fanfix acquired by SuperOrdinary for 8-figures (reported ~$52M) in July 2022; additional LAGO Innovation Fund strategic financing facility secured 2025; Fanfix paid out $170M+ to creators as of June 2025",
+    "country_hq": "US (Los Angeles)",
+    "founded_year": 2021,
+    "team_size_est": "unknown",
+    "num_creators_est": "15M+ users on Fanfix platform",
+    "is_ai_generated": "no",
+    "production_model": "SuperOrdinary Studios (the creative arm combining SuperOrdinary and Fanfix talent) produces mobile-first vertical drama series of 30–50 episodes per season, each under 2 minutes; distributed across TikTok, YouTube Shorts, and Instagram Reels; branded content integration is a core part of the model",
+    "revenue_model": "Creator monetization platform fees + brand partnerships embedded in content + direct fan subscriptions via Fanfix platform",
+    "monetization_notes": "Fanfix co-founded by Simon Pompan and Harry Gestetner (friends since high school; both became SVPs at SuperOrdinary post-acquisition). Fanfix projected to exceed $250M in total creator payouts by early 2026. SuperOrdinary Studios launched as the unified content production entity. @fanfixstudios TikTok is the studio's vertical drama presence, promoting shows like Caldwell Academy (2026).",
+    "notable_series": [
+      {"title": "Caldwell Academy", "note": "2026 high-school vertical drama; stars Noah Fearnley, Grace Swanson, Mariah Moss"}
+    ],
+    "links": {
+      "website": "https://fanfix.io",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@fanfixstudios"
+      ],
+      "news": [
+        "https://finance.yahoo.com/news/fanfix-secures-strategic-financing-facility-140000041.html",
+        "https://finance.yahoo.com/news/fanfix-hits-170m-creator-payout-180000076.html",
+        "https://finance.yahoo.com/news/superordinary-launches-superordinary-studios-power-134500967.html",
+        "https://www.businesswire.com/news/home/20220721005108/en/Global-Brand-Accelerator-SuperOrdinary-Acquires-Creator-Platform-Fanfix"
+      ]
+    },
+    "summary": "Fanfix Studios is the vertical drama production TikTok account for Fanfix / SuperOrdinary Studios — the production arm created by combining SuperOrdinary (a global brand accelerator) with Fanfix (a Gen Z creator monetization platform, acquired 2022 for ~$52M). Founded by Simon Pompan and Harry Gestetner, Fanfix has paid out $170M+ to creators. The studio model uniquely embeds brand sponsorships into the narrative of short-form scripted series rather than running separate ads.",
+    "confidence": "medium",
+    "sources": [
+      "https://finance.yahoo.com/news/superordinary-launches-superordinary-studios-power-134500967.html",
+      "https://finance.yahoo.com/news/fanfix-hits-170m-creator-payout-180000076.html",
+      "https://www.morningstar.com/news/accesswire/1000290msn/fanfix-at-four-how-the-creator-platform-redefined-monetization-and-built-a-thriving-business",
+      "https://www.businesswire.com/news/home/20220721005108/en/Global-Brand-Accelerator-SuperOrdinary-Acquires-Creator-Platform-Fanfix"
+    ]
+  },
+  {
+    "username": "serealplus_romance",
+    "display_name": "Sereal+ Romance",
+    "entity_type": "network_subaccount",
+    "parent_company": "COL Group Co., Ltd. (中文在线) via COL WEB PTE. LTD.",
+    "ownership": "public",
+    "stock_ticker": "300364.SZ (Shenzhen Stock Exchange)",
+    "funding": "Listed on Shenzhen Stock Exchange since January 21, 2015; COL Group stock more than doubled in 2 weeks after ReelShort US App Store surge (Nov 2023)",
+    "country_hq": "CN (Beijing, China) / SG (Singapore, for COL WEB PTE. LTD.)",
+    "founded_year": 2000,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "Dedicated romance TikTok sub-channel for Sereal+ platform; posts werewolf/alpha/omega drama clips to drive app downloads; content produced by COL Group's 60–90 episode production pipelines (~$300K budget per series); also has B2B 1,000-title library",
+    "revenue_model": "App subscriptions + coin purchases; B2B content licensing via FlareFlow distributor; web platform sereal.com",
+    "monetization_notes": "COL Group founded 2000 at Tsinghua University, Beijing. Sereal+ launched December 2023. COL WEB PTE. LTD. headquartered at 8 Temasek Blvd #07-02 Suntec Tower 3, Singapore 038988. Sereal+ downloaded 10M+ times; 550K downloads in last 30 days (as of mid-2025). COL Group also holds a stake in Crazy Maple Studio (parent of ReelShort) and operates FlareFlow (international short drama distributor), UniReel (launched Nov 2024), and 17K.com / 4YT.NET (online literature platforms).",
+    "notable_series": [
+      {"title": "My Cold Blooded Alpha King", "note": "Werewolf/alpha romance; promoted via TikTok hashtags #werewolfromance #alpha #omega #mates"}
+    ],
+    "links": {
+      "website": "https://www.sereal.com/",
+      "app_store": "https://apps.apple.com/us/app/sereal-short-drama-tv-series/id6473688138",
+      "wikipedia": "https://en.wikipedia.org/wiki/COL_Group",
+      "other_socials": [
+        "https://www.tiktok.com/@serealplus_romance"
+      ],
+      "news": [
+        "https://thebambooworks.com/soaped-up-by-its-u-s-success-col-group-sets-sail-for-hong-kong/",
+        "https://finance.yahoo.com/quote/300364.SZ/"
+      ]
+    },
+    "summary": "Sereal+ Romance (@serealplus_romance) is the romance-focused TikTok sub-channel for Sereal+, a short drama platform operated by COL WEB PTE. LTD. — the Singapore subsidiary of COL Group (中文在线), a Chinese digital content company listed on the Shenzhen Stock Exchange (300364.SZ) since 2015. COL Group, founded at Tsinghua University in 2000, is one of China's most diversified short-drama conglomerates, also holding stakes in Crazy Maple Studio (ReelShort) and operating FlareFlow as an international B2B distributor.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/COL_Group",
+      "https://apps.apple.com/us/app/sereal-short-drama-tv-series/id6473688138",
+      "https://finance.yahoo.com/quote/300364.SZ/",
+      "https://m.facebook.com/COLInternationalIP/photos/sereal-official-a-short-drama-platform-under-col-web-is-presenting-valentines-sp/122158335014287915/"
+    ]
+  },
+  {
+    "username": "snackshortdrama",
+    "display_name": "SnackShort Drama",
+    "entity_type": "platform_app",
+    "parent_company": "Nanjing Menglu Culture Media Co., Ltd.",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown (private Chinese company)",
+    "country_hq": "CN (Nanjing, China)",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown (original in-house content)",
+    "is_ai_generated": "partial",
+    "production_model": "Original in-house content; exclusively SnackShort platform content (not on other platforms); each episode ~1 minute; new dramas released weekly; content produced by professional crews with original scripts",
+    "revenue_model": "Freemium app: daily missions + watch-ads for coins + coin top-ups ($9.99–$49.99) + VIP subscriptions (Weekly $9.99–$19.99, Monthly $39.99); website snackshort.tv",
+    "monetization_notes": "App first released June 27, 2023. 16,000+ App Store ratings, 4.8/5 average (among the highest-rated in this genre). Also attributed to KUJIANG NETWORK TECHNOLOGY PTE. LTD. for some content production. Genres: romance, CEO, werewolf, vampire, vengeance, thriller, time-travel, reborn-billionaire. The 'reborn billionaire' sub-genre is explicitly marketed as a distinct category, unusual in the market. Developer Apple ID: id1691669777.",
+    "notable_series": [
+      {"title": "Reborn Billionaire's Trap", "note": "Flagship 'reborn' sub-genre title"},
+      {"title": "Reborn: Beat the Thieving Roommate", "note": "Reborn sub-genre"},
+      {"title": "The Miracle Doctor's Vow", "note": "Reborn female lead drama"}
+    ],
+    "links": {
+      "website": "https://snackshort.tv",
+      "app_store": "https://apps.apple.com/us/app/snackshort/id6450035850",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@snackshortdrama",
+        "https://www.instagram.com/snackshortapp/",
+        "https://www.youtube.com/@SnackShortEnglish"
+      ],
+      "news": []
+    },
+    "summary": "SnackShort is a short-drama streaming app developed by Nanjing Menglu Culture Media Co., Ltd. (Nanjing, China), launched June 2023. It is one of the few platforms that explicitly positions 'reborn billionaire' stories as a distinct named genre. Content is all original and exclusive to the platform. The app has unusually high user satisfaction (4.8/5 across 16K+ ratings). The TikTok account @snackshortdrama is its main social promotional channel for English-language audiences.",
+    "confidence": "high",
+    "sources": [
+      "https://apps.apple.com/us/app/snackshort/id6450035850",
+      "https://play.google.com/store/apps/details?id=com.plotshow.snackshow&hl=en"
+    ]
+  },
+  {
+    "username": "short.drama1",
+    "display_name": "ショートドラマ",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "JP (Japan)",
+    "founded_year": null,
+    "team_size_est": "1–3",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Aggregator/compiler of Japanese short drama content; reposts and compiles ショートドラマ clips from various Japanese creators; accepts work and casting requests via Instagram DM; not a studio — no in-house production",
+    "revenue_model": "TikTok Creator Fund / TikTok LIVE / ad revenue (inferred); no subscription app",
+    "monetization_notes": "176.7K followers and 3.9M likes as of 2025–2026 (input estimate of 50K appears outdated). Posts with hashtags #ショートドラマ #ショートムービー #ショートフィルム #短編ドラマ #longervideos #スカッと. Operates playlists by theme (e.g., social experiment YouTubers, satisfying/スカッと drama). Collaborates with Japanese short drama actors such as かねこみゆ, こじまラテ, IPPEI, Seena, 筒井紅葉. The operator's real identity is unknown. Instagram DM listed in bio for business/casting enquiries.",
+    "notable_series": [
+      {"title": "盲目の真相 フルバージョン", "note": "Full-version short drama repost"},
+      {"title": "ハラスメント", "note": "Workplace harassment short drama series"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@short.drama1"
+      ],
+      "news": []
+    },
+    "summary": "ショートドラマ (@short.drama1) is a Japanese TikTok aggregator/curator account for ショートドラマ (short drama) content, with 176.7K followers and 3.9M likes. It is not a production studio — it compiles content from various Japanese short drama creators. The operator accepts casting and work requests via Instagram DM but their identity is not publicly known. It reflects the organic, creator-driven side of Japan's growing short drama ecosystem, distinct from branded platform accounts.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@short.drama1",
+      "https://www.tiktok.com/@short.drama1/video/7401825555051531528",
+      "https://www.tiktok.com/@short.drama1/playlist/%E7%A4%BE%E4%BC%9A%E5%AE%9F%E9%A8%93%E7%B3%BByoutuber-7417780463890205447"
+    ]
+  },
+  {
+    "username": "anime_senseii",
+    "display_name": "Anime Senseii",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": "1",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Solo anime commentary/news creator; produces episodic short-form content about upcoming anime, in-world lore, collectibles, and anime industry news; consistent upload schedule with returning audience",
+    "revenue_model": "TikTok Creator Fund / brand deals (anime collectibles/figures likely) / possible affiliate links",
+    "monetization_notes": "45.9K followers. Content style: anime interviews, fun facts, figures, and series covering upcoming anime shows and movies. Episodic release format with returning audience. Not a studio — purely a solo opinionated commentary creator. Real identity unknown; no public name available. Strictly speaking, this account does not produce short-form drama (it produces anime news/commentary series), making it an outlier in the short-drama vertical.",
+    "notable_series": [
+      {"title": "Ongoing episode-style anime news series", "note": "Covers upcoming anime releases and in-world lore; no individual series titles identified"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@anime_senseii"
+      ],
+      "news": []
+    },
+    "summary": "Anime Senseii (@anime_senseii) is a solo English-language TikTok creator with ~45.9K followers who produces episodic anime news, fun facts, and commentary content. The creator's real identity is unknown. This account is an outlier relative to the other accounts in this dataset — it produces anime news commentary, not live-action short-form drama. There is no company structure, no associated app, and no production studio behind it.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@anime_senseii",
+      "https://creators.feedspot.com/anime_tiktok_influencers/"
+    ]
+  }
+]

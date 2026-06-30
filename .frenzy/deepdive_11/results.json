@@ -1,0 +1,412 @@
+[
+  {
+    "username": "dramabox_th",
+    "display_name": "DramaBox - รับชมมินิซีรีส์",
+    "entity_type": "platform_app",
+    "parent_company": "StoryMatrix Pte. Ltd. (Singapore) — subsidiary of Beijing Dianzhong Technology Co., Ltd.",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "Unknown (private; selected for Disney Accelerator 2025)",
+    "country_hq": "Singapore / China (Beijing)",
+    "founded_year": 2022,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "Sources Chinese-produced micro-dramas (duanju); localises/dubs them into Thai for the Thai market. Also produces original English-language content via U.S. partner Purple Filter (2024). Expanding from translation into original production.",
+    "revenue_model": "Freemium in-app purchase (users buy coins to unlock episodes) + subscription tiers. App-level model; Thai TikTok account serves purely as audience acquisition funnel.",
+    "monetization_notes": "Platform-level revenue $323M (2024) / ~$120M Q1 2025 across all markets combined. Thai TikTok account drives downloads of the DramaBox app. Instagram @dramabox_th has 301K followers confirming large Thai user base.",
+    "notable_series": [
+      {"title": "Various Chinese-dubbed Thai content", "note": "Period romance, fantasy, supernatural, revenge — Chinese micro-drama genres dubbed in Thai"},
+      {"title": "Original English productions via Purple Filter", "note": "Partnership announced 2024 to produce non-Chinese original content"}
+    ],
+    "links": {
+      "website": "https://www.dramabox.com",
+      "app_store": "https://apps.apple.com/app/dramabox",
+      "wikipedia": "https://en.wikipedia.org/wiki/DramaBox",
+      "other_socials": ["https://www.instagram.com/dramabox_th/"],
+      "news": [
+        "https://www.theglobeandmail.com/investing/markets/markets-news/GetNews/33824845/dramabox-selected-for-disneys-2025-accelerator-program-one-of-only-four-pioneering-companies-selected/",
+        "https://deadline.com/2025/09/micro-drama-revenue-china-exceed-box-office-mpa-1236545453/"
+      ]
+    },
+    "summary": "dramabox_th is DramaBox's Thailand-facing TikTok promotional account. DramaBox itself is a Singapore-registered micro-drama streaming platform (StoryMatrix Pte. Ltd.) backed by Beijing Dianzhong Technology. It is one of the world's top short-drama apps with $323M revenue in 2024 and 50M+ monthly active users globally. The Thai TikTok account posts Thai-dubbed Chinese micro-drama clips to funnel viewers into the DramaBox app. The platform was selected for Disney's 2025 Accelerator program.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DramaBox",
+      "https://www.theglobeandmail.com/investing/markets/markets-news/GetNews/33824845/dramabox-selected-for-disneys-2025-accelerator-program-one-of-only-four-pioneering-companies-selected/",
+      "https://tracxn.com/d/companies/dramabox/__xCxO4-GWG2Kx0oQ_eEe2Lok-CeUhUUseDCE-_Qdf35w"
+    ]
+  },
+  {
+    "username": "stardusttv.ceritadrama",
+    "display_name": "stardust tv cerita drama (alt)",
+    "entity_type": "platform_app",
+    "parent_company": "Hongxing Media Co., Limited (HK); ultimate parent: Jiangxi Xiuyuan Qiusuo Network Technology Co., Ltd (China)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "China (Jiangxi province) / Hong Kong",
+    "founded_year": "unknown",
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "Sources Chinese micro-dramas and dubs/subtitles them into Bahasa Indonesia. Uses AI-assisted production for some content. Also distributes international dramas. The TikTok account (and its _underscore variant @stardusttv_ceritadrama) clips episode teasers to drive downloads of the StardustTV app.",
+    "revenue_model": "Weekly subscription model (auto-renewing). Users subscribe to watch all content; charged within 24 hours before renewal. Also freemium IAP.",
+    "monetization_notes": "The @stardusttv.ceritadrama (dot) and @stardusttv_ceritadrama (underscore) are parallel accounts targeting Indonesian speakers on TikTok — a common multi-handle strategy in SE Asian markets. Full episodes behind app paywall; TikTok is purely a teaser/acquisition channel.",
+    "notable_series": [
+      {"title": "Reincarnation / Zaman Kuno dramas", "note": "Ancient era, billionaire, reincarnation themes in Indonesian"},
+      {"title": "Balas Dendam (revenge) series", "note": "Revenge drama clips popular on Indonesian TikTok"},
+      {"title": "Pemburu (hunter) period drama", "note": "Period drama with social mobility theme"}
+    ],
+    "links": {
+      "website": "https://www.stardusttv.net/",
+      "app_store": "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.youtube.com/@StardustTVapp",
+        "https://www.tiktok.com/@stardusttv_ceritadrama"
+      ],
+      "news": [
+        "https://www.engagelab.com/blog/partners-with-stardust-tv"
+      ]
+    },
+    "summary": "stardusttv.ceritadrama is one of StardustTV's Indonesian-market TikTok accounts (there is also @stardusttv_ceritadrama with an underscore). StardustTV is owned by Hongxing Media Co., Limited (Hong Kong), with ultimate parent Jiangxi Xiuyuan Qiusuo Network Technology (China). The platform positions itself as a streaming app for short dramas, specialising in Chinese micro-dramas dubbed or subtitled in Bahasa Indonesia. It uses AI-assisted production and a weekly auto-renewing subscription model. TikTok presence is purely a top-of-funnel acquisition tool.",
+    "confidence": "medium",
+    "sources": [
+      "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "https://play.google.com/store/apps/details?id=com.shdj.test",
+      "https://mwm.ai/apps/stardusttv-short-drama-movie/6502377927",
+      "https://www.engagelab.com/blog/partners-with-stardust-tv"
+    ]
+  },
+  {
+    "username": "nd.mangaka",
+    "display_name": "ND",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA (Northeast PA stated on GlobalComix; name of Nigerian origin)",
+    "founded_year": "unknown",
+    "team_size_est": "1 (solo indie creator)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Solo indie manga creator. Writes, draws, and publishes original English-language shonen manga. Distributes via GlobalComix (free + paid PDFs) and Amazon (physical volumes). Uses TikTok to build readership and community around ongoing serialised manga series.",
+    "revenue_model": "Chapter PDF sales ($3.99 each on GlobalComix), physical volume sales on Amazon, GlobalComix monthly fundraising/tip model. No app or platform — entirely creator-owned distribution.",
+    "monetization_notes": "31.3M TikTok likes vs 192.9K followers suggests strong viral clip performance. GlobalComix prologue has 387K+ views; individual chapters 10K–44K views. Volume 1 (chapters 1-6) available on Amazon. Very lean solo operation.",
+    "notable_series": [
+      {"title": "Rune Symbol", "note": "Primary debut manga series, 22 releases on GlobalComix, shonen genre"},
+      {"title": "A Fox In Sheep's Clothing", "note": "Secondary series, 1 release on GlobalComix"}
+    ],
+    "links": {
+      "website": "https://beacons.ai/nd.mangaka",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.instagram.com/nd.mangaka/",
+        "https://www.threads.com/@nd.mangaka"
+      ],
+      "news": []
+    },
+    "summary": "ND (@nd.mangaka) is a solo indie manga creator based in the USA, likely of Nigerian heritage (name: Ndubueze/nd-okon on GlobalComix). They create original English-language shonen manga — primarily the series 'Rune Symbol' — and use TikTok to serialise and promote it. Unlike every other account in this batch, nd.mangaka is a pure independent creator with no platform affiliation, no investment, and all-original hand-drawn content. Revenue comes from PDF chapter sales and physical Amazon volumes. 31.3M TikTok likes signals genuine organic virality.",
+    "confidence": "medium",
+    "sources": [
+      "https://globalcomix.com/a/nd-okon",
+      "https://globalcomix.com/c/rune-symbol",
+      "https://www.tiktok.com/@nd.mangaka"
+    ]
+  },
+  {
+    "username": "robertpalmerwatkins",
+    "display_name": "Robert Palmer Watkins",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA (LA/NYC — originally Salisbury, NC)",
+    "founded_year": 1988,
+    "team_size_est": "1 (solo talent, with production teams per project)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Professional actor working across short-drama platforms (primarily GoodShort) as talent. Not a producer or platform operator. Posts self-promotional clips of his short drama appearances on TikTok. Also has music career under name 'Palmer'.",
+    "revenue_model": "Actor fees from short-drama platform productions (GoodShort, Vigloo, DramaBox partners). Uses TikTok self-promotion to drive viewership on those platforms. Likely earns appearance fees and potentially performance-based bonuses tied to episode views.",
+    "monetization_notes": "General Hospital alum (Dillon Quartermaine, 191 episodes, 2015-2017). 'Mistaken for a Gold Digger' surpassed 2.1M views and gained 800K new followers in under a month. 'Broke Single Meets Accidental Fairytale' launched on Vigloo (March 2026). Frequent co-star: Anna De Russo.",
+    "notable_series": [
+      {"title": "Mistaken for a Gold Digger", "note": "GoodShort — 2.1M+ views, 800K follower surge"},
+      {"title": "No One Deceives Me: A Billionaire Drama", "note": "GoodShort"},
+      {"title": "The CEO's Lunch Box Surprise", "note": "GoodShort"},
+      {"title": "The Billionaires Accidental Bride", "note": "GoodShort"},
+      {"title": "Broke Single Meets Accidental Fairytale", "note": "Vigloo — launched March 2026"},
+      {"title": "Spark My Body and Master My Soul", "note": "GoodShort"}
+    ],
+    "links": {
+      "website": "https://www.robertpalmerwatkins.com/",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.imdb.com/name/nm4981388/",
+        "https://abc.com/shows/general-hospital/cast/robert-palmer-watkins"
+      ],
+      "news": [
+        "https://uinterview.com/news/robert-palmer-watkins-biography-in-his-own-words-exclusive-video-news-photos-age-general-hospital/"
+      ]
+    },
+    "summary": "Robert Palmer Watkins (b. 1988, NC) is a professional American actor best known for General Hospital (Dillon Quartermaine, 2015–2017) who has pivoted to TikTok vertical short drama. He works primarily as talent for GoodShort platform productions, alongside recurring co-star Anna De Russo. His TikTok account (@robertpalmerwatkins, ~156K followers) promotes his short-drama series releases. 'Mistaken for a Gold Digger' is his breakout vertical drama with 2.1M+ views. He also maintains a music career. He does not own or operate a platform — he is a working actor in the short-drama ecosystem.",
+    "confidence": "high",
+    "sources": [
+      "https://www.imdb.com/name/nm4981388/",
+      "https://www.robertpalmerwatkins.com/about/",
+      "https://abc.com/shows/general-hospital/cast/robert-palmer-watkins"
+    ]
+  },
+  {
+    "username": "honeyreelstv",
+    "display_name": "HoneyReels TV",
+    "entity_type": "platform_app",
+    "parent_company": "Shenzhen Easou Technology Co., Ltd. (also registered as HK YAWEN INFORMATION TECHNOLOGY LIMITED on Apple App Store)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "China (Shenzhen) / Hong Kong",
+    "founded_year": "unknown",
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "unknown",
+    "production_model": "Sources or produces English-language short dramas in genres including billionaire/CEO romance, secret-baby, revenge, and Cinderella arcs. TikTok account (@honeyreelstv) posts episode clips daily to drive app downloads. Full series accessed via HoneyReels app.",
+    "revenue_model": "Subscription + IAP. Weekly subscription $14.99; monthly subscription $29.99. Multiple tiers (1 week, 1 month, 3 months, 12 months). Members get ad-free streaming and coin bonuses. IAP coin purchases also available.",
+    "monetization_notes": "App Package ID: com.yawentv.ywshortplay (Google Play) and id6477434409 (App Store). User reviews frequently criticise pricing as expensive relative to competitor apps. Promotes series with episode unlock codes (e.g. '60t27g') shared via TikTok. Known series include 'Spoiled by My CEO Husband', 'Reborn as an Abandoned Princess', 'Claimed by My Sister's Fiancé'.",
+    "notable_series": [
+      {"title": "Spoiled by My CEO Husband", "note": "CEO romance"},
+      {"title": "Reborn as an Abandoned Princess", "note": "Reborn/revenge arc"},
+      {"title": "Claimed by My Sister's Fiancé", "note": "Rival-sister love triangle"},
+      {"title": "Back to Death", "note": "Revenge/reborn hybrid"}
+    ],
+    "links": {
+      "website": "https://www.honeyreels.net/",
+      "app_store": "https://apps.apple.com/us/app/honeyreels/id6477434409",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.youtube.com/@honeyreels_app",
+        "https://play.google.com/store/apps/details?id=com.yawentv.ywshortplay"
+      ],
+      "news": []
+    },
+    "summary": "HoneyReels TV (@honeyreelstv, 153.6K followers) is the TikTok promotional account for the HoneyReels short-drama app, operated by Shenzhen Easou Technology Co., Ltd. (also known as HK YAWEN INFORMATION TECHNOLOGY LIMITED). It targets English-speaking audiences with CEO/billionaire romance, secret-baby, and revenge dramas. Revenue comes from a high-priced weekly/monthly subscription and in-app coin purchases. The TikTok account posts daily episode clips with unlock codes, directing users to the app. No public funding or stock information found; assumed private Chinese/HK operator.",
+    "confidence": "medium",
+    "sources": [
+      "https://play.google.com/store/apps/details?id=com.yawentv.ywshortplay",
+      "https://apps.apple.com/us/app/honeyreels/id6477434409",
+      "https://mwm.ai/apps/honeyreels/6477434409"
+    ]
+  },
+  {
+    "username": "dramabox_id_1",
+    "display_name": "DramaBox - drama pendek",
+    "entity_type": "platform_app",
+    "parent_company": "StoryMatrix Pte. Ltd. (Singapore) — subsidiary of Beijing Dianzhong Technology Co., Ltd.",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "Unknown (private; Disney Accelerator 2025 participant)",
+    "country_hq": "Singapore / China (Beijing)",
+    "founded_year": 2022,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "Indonesia-specific TikTok promotional account for the DramaBox app. Posts Chinese micro-drama clips subtitled/dubbed in Bahasa Indonesia with hashtags like #dramaboxid. Identical parent platform to dramabox_th but targeting Indonesian market. DramaBox's Indonesian Instagram (@dramabox_indonesia) has 2M followers — one of their strongest international markets.",
+    "revenue_model": "Same as DramaBox global: freemium IAP (coin system to unlock episodes) + subscription tiers. TikTok account is purely a user acquisition funnel for the app.",
+    "monetization_notes": "Indonesia is one of DramaBox's top-performing Southeast Asian markets alongside Thailand and Brazil. @dramabox_indonesia Instagram has 2M followers, indicating the scale of Indonesian operations. This TikTok account (@dramabox_id_1) works alongside @dramaboxshorts for Indonesia-market acquisition.",
+    "notable_series": [
+      {"title": "Chinese micro-dramas in Indonesian", "note": "Same catalogue as DramaBox global, with Indonesian localisation"}
+    ],
+    "links": {
+      "website": "https://www.dramabox.com",
+      "app_store": "https://apps.apple.com/app/dramabox",
+      "wikipedia": "https://en.wikipedia.org/wiki/DramaBox",
+      "other_socials": [
+        "https://www.instagram.com/dramabox_indonesia/"
+      ],
+      "news": [
+        "https://en.wikipedia.org/wiki/DramaBox"
+      ]
+    },
+    "summary": "dramabox_id_1 is DramaBox's Indonesia-facing TikTok promotional account — a regional variant of the same platform behind dramabox_th (Thailand). The parent is StoryMatrix Pte. Ltd. / Beijing Dianzhong Technology. Indonesia is one of DramaBox's most important SE Asian markets (2M Instagram followers). TikTok posts are Bahasa Indonesia–localised clips driving installs of the DramaBox app, which monetises via coins/IAP and subscriptions.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DramaBox",
+      "https://bb-media.com/platform-essentials/dramabox/"
+    ]
+  },
+  {
+    "username": "mariah_moss",
+    "display_name": "Mariah Moss",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA (NYC / LA)",
+    "founded_year": "unknown",
+    "team_size_est": "1 (solo actor; collaborates with Noah Fearnley as frequent director/co-star)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Professional actress working as talent across multiple vertical-drama platforms (ShortMax, DramaBox partners, and others). Increasingly taking on writing, co-producing, and directing roles (3 original scripts in pre-production as of 2025). Represented by Luber Roklin Entertainment. Frequent on-screen partner: Noah Fearnley (actor/director).",
+    "revenue_model": "Actor fees from short-drama productions + platform residuals. TikTok presence used for self-promotion and audience building. Moving into producing/writing for additional revenue streams. Possibly brand sponsorships given follower counts.",
+    "monetization_notes": "'The Divorced Billionaire Heiress' is the most-watched vertical series of all time with 360M views on ShortMax. BFA from NYU Tisch School of the Arts. Born April 21. Award-winning actress, singer, pianist. Works with 5+ films alongside Noah Fearnley. Has appeared in 'Crush on the Unwanted Princess' (IMDB rating 8.0).",
+    "notable_series": [
+      {"title": "The Divorced Billionaire Heiress", "note": "ShortMax — 360M views, most-watched vertical series of all time"},
+      {"title": "Killing the Canary", "note": "Vertical drama"},
+      {"title": "Manic Pixie Dreamgirl", "note": "Vertical drama"},
+      {"title": "Caldwell Academy", "note": "Plays Regina"},
+      {"title": "Desired by the Billionaire Football Star", "note": "With Noah Fearnley"},
+      {"title": "Crush on the Unwanted Princess", "note": "IMDB 8.0 (2024)"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.imdb.com/name/nm13538126/",
+        "https://www.instagram.com/mariah_moss/",
+        "https://www.backstage.com/u/mariah-moss/"
+      ],
+      "news": [
+        "https://www.thecelebtalkguy.com/mariah-moss-vertical-drama-actress-behind-the-divorced-billionaire-heiress/"
+      ]
+    },
+    "summary": "Mariah Moss (@mariah_moss, ~146K TikTok followers) is a NYC/LA-based actress and emerging producer who has become one of the most-recognised faces in English-language vertical short drama. Her NYU Tisch BFA training distinguishes her from less formally trained short-drama actors. Her star vehicle, 'The Divorced Billionaire Heiress' on ShortMax, hit 360M views — the most-watched vertical series on record. Represented by Luber Roklin Entertainment. She frequently co-stars with Noah Fearnley and is expanding into writing and co-producing original vertical content.",
+    "confidence": "high",
+    "sources": [
+      "https://www.imdb.com/name/nm13538126/",
+      "https://www.thecelebtalkguy.com/mariah-moss-vertical-drama-actress-behind-the-divorced-billionaire-heiress/",
+      "https://www.backstage.com/u/mariah-moss/"
+    ]
+  },
+  {
+    "username": "voyceme",
+    "display_name": "VoyceMe",
+    "entity_type": "platform_app",
+    "parent_company": null,
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "$16.9M total across 4 rounds (seed $10M led by Redpoint Ventures, Aug 2024; Series A May 2025)",
+    "country_hq": "USA (New York, NY)",
+    "founded_year": 2020,
+    "team_size_est": "unknown (small startup)",
+    "num_creators_est": "unknown (platform hosts many indie creators)",
+    "is_ai_generated": "partial",
+    "production_model": "Creator publishing platform for manga, manhwa, webtoons, and webcomics. Hosts indie creators who publish serialised series for free. VoyceMe produces some original content it owns IP for. Also provides AI tools to help creators bring ideas to life ('ethical AI' — trained only on licensed/owned content). Users can also chat with fictional characters from series (AI character interaction feature).",
+    "revenue_model": "Multiple planned streams: (1) licensing proprietary AI creation tools, (2) monetising original VoyceMe-owned IP (licensing, merchandise, anime adaptations), (3) creator monetisation platform fees. Currently in beta / early revenue stage. Free-to-read model with creator monetisation tools.",
+    "monetization_notes": "8M+ monthly visitors. 1,000% readership growth since 2023. Key hires: Dexter Ong (ex-Wattpad WEBTOON), Rob Pereyda (ex-Netflix Head of Anime, ex-Viz Media VP). Investors: Redpoint, Torch Capital, Red Sea Ventures, Clara Vista Partners, Bessemer Venture Partners, M13, RiverPark Ventures. Targeting $153B combined manga/anime/webtoon market by 2032. Platforms Series A in May 2025.",
+    "notable_series": [
+      {"title": "System Royale", "note": "Featured platform series"},
+      {"title": "Black Resume", "note": "Featured platform series"},
+      {"title": "Alive", "note": "Featured platform series"}
+    ],
+    "links": {
+      "website": "https://voyce.me/",
+      "app_store": "https://apps.apple.com/app/voyceme",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.linkedin.com/company/voyceme"
+      ],
+      "news": [
+        "https://fortune.com/2024/08/14/redpoint-voyceme-raised-10-million-seed-funding-anime-manga-webtoons/",
+        "https://www.businesswire.com/news/home/20240814239057/en/VoyceMe-Announces-$10M-Raised-1000-Reader-Growth",
+        "https://www.cbr.com/voyceme-webcomics-platform-2025-launch/"
+      ]
+    },
+    "summary": "VoyceMe (@voyceme, 120.7K TikTok followers) is a VC-backed manga/manhwa/webtoon platform founded in 2020 by Dylan Telano (then 21) and headquartered in New York. It has raised $16.9M total — a $10M seed from Redpoint Ventures (Aug 2024) plus a Series A in May 2025 — making it the best-funded company in this research batch. The platform hosts indie creators for free, produces some owned-IP original content, and licenses ethical AI creation tools. Monthly readership has grown 1,000% since 2023. Its interactive AI character-chat feature distinguishes it from standard webtoon readers. Standout from most accounts in this batch: a genuine US-based VC-backed startup, not a Chinese platform with a regional TikTok account.",
+    "confidence": "high",
+    "sources": [
+      "https://fortune.com/2024/08/14/redpoint-voyceme-raised-10-million-seed-funding-anime-manga-webtoons/",
+      "https://www.businesswire.com/news/home/20240814239057/en/VoyceMe-Announces-$10M-Raised-1000-Reader-Growth",
+      "https://www.crunchbase.com/organization/voyceme"
+    ]
+  },
+  {
+    "username": "snackshort_drama",
+    "display_name": "SnackShort Drama",
+    "entity_type": "platform_app",
+    "parent_company": "Nanjing Menglu Culture Media Co., Ltd. (app store developer) / KUJIANG NETWORK TECHNOLOGY PTE. LTD. (Singapore entity, production credit)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "China (Nanjing) / Singapore",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "unknown",
+    "production_model": "Produces original exclusive short dramas (~1 min/episode) through in-house or contracted Chinese studios (scripts from own creators and professional crews). Content does not appear on other platforms. Distributes via iOS/Android app (snackshort.tv). TikTok account posts episode clips to drive app downloads. New dramas released weekly.",
+    "revenue_model": "Freemium IAP + VIP subscription. Episodes cost 80 coins each. VIP: $9.99–$19.99/week, $39.99/month. TopUp coin packages: $9.99–$49.99. Daily missions and ad-watching earn free coins.",
+    "monetization_notes": "App Store rating 4.8/5 with 16K ratings. iOS-exclusive originally (iOS 12.2+), now also Android. Available in English, French, German, Arabic, Filipino. App size 133.3 MB. KUJIANG NETWORK TECHNOLOGY PTE. LTD. (Singapore) is credited with content production. Nanjing Menglu is the registered iOS developer. User complaints mirror the whole sector: episodes priced higher than competitors.",
+    "notable_series": [
+      {"title": "Reborn: Kill Me, Kiss Me", "note": "Time-travel/reborn + billionaire combo"},
+      {"title": "She Always The Ace", "note": "Female-lead empowerment arc"},
+      {"title": "Quinn Hill Chinese Drama series", "note": "Featured actor in multiple SnackShort titles"}
+    ],
+    "links": {
+      "website": "https://snackshort.tv/",
+      "app_store": "https://apps.apple.com/us/app/snackshort/id6450035850",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.youtube.com/@SnackShortEnglish",
+        "https://play.google.com/store/apps/details?id=com.plotshow.snackshow"
+      ],
+      "news": []
+    },
+    "summary": "SnackShort Drama (@snackshort_drama, ~120K followers) is the TikTok promotional account for the SnackShort app — a Chinese-operated short-drama streaming platform (developer: Nanjing Menglu Culture Media Co., Ltd.; Singapore production entity: KUJIANG NETWORK TECHNOLOGY PTE. LTD.). The app launched June 2023 and offers ~1-minute-per-episode original short dramas exclusively on its platform. Genres include time-travel/reborn, billionaire, CEO, and supernatural. Monetises via coin IAP and expensive VIP subscriptions. 4.8-star App Store rating from 16K reviews signals a committed user base despite pricing complaints.",
+    "confidence": "medium",
+    "sources": [
+      "https://apps.apple.com/us/app/snackshort/id6450035850",
+      "https://play.google.com/store/apps/details?id=com.plotshow.snackshow",
+      "https://snackshort.tv/"
+    ]
+  },
+  {
+    "username": "yeah1.shorts",
+    "display_name": "Yeah1.vn Shorts",
+    "entity_type": "network_subaccount",
+    "parent_company": "Yeah1 Group Corporation (YeaH1)",
+    "ownership": "public",
+    "stock_ticker": "YEG (HOSE — Ho Chi Minh Stock Exchange)",
+    "funding": "Publicly listed; no recent private funding rounds found",
+    "country_hq": "Vietnam (Ho Chi Minh City)",
+    "founded_year": 2006,
+    "team_size_est": "hundreds (large publicly listed media group)",
+    "num_creators_est": "100+ (multi-channel network managing many creators and channels)",
+    "is_ai_generated": "no",
+    "production_model": "In-house Vietnamese live-action short drama production by YeaH1's content division. YeaH1 Stars is the branded channel/sub-label. Episodes release on a fixed daily 21:00 schedule (TV-style), with clips posted to TikTok to drive viewership. Serialised format with recurring cast. All content Vietnamese-language with Vietnamese actors.",
+    "revenue_model": "Multi-stream corporate revenue: advertising/sponsorship on YeaH1's multi-platform network (YouTube, TikTok, Facebook, Dailymotion); content licensing; talent management fees; merchandise; events; Mango streaming service royalties. Short drama TikTok functions as free brand-building and advertising inventory.",
+    "monetization_notes": "YeaH1 Group is Vietnam's largest MCN / multi-platform media conglomerate. FY2025 revenue 1.65 trillion VND (~$63M USD), +61% YoY. 2.5B+ monthly cross-platform viewers. 130M+ total followers. 20B+ YouTube views. Stock ticker YEG on HOSE. The short drama division 'YeaH1 Stars' is one strategic arm of this much larger entity. Also operates e-commerce via YeaH1 Up on TikTok Shop.",
+    "notable_series": [
+      {"title": "Nàng Kiều Lỡ Bước (NKLB)", "note": "Flagship serialised Vietnamese romance drama, daily 21:00 schedule"},
+      {"title": "Tình Đầu Là Sói", "note": "First Love is a Wolf — romance drama"},
+      {"title": "Bẫy Đại Gia", "note": "The Billionaire Trap — wealth/romance drama"}
+    ],
+    "links": {
+      "website": "https://yeah1group.com/",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.linkedin.com/company/yeah1group",
+        "https://www.youtube.com/channel/UCTdfIH3JbIfEreyCWw8YFvQ/videos",
+        "https://www.facebook.com/YEGCorp/",
+        "https://finance.yahoo.com/quote/YEG.VN/"
+      ],
+      "news": [
+        "https://www.crunchbase.com/organization/yeah1-group",
+        "https://stockanalysis.com/quote/hose/YEG/"
+      ]
+    },
+    "summary": "yeah1.shorts (@yeah1.shorts, ~120K TikTok followers) is the short-drama sub-account of YeaH1 Group Corporation (ticker: YEG, HOSE), Vietnam's largest multi-channel media network, founded in 2006 and headquartered in Ho Chi Minh City. Unlike every other account in this batch, YeaH1 is a publicly-traded, fully-integrated media conglomerate with FY2025 revenue of ~$63M USD and 2.5B monthly viewers across platforms. The 'YeaH1 Stars' short drama brand produces original Vietnamese-language live-action series with a TV-network-style daily release schedule. TikTok is one of several distribution arms. No subscription app — monetisation is advertising/sponsorship at the conglomerate level.",
+    "confidence": "high",
+    "sources": [
+      "https://yeah1group.com/?locale=en",
+      "https://stockanalysis.com/quote/hose/YEG/",
+      "https://www.crunchbase.com/organization/yeah1-group",
+      "https://finance.yahoo.com/quote/YEG.VN/"
+    ]
+  }
+]

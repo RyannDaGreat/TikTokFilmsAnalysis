@@ -1,0 +1,491 @@
+[
+  {
+    "username": "nextsauna.official",
+    "display_name": "ネクストサウナ (NextSauna)",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "JP",
+    "founded_year": 2022,
+    "team_size_est": 2,
+    "num_creators_est": 2,
+    "is_ai_generated": "no",
+    "production_model": "Two-person duo (Akki and Seiya) who self-produce all content: writing, acting, and filming. Short skits shot in domestic/everyday locations. No external production company.",
+    "revenue_model": "TikTok creator fund, brand deals, sauna business (UUSIN by NEXT SAUNA — private sauna rental in Urawa, Saitama)",
+    "monetization_notes": "Won TikTok Awards Japan Short Drama of the Year two consecutive years (2024, 2025). Fan community called 'ネクサポ'. Beyond content, they operate UUSIN by NEXT SAUNA, a real private sauna business, suggesting income diversification. One source cites management entity 'Sauna De Nihon Ichi' (株式会社サウナデニホンイチ) in Shibuya, Tokyo, but this is unconfirmed via primary source.",
+    "notable_series": [
+      {
+        "title": "末路シリーズ (Matsuro / Consequence Series)",
+        "note": "Flagship viral format: exaggerated comedic depictions of the aftermath ('末路') of everyday bad behavior — e.g., 'the fate of a rude kindergartener' or 'the fate of an incompetent worker'. Highly shareable, accessible across age groups."
+      }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://x.com/nextsauna",
+        "https://www.instagram.com/nextsauna.akky/",
+        "https://www.youtube.com/channel/UCJPpXYcqgcuzbd9AsWSeXbA",
+        "https://twitter.com/next_sauna"
+      ],
+      "news": [
+        "https://www.cinra.net/article/2602-tiktok03_iktaycl"
+      ]
+    },
+    "summary": "ネクストサウナ is a Japanese comedy-drama duo (Akki and Seiya) who self-produce short skits depicting exaggerated consequences of bad behavior. Two-time TikTok Awards Japan Short Drama of the Year winners (2024 and 2025). They also operate UUSIN by NEXT SAUNA, a private sauna rental business in Saitama. Real names kept private.",
+    "confidence": "medium",
+    "sources": [
+      "https://x.com/NextSauna/status/1997284664382575032",
+      "https://x.com/NextSauna/status/1865158052732875002",
+      "https://www.cinra.net/article/2602-tiktok03_iktaycl",
+      "https://ronron299.com/nextsauna-men-pro/",
+      "https://icpictokyo.jp/next/",
+      "https://twitter.com/next_sauna"
+    ]
+  },
+  {
+    "username": "swaynami",
+    "display_name": "Swaynami",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "US",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator; screen-recorded anime footage combined with original spoken commentary. Episodes tied to current seasonal anime schedules. Omni-channel presence (TikTok, YouTube, Instagram).",
+    "revenue_model": "TikTok creator fund, YouTube AdSense, brand deals (anime streaming platforms including Crunchyroll and HIDIVE appear in video tags suggesting affiliate/sponsor relationships)",
+    "monetization_notes": "Goes by 'Sway'. Business contact: info@swaynami.com. Active in NYC anime convention scene (e.g., Anime NYC). First viral video: 'Oh No But Its Michael Scott' sound (6M+ views, used 600K+ times). YouTube: ~210K subscribers; Instagram: ~85K followers.",
+    "notable_series": [
+      {
+        "title": "Seasonal Anime Reviews",
+        "note": "Ongoing episodic commentary tied to current anime seasons; gives each show a review after watching"
+      },
+      {
+        "title": "Upcoming Anime Previews",
+        "note": "Pre-season preview videos covering winter/spring/summer/fall slates"
+      }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.youtube.com/c/SWAYNAMI",
+        "https://www.instagram.com/swaynami/",
+        "https://www.threads.com/@swaynami",
+        "https://www.facebook.com/61564161988905"
+      ],
+      "news": [
+        "https://izea.com/resources/anime-influencers/"
+      ]
+    },
+    "summary": "Swaynami ('Sway') is a solo NYC-based anime commentary and review creator, one of TikTok's most-followed anime accounts (~760K). Posts episodic reviews tied to seasonal anime schedules and is active in the NYC convention scene. Real legal name not publicly disclosed. Cross-platform income via TikTok, YouTube (~210K subs), and likely streaming-platform sponsorships.",
+    "confidence": "medium",
+    "sources": [
+      "https://izea.com/resources/anime-influencers/",
+      "https://www.tiktok.com/@swaynami",
+      "https://allfamous.org/people/swaynami-kwf9.html",
+      "https://www.famousbirthdays.com/people/swaynami.html"
+    ]
+  },
+  {
+    "username": "carolineklidonas",
+    "display_name": "Caroline Klidonas",
+    "entity_type": "solo_creator",
+    "parent_company": "Pressalike Productions (development deal partner, not owner)",
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": "Near six-figure YouTube development deal from Pressalike Productions (Anthony Padilla), announced March 2023",
+    "country_hq": "US",
+    "founded_year": 2020,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator; writes, directs, and stars in all content. DIY cinematic universe with multi-season serialized arcs. Low-budget but high-concept; shot in domestic environments with minimal crew.",
+    "revenue_model": "Pressalike Productions development deal, YouTube AdSense, TikTok creator fund, brand deals",
+    "monetization_notes": "Pennsylvania native; BFA Acting from Elon University; member of Open Fist Theatre Company (LA). Posted to TikTok since 2020. March 2023: signed to Pressalike Productions (co-founded by YouTube veteran Anthony Padilla of SMOSH) for near six-figure deal enabling full-time content creation. 10+ videos exceed 1M views. Listed on IMDb (nm4145585).",
+    "notable_series": [
+      {
+        "title": "Rune Series (3 seasons)",
+        "note": "YA fantasy parody following character 'Rune' through a zodiac-based imaginary world. Flagship serialized property with cult TikTok following."
+      },
+      {
+        "title": "TV/Film Trope Parodies",
+        "note": "Ongoing series mocking underdog surgeon, Marvel hero, and romance tropes — regularly generates viral individual videos."
+      }
+    ],
+    "links": {
+      "website": "https://www.carolineklidonas.com/",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.instagram.com/carolineklidonas/",
+        "https://www.youtube.com/@Caroline_Klidonas/"
+      ],
+      "news": [
+        "https://www.thewrap.com/anthony-padilla-caroline-klidonas-pressalike-youtube-deal/",
+        "https://www.tubefilter.com/2023/03/06/pressalike-productions-caroline-klidonas-anthony-padilla-youtube-deal/",
+        "https://www.imdb.com/name/nm4145585/"
+      ]
+    },
+    "summary": "Caroline Klidonas is a Pennsylvania-born actress and writer (BFA, Elon University) who built a serialized TikTok universe starting in 2020. Her flagship 'Rune Series' (3 seasons, YA fantasy parody) established her as a micro-drama auteur. In March 2023 she signed a near-six-figure development deal with Anthony Padilla's Pressalike Productions to go full-time. Has an IMDb page and prior Hollywood on- and off-camera experience.",
+    "confidence": "high",
+    "sources": [
+      "https://www.thewrap.com/anthony-padilla-caroline-klidonas-pressalike-youtube-deal/",
+      "https://www.tubefilter.com/2023/03/06/pressalike-productions-caroline-klidonas-anthony-padilla-youtube-deal/",
+      "https://www.imdb.com/name/nm4145585/bio/",
+      "https://www.famousbirthdays.com/people/caroline-klidonas.html",
+      "https://www.carolineklidonas.com/"
+    ]
+  },
+  {
+    "username": "wetvofficial",
+    "display_name": "WeTV",
+    "entity_type": "platform_app",
+    "parent_company": "Tencent Holdings Limited (via Tencent Video)",
+    "ownership": "subsidiary",
+    "stock_ticker": "0700.HK (HKEX); TCEHY (OTC US) — parent Tencent Holdings",
+    "funding": "N/A (wholly owned subsidiary; Tencent market cap >$400B USD)",
+    "country_hq": "CN",
+    "founded_year": 2018,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Streaming platform aggregating licensed Chinese, Thai, and Korean dramas. Produces WeTV Originals in-house (e.g., Thai and Indonesian regional productions). TikTok account posts clip excerpts from licensed series to drive app subscriptions.",
+    "revenue_model": "Subscription (WeTV VIP), advertising, licensing fees",
+    "monetization_notes": "120M paid subscribers (October 2022, Tencent Video-wide figure). Double-digit revenue growth in 2024. 4 of top 5 trending Chinese dramas on TikTok in 2024 came from WeTV (incl. Snowfall, Are You The One, Amidst a Snowstorm of Love). WeTV Thailand launched June 2019; particularly dominant in Thailand and Indonesia. CHUANG ASIA talent show finale generated 500M in-app votes.",
+    "notable_series": [
+      {
+        "title": "Snowfall",
+        "note": "Top trending Chinese drama on TikTok in 2024; WeTV licensed"
+      },
+      {
+        "title": "Are You The One",
+        "note": "Top trending Chinese drama on TikTok in 2024; WeTV licensed"
+      },
+      {
+        "title": "Amidst a Snowstorm of Love",
+        "note": "Top trending Chinese drama on TikTok in 2024; WeTV licensed"
+      },
+      {
+        "title": "CHUANG ASIA",
+        "note": "WeTV regional talent reality competition (Thailand/Indonesia); Season 2 launched Feb 2025"
+      },
+      {
+        "title": "Pardon My Affair",
+        "note": "WeTV Indonesian Original; 2B+ social media views in 2024"
+      }
+    ],
+    "links": {
+      "website": "https://wetv.vip/en",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Tencent_Video",
+      "other_socials": [],
+      "news": [
+        "https://tva.onscreenasia.com/2024/12/wetv-unveils-expanded-global-content-slate-for-2025-and-strong-performances-in-2024/",
+        "https://variety.com/2022/global/news/rakuten-viki-china-tencent-video-1235418135/"
+      ]
+    },
+    "summary": "WeTV is the international streaming brand of Tencent Video, a wholly owned product of Tencent Holdings (0700.HK). Launched internationally in 2018 with 100+ countries. Revenue from subscriptions and ads. Dominant in Southeast Asia. TikTok account is a promotional clip channel. 4 of TikTok's top 5 trending Chinese dramas in 2024 came from WeTV's licensed catalog.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tencent_Video",
+      "https://tva.onscreenasia.com/2024/12/wetv-unveils-expanded-global-content-slate-for-2025-and-strong-performances-in-2024/",
+      "https://www.prnewswire.com/apac/news-releases/southeast-asia-is-in-for-a-blockbuster-2025-with-wetv-unveiling-an-expanded-global-content-slate-and-strong-performances-302323734.html",
+      "https://finance.yahoo.com/quote/0700.HK/",
+      "https://finance.yahoo.com/quote/TCEHY/"
+    ]
+  },
+  {
+    "username": "goodshort_drama",
+    "display_name": "GoodShort Drama",
+    "entity_type": "platform_app",
+    "parent_company": "Singapore New Reading Technology PTE. LTD. (also operates GoodNovel, GoodFM); China-based operations under Beijing New Reading Technology",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "SG",
+    "founded_year": 2023,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Platform model: Chinese production teams supply micro-drama content (live action, dubbed from Mandarin to English and other languages). TikTok accounts post series clip excerpts with in-app search codes to drive downloads. Operates two promotional TikTok accounts: @goodshort and @goodshort_drama.",
+    "revenue_model": "Pay-per-episode + subscription",
+    "monetization_notes": "~$220M global revenue in 2025. ~$11M estimated monthly revenue (February 2026 data). Ranked 3rd in US micro-drama app market (behind ReelShort and DramaBox). Also in the same company portfolio: GoodNovel (self-publishing), GoodFM (audio dramas/books), Meganovel, Bluenovela, Filinovel. App launched June 2023. Developer on App Store: SINGAPORE NEW READING TECHNOLOGY PTE. LTD.",
+    "notable_series": [
+      {
+        "title": "The Last of 99 Goodbyes",
+        "note": "Promoted heavily on TikTok account"
+      },
+      {
+        "title": "Mafia Kings Sweet Captive with Triplets",
+        "note": "Promoted on TikTok; mafia romance genre"
+      },
+      {
+        "title": "Turns Out My Dad Is a Billionaire",
+        "note": "Promoted on TikTok; secret-identity billionaire genre"
+      }
+    ],
+    "links": {
+      "website": "https://www.goodshort.com/",
+      "app_store": "https://apps.apple.com/us/app/goodshort-movies-dramas/id6448176203",
+      "wikipedia": null,
+      "other_socials": [],
+      "news": [
+        "https://sherwood.news/tech/soapy-short-form-web-novels-are-taking-over-tiktok-fueling-a-usd4-4-billion/",
+        "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/",
+        "https://vodlix.com/blog/top-short-drama-platforms-and-how-they-monetize"
+      ]
+    },
+    "summary": "GoodShort is a Chinese-originated micro-drama platform (Singapore-registered entity), third-ranked in the US market with ~$220M global revenue in 2025. Same developer (Singapore New Reading Technology) also runs GoodNovel and GoodFM. TikTok accounts post dubbed Chinese-produced drama clips with in-app search codes to funnel viewers into the pay-per-episode app. Genres: billionaire romance, CEO, mafia, revenge, secret baby.",
+    "confidence": "high",
+    "sources": [
+      "https://apps.apple.com/us/app/goodshort-movies-dramas/id6448176203",
+      "https://www.sgpbusiness.com/company/Singapore-New-Reading-Technology-Pte-Ltd",
+      "https://sherwood.news/tech/soapy-short-form-web-novels-are-taking-over-tiktok-fueling-a-usd4-4-billion/",
+      "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/"
+    ]
+  },
+  {
+    "username": "kazadasama",
+    "display_name": "Kazadasama",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "US",
+    "founded_year": null,
+    "team_size_est": 1,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo creator; screen-capture and talking-head style anime and manga recommendation videos. No corporate structure identified.",
+    "revenue_model": "TikTok creator fund, potential affiliate links (manga/anime sites), possible brand deals",
+    "monetization_notes": "Real name not publicly disclosed. TikTok profile states Taiwan + Armenia background, based in New Jersey. Contact: kazadasama@gmail.com (personal Gmail, not corporate). ~591-691K TikTok followers, 25M+ likes. No YouTube channel or significant off-platform presence found. No management agency or label identified.",
+    "notable_series": [
+      {
+        "title": "Anime/Manga Recommendation & Rating Series",
+        "note": "Ongoing episodic recommendation and 'worst-rated anime' style content; repeat-visit format for seasonal picks and deep-dive recommendations"
+      }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [],
+      "news": []
+    },
+    "summary": "Kazadasama is a solo anime and manga recommendation creator based in New Jersey (Taiwanese and Armenian background). Real identity not publicly known beyond screen name. Produces episodic recommendation and rating content for anime/manga fans. No corporate backing or management found. Monetization is likely limited to platform creator funds and possible small-scale affiliate links.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@kazadasama",
+      "https://allfamous.org/people/swaynami-kwf9.html"
+    ]
+  },
+  {
+    "username": "aidramalabs.live",
+    "display_name": "The Long Silence (AI Drama Labs)",
+    "entity_type": "studio",
+    "parent_company": "909works",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "yes",
+    "production_model": "AI-generated episodic drama series. Uses AI image/video generation and fish.audio for voice synthesis. Operates a network of parallel TikTok channels, each targeting a distinct sub-genre (suspense, anime, daily drama, pulse/romance). @aidramalabs.live is the suspense/psychological sub-account.",
+    "revenue_model": "TikTok creator fund, TikTok LIVE gifting, potential brand deals",
+    "monetization_notes": "909works network total TikTok following (all aidramalabs.* accounts): @aidramalabs.daily (3.4M), @aidramalabs_anime2 (3.5M), @aidramalabs.pulse (2M), @aidramalabs.anime (1.4M), @aidramalabs.live (591K). @aidramalabs.live has the highest engagement rate in the network at 3.7%. Contact for all accounts: 909works.info@gmail.com. Associated website: games.909works.net (also runs game content). Name 'Shuhei Miyazawa' appears on 909works gaming profile but ownership unconfirmed.",
+    "notable_series": [
+      {
+        "title": "The Long Silence",
+        "note": "Flagship series on @aidramalabs.live; high-stakes psychological/suspense AI drama"
+      },
+      {
+        "title": "The God Protocol",
+        "note": "AI sci-fi series on @aidramalabs.anime; premise — AI promises man wealth at cost of human civilization"
+      }
+    ],
+    "links": {
+      "website": "https://games.909works.net/",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.youtube.com/channel/UC_54C9Ao8s9VtGBuWvnPKIw"
+      ],
+      "news": []
+    },
+    "summary": "aidramalabs.live ('The Long Silence') is the suspense/psychological sub-account of AI Drama Labs, a multi-channel AI content network operated by 909works. The studio produces fully AI-generated anime-style drama series using AI visuals and fish.audio voice synthesis. Network total exceeds 10M TikTok followers across five accounts. @aidramalabs.live has the network's highest engagement rate (3.7%). Company identity behind 909works is opaque; only known contact is a Gmail address.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@aidramalabs.daily",
+      "https://www.tiktok.com/@aidramalabs.live",
+      "https://www.tokportal.com/tool/tiktok-profile-analytics-checker/aidramalabs.live",
+      "https://games.909works.net/"
+    ]
+  },
+  {
+    "username": "watchcandyjar",
+    "display_name": "CandyJar",
+    "entity_type": "studio",
+    "parent_company": "Inkitt",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "$117M total: seed $3.9M, Series A $16M, Series B $59M, Series C $37M (February 2024); post-money valuation ~$400M",
+    "country_hq": "US",
+    "founded_year": 2013,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "partial",
+    "production_model": "Book-to-screen adaptation pipeline: user-submitted stories on Inkitt self-publishing platform are ranked by AI analytics; top performers are adapted into vertical drama series for CandyJarTV app. Human actors and crews produce the video content. Distribution: CandyJar app + Roku + Apple TV.",
+    "revenue_model": "Subscription + pay-per-episode (CandyJar app), subscription (Galatea reading app), ebook sales (Inkitt platform)",
+    "monetization_notes": "Inkitt founded 2013 by Ali Albazaz (CEO), Linda Leow, Denis Stepanov. 33M total users across platforms. 'Almost profitable' as of 2024. Single series 'Beautiful Mistake' generated $500K in revenue alone. Inkitt claims to be the 11th most bestseller-generating publisher in the world with a 40x higher hit rate than traditional publishers. Investors: Khosla Ventures, Kleiner Perkins, NEA Ventures. CandyJarTV was formerly branded as GalateaTV.",
+    "notable_series": [
+      {
+        "title": "Beautiful Mistake",
+        "note": "Adapted from Galatea; generated $500K in revenue — cited as proof-of-concept for the model"
+      },
+      {
+        "title": "Twisted Minds",
+        "note": "Adapted from top-rated Galatea/Inkitt story"
+      },
+      {
+        "title": "Enemies with Benefits",
+        "note": "CandyJar original series"
+      },
+      {
+        "title": "Next Door",
+        "note": "2000s rom-com homage series"
+      },
+      {
+        "title": "Embermoon",
+        "note": "CandyJar original series"
+      }
+    ],
+    "links": {
+      "website": "https://candyjar.com/",
+      "app_store": "https://apps.apple.com/us/app/candyjartv-drama-shorts/id6466786430",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.instagram.com/watchcandyjar/"
+      ],
+      "news": [
+        "https://techcrunch.com/2024/02/26/inkitt-ai-publishing-37-million/",
+        "https://janefriedman.com/inkitt-raises-59-million-touts-success-with-galatea/",
+        "https://www.techtimes.com/articles/302088/20240227/inkitt-raises-37-million-expand-ai-enhanced-content.htm"
+      ]
+    },
+    "summary": "CandyJar (watchcandyjar on TikTok) is the vertical drama arm of Inkitt, a San Francisco-based AI-powered publishing company. Inkitt uses AI analytics to identify hit stories from its self-publishing platform, then adapts them into vertical drama series for the CandyJar app (formerly GalateaTV). $117M raised from Khosla, Kleiner Perkins, NEA; valuation ~$400M (2024). Available on CandyJar app, Roku, and Apple TV. TikTok clips drive app downloads.",
+    "confidence": "high",
+    "sources": [
+      "https://techcrunch.com/2024/02/26/inkitt-ai-publishing-37-million/",
+      "https://janefriedman.com/inkitt-raises-59-million-touts-success-with-galatea/",
+      "https://apps.apple.com/us/app/candyjartv-drama-shorts/id6466786430",
+      "https://play.google.com/store/apps/details?id=com.inkitt.app.galateatv.android",
+      "https://candyjar.com/"
+    ]
+  },
+  {
+    "username": "stardusttvapp_official",
+    "display_name": "StardustTV Official",
+    "entity_type": "platform_app",
+    "parent_company": "Hongxing Media Co., Limited (홍싱 미디어 / 红星传媒; HK-registered)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "HK",
+    "founded_year": null,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "partial",
+    "production_model": "Platform aggregating third-party micro-drama productions. Internally branded as 'Shanhai' (山海) short drama platform. App drives pay-per-episode and subscription viewing. Uses AI-assisted production for some titles. TikTok Minis is a primary performance advertising and distribution channel. Two TikTok accounts: @stardusttvapp_official and @stardusttv_official.",
+    "revenue_model": "Subscription + pay-per-episode + performance advertising (TikTok Minis)",
+    "monetization_notes": "12,000+ titles in 14 languages, available in 200+ countries, 10M+ monthly active users. Q1 2026: TikTok Minis partnership revenue grew rapidly (70% faster campaign setup via XMP platform). US trademark filed for 'STARDUST TV' (Serial 98739897, Hongxing Media Co., Limited). HQ: Rm 185 G/F Hang Wai Industrial Center, 6 Kin Tai Street, Tuen Mun, New Territories, Hong Kong. Also operates 'Flower Cat' Chinese reading network.",
+    "notable_series": [
+      {
+        "title": "Revenge / Cinderella comeback series",
+        "note": "Core genre for this TikTok account's English-language promotional content"
+      },
+      {
+        "title": "CEO romance series",
+        "note": "Major content category targeting English-speaking female audiences"
+      }
+    ],
+    "links": {
+      "website": "https://www.stardusttv.net/",
+      "app_store": "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.youtube.com/@StardustTVapp"
+      ],
+      "news": [
+        "https://xmp.mobvista.com/en-blog/docs/stardusttv-tiktok-minis-xmp-case-study",
+        "https://zhll.com/dir/2867.html"
+      ]
+    },
+    "summary": "StardustTV is the global short drama platform of Hongxing Media Co., Ltd. (Hong Kong). Offers 12,000+ titles in 14 languages across 200+ countries, with 10M+ monthly active users. Revenue from subscriptions, pay-per-episode, and TikTok Minis performance advertising. AI-assisted production is part of the content model. HQ in Tuen Mun, Hong Kong. Brands itself internationally as 'StardustTV'; internally uses the 'Shanhai' (山海) platform name.",
+    "confidence": "high",
+    "sources": [
+      "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "https://xmp.mobvista.com/en-blog/docs/stardusttv-tiktok-minis-xmp-case-study",
+      "https://zhll.com/dir/2867.html",
+      "https://www.dnb.com/business-directory/company-profiles.hongxing_media_co_limited.3f532d61a9d03f2e7005064d543d7d64.html",
+      "https://trademarks.justia.com/987/39/stardust-98739897.html"
+    ]
+  },
+  {
+    "username": "afteryumfilm",
+    "display_name": "After Yum Film / ละครกะเทยธรรม",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "TH",
+    "founded_year": 2024,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Creator-led small studio producing Thai LGBTQ comedy short drama. Episodes split into 3 parts (~1 min each). Brand deals woven directly into storylines rather than interrupting them ('virtue drama marketing'). Episodic series format, 60+ episodes by late 2025.",
+    "revenue_model": "Branded content / integrated brand deals",
+    "monetization_notes": "Won Best Entertainment Influencer at Thailand Influencer Awards 2025 (organized by Tellscore, held at ICONSIAM, October 3, 2025). Active brand partners: Pepsi, PTT/OR (PTT Station), Sunshine Dairy (แลคโตสฟรีโปรตีนสูง), Samsung (Galaxy S25 Ultra, Galaxy AI). Contact: admin@afteryumgroup.co.th (suggests formal company entity 'After Yum Group'); LINE OA: @afteryumfilm. Follower count reported as both ~500K and 1.2M across different sources — likely grew substantially in 2024-2025.",
+    "notable_series": [
+      {
+        "title": "ละครกะเทยธรรม (LGBTQ Virtue / Moral Drama)",
+        "note": "Flagship series, 62+ episodes as of late 2025. Thai LGBTQ comedy-drama with karmic/moral messaging. Pioneered 'virtue drama marketing' format in Thailand — brand deals are integrated into plot rather than interrupting it. Example: EP.52 features PTT/OR branding throughout the story."
+      }
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.instagram.com/afteryumfilm/",
+        "https://www.facebook.com/afteryumfilm/"
+      ],
+      "news": [
+        "https://www.nationthailand.com/pr-news/40056438",
+        "https://www.marketingoops.com/campaigns/award/thailand-influencer-awards-2025-by-tellscore/",
+        "https://9conversations.co/short-dramas/"
+      ]
+    },
+    "summary": "afteryumfilm produces 'ละครกะเทยธรรม' (LGBTQ Virtue Drama), a Thai short drama series now past 62 episodes. Won Best Entertainment Influencer at Thailand Influencer Awards 2025. Revenue comes from creative brand integrations (Pepsi, PTT, Sunshine Dairy, Samsung) woven directly into episode storylines — a format coined 'virtue drama marketing'. Contact domain admin@afteryumgroup.co.th suggests a formal business entity. Pioneering figure in Thailand's short drama (ละครสั้น) creator economy.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@afteryumfilm",
+      "https://www.nationthailand.com/pr-news/40056438",
+      "https://www.marketingoops.com/campaigns/award/thailand-influencer-awards-2025-by-tellscore/",
+      "https://9conversations.co/short-dramas/",
+      "https://www.thailandinfluencerawards.com/awards/2025"
+    ]
+  }
+]

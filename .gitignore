@@ -5,3 +5,9 @@ venv/
 node_modules/
 .claude_logs/
 .DS_Store
+
+# Large regenerable scrape data (rebuild via run_batch.py + build_dataset.py)
+dataset/accounts/
+dataset/catalog.json
+dataset/dramas_top200.json
+report_*.png

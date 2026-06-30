@@ -1,0 +1,420 @@
+[
+  {
+    "username": "vix",
+    "display_name": "ViX (TelevisaUnivision)",
+    "entity_type": "platform_app",
+    "parent_company": "TelevisaUnivision (jointly owned: Grupo Televisa 45%, Searchlight Capital Partners, SoftBank Latin America Fund, ForgeLight)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "Private equity backing via Searchlight Capital Partners and SoftBank; parent Grupo Televisa trades NYSE: TV",
+    "country_hq": "USA (Miami, FL — ViX HQ) / Mexico (TelevisaUnivision co-HQ)",
+    "founded_year": 2022,
+    "team_size_est": "~14,000 (TelevisaUnivision total; ViX team is a subset)",
+    "num_creators_est": "40+ original vertical micro-drama titles commissioned for ViX Micro (2025 slate)",
+    "is_ai_generated": "no",
+    "production_model": "In-house scripted vertical micro-drama (ViX Micro imprint launched July 2025). First 5 episodes of each series distributed free on TikTok/IG/FB/X as a discovery funnel; all remaining episodes exclusive to the ViX app. New titles premiere weekly. Narrative structure adapts classic telenovela melodrama to mobile-vertical format.",
+    "revenue_model": "Freemium streaming: AVOD free tier (ad-supported) + paid premium subscription tier. TikTok account is a marketing and distribution channel feeding app subscriptions rather than a direct revenue source.",
+    "monetization_notes": "ViX achieved profitability in every quarter of 2025; surpassed 10M paying subscribers Q2 2025; subscription and licensing revenue $1.8B full-year 2025. ViX Micro titles are a content investment to grow premium subs.",
+    "notable_series": [
+      {"title": "Me fui gata, volví perra", "note": "One of the debut ViX Micro titles (July 2025)"},
+      {"title": "Intensamente Victoria", "note": "Debut ViX Micro title (July 2025)"},
+      {"title": "El regreso de la Heredera Fugitiva", "note": "Debut ViX Micro title (July 2025)"},
+      {"title": "Te escribí antes de conocerte", "note": "Debut ViX Micro title (July 2025)"},
+      {"title": "¡Mamá, no me dejes morir!", "note": "Debut ViX Micro title (July 2025)"},
+      {"title": "Destinada a ser la dueña", "note": "Debut ViX Micro title (July 2025)"}
+    ],
+    "links": {
+      "website": "https://vix.com",
+      "app_store": "https://play.google.com/store/apps/details?id=com.vix.app",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vix_(streaming_service)",
+      "other_socials": ["https://www.instagram.com/vix/"],
+      "news": [
+        "https://corporate.televisaunivision.com/press/2025/07/21/microdramas/",
+        "https://www.adweek.com/convergent-tv/televisaunivision-debuts-vix-microdramas/",
+        "https://www.c21media.net/department/news-analysis/vixs-urbina-on-10m-subs-premium-drama-hits-and-vertical-content/"
+      ]
+    },
+    "summary": "ViX is TelevisaUnivision's Spanish-language OTT streaming platform, the dominant Spanish-language streamer globally with 10M+ paid subscribers as of 2025. Its TikTok account serves primarily as a discovery funnel for ViX Micro — a dedicated vertical micro-drama imprint launched July 2025 with 40+ original titles planned for the year. Stories adapt telenovela melodrama to mobile-vertical format. TelevisaUnivision is the world's largest Spanish-language media company, privately held with Grupo Televisa and Searchlight Capital as majority owners.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vix_(streaming_service)",
+      "https://en.wikipedia.org/wiki/TelevisaUnivision",
+      "https://corporate.televisaunivision.com/press/2025/07/21/microdramas/",
+      "https://tvnewscheck.com/business/article/televisaunivision-2025-revenue-hits-4-8b-vix-reaches-profitability/",
+      "https://www.hollywoodreporter.com/business/business-news/televisaunivision-q2-2025-earnings-report-advertising-vix-1236324815/",
+      "https://searchlightcap.com/news/univision-and-televisa-complete-transaction-to-create-televisaunivision-the-wor/"
+    ]
+  },
+  {
+    "username": "aurasekartika",
+    "display_name": "Aura Sekartika",
+    "entity_type": "solo_creator",
+    "parent_company": "Suneeday Creative (Jakarta, Indonesia — talent management/production agency; not an employer, but a KOL partner)",
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Indonesia",
+    "founded_year": "unknown",
+    "team_size_est": "1 creator + Suneeday Creative agency support (Suneeday manages 40+ channels with 25 shoots/day)",
+    "num_creators_est": "1 (pairs frequently with @abi.albian)",
+    "is_ai_generated": "no",
+    "production_model": "Creator-led serialized short drama for TikTok. Produces romance, workplace, and family melodrama in Indonesian. Frequently partners with co-creator @abi.albian in recurring character pairings. Managed for commercial bookings by Suneeday Creative, Indonesia's leading vertical scripted drama studio (founded 2022 by Vian Madalina).",
+    "revenue_model": "Brand partnerships and sponsored content (including tourism board campaigns), TikTok Creator Rewards, Suneeday-brokered endorsements and branded series.",
+    "monetization_notes": "Featured in Macao Government Tourism Office (MGTO) campaign — a scripted TikTok drama series targeting the SEA market, demonstrating B2B branded content model at destination-marketing scale.",
+    "notable_series": [
+      {"title": "Love Between Time and Space", "note": "Indonesian title; 100M+ views, 1.4M interactions; co-starring Abi Albian"},
+      {"title": "Drama TikTok Indonesia: Aura Sekartika dan Bos Abi", "note": "Workplace boss-employee romantic drama"}
+    ],
+    "links": {
+      "website": "https://suneedaycreative.com",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@aurasekartika",
+        "https://www.instagram.com/suneedaycreative/"
+      ],
+      "news": [
+        "https://www.gov.mo/en/news/374637/",
+        "https://marketech-apac.com/macao-tourism-office-rolls-out-localised-tiktok-drama-series-to-deepen-southeast-asia-reach/"
+      ]
+    },
+    "summary": "Aura Sekartika is Indonesia's top female short-drama KOL with 3.1M TikTok followers. She produces serialized melodrama in Indonesian, frequently co-starring with Abi Albian. Their 'Love Between Time and Space' series exceeded 100M views. She is affiliated with Suneeday Creative, Indonesia's leading vertical drama agency (40+ channels, founded 2022), which brokers branded content deals including large-scale tourism campaigns. Revenue comes from brand partnerships, tourism campaigns, and TikTok's creator program.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.gov.mo/en/news/374637/",
+      "https://marketech-apac.com/macao-tourism-office-rolls-out-localised-tiktok-drama-series-to-deepen-southeast-asia-reach/",
+      "https://suneedaycreative.com/",
+      "https://www.tiktok.com/@aurasekartika"
+    ]
+  },
+  {
+    "username": "kendahllandreth",
+    "display_name": "Kendahl Landreth",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA (originally Los Angeles, CA; based in New York City)",
+    "founded_year": 2020,
+    "team_size_est": "1 (entirely self-produced)",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Solo self-filmed character comedy. Performs reenactments of her real mother 'Darla' — a liberal Midwestern mom — across serialized scenarios with seasonal and story arcs (coming out, meeting Kendahl's girlfriend, political neighbor confrontations, holiday episodes). Shoots on phone/camera; no crew. Listed on IMDB as actress, writer, and producer.",
+    "revenue_model": "TikTok Creator Rewards, brand partnerships, acting and writing credits.",
+    "monetization_notes": "Viral reach is substantial (one video on coming out to liberal parents exceeded 40M views). Commercial value comes from brand deals. No evidence of studio backing.",
+    "notable_series": [
+      {"title": "Darla series", "note": "Long-running recurring character — reenactments of her real Midwestern mom with serialized arcs spanning years; Darla meets girlfriend, Darla's first day of fall, Darla's Christmas, etc."}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@kendahllandreth",
+        "https://www.imdb.com/name/nm10171301/"
+      ],
+      "news": []
+    },
+    "summary": "Kendahl Landreth (b. August 4, 1999, Los Angeles) is an American solo TikTok creator with 3M followers best known for the long-running 'Darla' character — a recurring reenactment of her real liberal Midwestern mom across years of serialized episodes. One of TikTok's most consistent recurring-character drama-comedy formats, entirely self-produced. She is openly LGBTQ+, and many Darla episodes explore LGBTQ+ family dynamics. Revenue comes from brand deals and TikTok's creator program.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.famousbirthdays.com/people/kendahl-landreth.html",
+      "https://www.imdb.com/name/nm10171301/",
+      "https://www.tiktok.com/@kendahllandreth"
+    ]
+  },
+  {
+    "username": "aidramalabs_pulse0",
+    "display_name": "Shape of Desire",
+    "entity_type": "studio",
+    "parent_company": "909works (operator; exact legal entity unknown — contact: 909works.info@gmail.com)",
+    "ownership": "unknown",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "unknown",
+    "founded_year": "unknown",
+    "team_size_est": "unknown (small AI-content operation; no public staffing info)",
+    "num_creators_est": "Network of at least 3 sibling accounts: @aidramalabs_pulse0, @aidramalabs.daily (3.4M followers), @aidramalabs.live",
+    "is_ai_generated": "yes",
+    "production_model": "AI-generated serialized drama content. Produces silent or AI-voiced vertical drama episodes featuring AI-rendered characters. Stories are high-stakes romance melodrama (mafia boss, forced marriage, billionaire-romance themes). Operates a network of parallel accounts under the 'aidramalabs' brand, each hosting different series, as an account expansion strategy to multiply reach. Playlists maintained on YouTube. Contact email links to '909works' operator.",
+    "revenue_model": "TikTok Creator Rewards Program, brand collaboration deals (inquiries via 909works.info@gmail.com).",
+    "monetization_notes": "Account uses sequential naming convention (_pulse0, .daily, .live) suggesting planned network expansion. 'Shape of Desire' is the flagship series brand on _pulse0. No app, subscription, or paywall found — purely ad-revenue and creator fund model.",
+    "notable_series": [
+      {"title": "Shape of Desire", "note": "Flagship AI romance drama; protagonist Florence, a nurse caught in mafia romance; #MafiaRomance #ForcedMarriage tags"},
+      {"title": "The Tycoon's Captive Angel", "note": "Another series in the aidramalabs network"},
+      {"title": "The Witch Two Family", "note": "Another series title in the network"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@aidramalabs_pulse0",
+        "https://www.tiktok.com/@aidramalabs.daily",
+        "https://www.youtube.com/@aidramalabs_pulse/shorts"
+      ],
+      "news": []
+    },
+    "summary": "Shape of Desire (@aidramalabs_pulse0) is a TikTok AI-generated drama network with 2.7M followers, producing serialized romance melodrama with AI-rendered visuals and AI-generated storytelling. Operated under the '909works' brand (exact identity unknown — gmail-only contact). It is part of a sibling-account network (aidramalabs.daily at 3.4M followers, aidramalabs.live, etc.) using sequential naming as a reach-multiplication strategy. Content themes are mafia romance, forced marriage, billionaire tropes — typical of Chinese micro-drama conventions but delivered entirely through AI-generated visuals. Revenue is TikTok Creator Rewards plus brand deals.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@aidramalabs_pulse0",
+      "https://www.tiktok.com/@aidramalabs.daily",
+      "https://www.tokportal.com/tool/tiktok-profile-analytics-checker/aidramalabs.live",
+      "https://www.tiktok.com/discover/shape-of-desire-ai-video-drama"
+    ]
+  },
+  {
+    "username": "americanhighshorts",
+    "display_name": "American High Shorts",
+    "entity_type": "studio",
+    "parent_company": "American High (production company; founder Jeremy Garelick; initial investor Mickey Liddell of LD Entertainment)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "Private; initial investment from Mickey Liddell (LD Entertainment); $1M building acquisition by Jeremy Garelick in 2017. No known venture rounds.",
+    "country_hq": "USA (Liverpool, New York — former A.V. Zogg School building)",
+    "founded_year": 2017,
+    "team_size_est": "Small to mid-size (local college students employed; 6+ salaried recurring cast; writers room; 15+ videos/week output)",
+    "num_creators_est": "6 core recurring cast (Aidan Micho, Ryan Micho, Julia DiCesare, Luke Burke, Hyde Healy, Tommy Armstrong, Grace Reiter) + rotating contributors",
+    "is_ai_generated": "no",
+    "production_model": "Scripted ensemble comedy-drama with a salaried recurring cast and a writers' room. Operates from a converted former high school in Liverpool, NY. Produces 15+ videos per week. Closest analog to a traditional TV writers-room format on TikTok. Social content under 'American High Shorts' brand; film content under main 'American High' brand. Expanded into digital in 2022.",
+    "revenue_model": "Multi-stream: TikTok Creator Rewards and ad revenue; brand partnerships; film and TV production deals (Hulu 8-movie licensing deal; Netflix 28-episode 'Minimum Wage' order April 2026). Social media is both a standalone revenue source and a pipeline for scripted projects.",
+    "monetization_notes": "Won 2025 Webby Award (People's Voice, best comedy on social media). Netflix 'Minimum Wage' series (April 2026) is the first major adaptation of their short-form content. American High Shorts has 10B+ views and 6M+ followers across all channels. Georgia production hub opened 2025 at Trilith Studios.",
+    "notable_series": [
+      {"title": "Minimum Wage", "note": "Adapted to Netflix as 28-episode series announced April 2026; originated as TikTok short-form sketch series"},
+      {"title": "Ensemble high-school sketches", "note": "Core format: recurring cast in high-school and early-adult comedy-drama, 15+ videos/week"}
+    ],
+    "links": {
+      "website": "https://americanhigh.com",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/American_High_(company)",
+      "other_socials": [
+        "https://www.linkedin.com/company/american-high",
+        "https://www.linkedin.com/in/jeremy-garelick/"
+      ],
+      "news": [
+        "https://deadline.com/2025/09/american-high-opens-georgia-hub-trilith-studios-1236544513/",
+        "https://www.c21media.net/news/netflix-orders-workplace-series-from-gen-z-comedy-creator-group-american-high/",
+        "https://www.whats-on-netflix.com/news/american-high-shorts-minimum-wage-netflix-series/"
+      ]
+    },
+    "summary": "American High Shorts is the social media division of American High, a production company founded in 2017 by writer-director Jeremy Garelick. Operates from a former high school in Liverpool, NY. TikTok's closest equivalent to a traditional TV studio: salaried recurring cast of 6+, a writers' room, and 15+ videos/week. 10B+ views and 6M+ followers across channels. Won 2025 Webby Award for best comedy on social media. In April 2026, Netflix ordered a 28-episode series ('Minimum Wage') based on their short-form content — marking a significant pivot from social media to streaming. Georgia hub opened at Trilith Studios in 2025.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_High_(company)",
+      "https://americanhigh.com/about-us/",
+      "https://deadline.com/2025/09/american-high-opens-georgia-hub-trilith-studios-1236544513/",
+      "https://www.c21media.net/news/netflix-orders-workplace-series-from-gen-z-comedy-creator-group-american-high/",
+      "https://www.thepanthernewspaper.org/features/production-company-american-high-creates-content-from-shared-high-school-college-experiences/"
+    ]
+  },
+  {
+    "username": "flextv_dramaroom",
+    "display_name": "FlexTV Drama Room",
+    "entity_type": "platform_app",
+    "parent_company": "Mega Matrix Inc. (NYSE American: MPU) via subsidiary Yuder Pte. Ltd. → FunVerse Holding Ltd.",
+    "ownership": "public",
+    "stock_ticker": "MPU (NYSE American)",
+    "funding": "Acquired — no independent funding rounds. Mega Matrix (MPU) acquired 60% of FunVerse Jan 2024, completed 100% acquisition Aug 2024. MPU is a publicly traded Singapore-headquartered holding company.",
+    "country_hq": "Singapore (Yuder Pte. Ltd. / operational HQ); content production primarily China",
+    "founded_year": "unknown (platform acquired by Mega Matrix in 2024; platform preceded acquisition)",
+    "team_size_est": "unknown",
+    "num_creators_est": "968 short dramas on platform; 10,500+ multi-language titles across 16 languages; 200+ countries",
+    "is_ai_generated": "partial",
+    "production_model": "Chinese live-action short-drama productions localized to English and 15+ other languages using AI dubbing (All Voice Lab tools; scaled from 10 to 100 episodes/day localized). Also produces original content shot in the USA with non-Chinese actors for more authentic Western appeal. TikTok account (@flextv_dramaroom) serves as a free-preview funnel driving app downloads and paid unlocks.",
+    "revenue_model": "App-based pay-per-episode and subscription model. Free episodes on TikTok drive app installs; remaining episodes locked behind in-app purchase. Competes directly with ReelShort and DramaBox.",
+    "monetization_notes": "Mega Matrix posted $26.1M revenue for FY2025. Awarded 'TOP 10 National Micro-Short Drama Overseas Platforms' at 14th China International New Media Short Film Festival (co-hosted by China's NRTA, Feb 2025). Partnership with Telkomsel (Indonesia) for micro-drama expansion into SE Asia.",
+    "notable_series": [
+      {"title": "Multiple Chinese-produced dramas localized to English", "note": "No single flagship title; catalog-first strategy with 968 dramas"},
+      {"title": "US-produced originals", "note": "FlexTV began filming some productions in USA with non-Chinese actors for authentically Western content"}
+    ],
+    "links": {
+      "website": "https://a.flextv.cc",
+      "app_store": "https://play.google.com/store/apps/details?id=com.aytech.flextv",
+      "wikipedia": null,
+      "other_socials": ["https://www.tiktok.com/@flextv_dramaroom"],
+      "news": [
+        "https://www.prnewswire.com/news-releases/mega-matrix-corp-announces-completion-of-acquisition-of-the-parent-of-flextv-a-short-drama-streaming-platform-302224261.html",
+        "https://www.nasdaq.com/press-release/mpu-flextv-awarded-top-10-national-micro-short-drama-overseas-platforms-14th-china",
+        "https://technologyreview.com/2024/02/27/1088980/chinese-short-drama-tiktok-flextv/",
+        "https://www.allvoicelab.com/blog/flextv-scaled-multilingual-content-production-with-allvoicelab"
+      ]
+    },
+    "summary": "FlexTV is a Chinese-backed short-drama streaming platform owned by Mega Matrix Inc. (NYSE: MPU, Singapore-HQ) via its subsidiary Yuder Pte. Ltd. It operates a catalog of 968+ short dramas in 16 languages across 200+ countries. The TikTok account (@flextv_dramaroom, 2.5M followers) acts as a discovery channel for the paid app. Business model is pay-per-episode and subscription (competing with ReelShort/DramaBox). Production is primarily Chinese live-action content AI-dubbed to English; some productions filmed in the USA. FY2025 revenue was $26.1M. AI dubbing tools scaled localization 10x.",
+    "confidence": "high",
+    "sources": [
+      "https://www.prnewswire.com/news-releases/mega-matrix-corp-announces-completion-of-acquisition-of-the-parent-of-flextv-a-short-drama-streaming-platform-302224261.html",
+      "https://www.nasdaq.com/press-release/mpu-flextv-awarded-top-10-national-micro-short-drama-overseas-platforms-14th-china",
+      "https://tracxn.com/d/companies/flextv/__5To9TwTmFYAR1ZIPVMKks45vsq0wJyLGP6IlkIEQW7M",
+      "https://www.stocktitan.net/news/MPU/",
+      "https://www.allvoicelab.com/blog/flextv-scaled-multilingual-content-production-with-allvoicelab"
+    ]
+  },
+  {
+    "username": "markelly.oliveira",
+    "display_name": "Markelly Oliveira",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Brazil (born Ilicínea, Minas Gerais; based in São Paulo)",
+    "founded_year": 2021,
+    "team_size_est": "1 (writes, directs, edits, and acts herself; occasionally casts others)",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Entirely self-produced vertical melodrama mini-series (novelinhas). Writes scripts, directs scenes, edits video, and acts — solo operation. Primary platform is Kwai (Chinese short-video app, strong in Brazil), with TikTok as secondary. Pioneer of the Brazilian 'novelinhas verticais' format. Participates in Kwai's TeleKwai original content program.",
+    "revenue_model": "Kwai TeleKwai program revenue sharing, TikTok Creator Rewards, brand partnerships, sponsorships.",
+    "monetization_notes": "9.8M Kwai followers / 195.6M Kwai likes (primary platform); 2.4M TikTok followers; 10.5M Kwai. Videos routinely exceed 1M–22M views on Kwai. Kwai's TeleKwai program launched in Brazil in 2022, empowering amateur creators with revenue sharing for original mini-novelas. She is widely cited in Brazilian press as the pioneer figure of the format. Was mentioned as a potential 'A Fazenda 15' (Brazilian reality TV) contestant in 2023.",
+    "notable_series": [
+      {"title": "Markelly em Ação", "note": "Her main content channel; novelinhas with dramatic twists and melodrama; viral gender-reveal humiliation story reached 22M views on Kwai"},
+      {"title": "Fernanda Montenegro do Kwai series", "note": "Nickname given to her by Brazilian press for her acting quality in mini-novellas; 4+ notable mini-series profiled in press"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": "https://pt.wikipedia.org/wiki/Markelly_Oliveira",
+      "other_socials": [
+        "https://www.tiktok.com/@markelly.oliveira"
+      ],
+      "news": [
+        "https://www.terra.com.br/byte/por-que-mininovelas-criadas-no-app-kwai-deram-tao-certo-no-brasil,0f8cd079eca235a3c1ffb617b2a63a47h6wxz365.html",
+        "https://remador.com.br/fernanda-montenegro-do-kwai-conheca-quatro-mininovelas-de-markelly-oliveira/",
+        "https://www.terra.com.br/diversao/entre-telas/novelinhas-criadores-de-conteudo-produzem-series-inteiras-nas-redes-sociais,e7fa4c7ae54f48988f6ce0528a3516d09hciek6v.html"
+      ]
+    },
+    "summary": "Markelly Oliveira (b. ~1995/1996, Ilicínea, MG, Brazil) is the pioneer of Brazil's 'novelinhas verticais' format. Former Faustão show dancer and Gaviões da Fiel muse who pivoted to self-produced mini-soap-operas on Kwai starting late 2021. She writes, directs, edits, and acts solo. 9.8M Kwai followers / 2.4M TikTok followers. Videos regularly exceed millions of views. Brazilian press dubbed her the 'Fernanda Montenegro do Kwai.' The TeleKwai program (Kwai's original content initiative launched 2022) was built around creators like her. She represents the self-made, artisan model of vertical drama.",
+    "confidence": "medium",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Markelly_Oliveira",
+      "https://www.terra.com.br/byte/por-que-mininovelas-criadas-no-app-kwai-deram-tao-certo-no-brasil,0f8cd079eca235a3c1ffb617b2a63a47h6wxz365.html",
+      "https://remador.com.br/fernanda-montenegro-do-kwai-conheca-quatro-mininovelas-de-markelly-oliveira/"
+    ]
+  },
+  {
+    "username": "itscaitlinhello",
+    "display_name": "Caitlin Reilly",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA (Los Angeles, CA — Hancock Park neighborhood)",
+    "founded_year": 2020,
+    "team_size_est": "1 (entirely self-produced)",
+    "num_creators_est": "1",
+    "is_ai_generated": "no",
+    "production_model": "Solo self-filmed character comedy. Performs impressions of hyper-specific 'hateable' archetypes (WASP moms, passive-aggressive coworkers, Alpha bros, salon moms). Low-budget phone-filmed videos. No writers' room or crew. Trained actress (American Academy of Dramatic Arts, graduated 2010). Signed with WME following viral TikTok success.",
+    "revenue_model": "Brand partnerships, TikTok Creator Rewards, acting roles (HBO, Netflix, streaming), podcast hosting.",
+    "monetization_notes": "TikTok virality directly led to WME signing and major acting roles: HBO Hacks (Season 2, 2022, recurring role as network exec Jessica); Netflix Dead Boy Detectives (2024, sprite character); Netflix Wednesday podcast host (2025). Father is John Reilly, longtime General Hospital actor. She appeared on General Hospital herself in a tribute episode to her late father (2021). Engaged April 2025, married September 2025.",
+    "notable_series": [
+      {"title": "WASP Mom", "note": "One of her earliest viral characters; established her archetype-comedy format"},
+      {"title": "The Coworker You Hate on Zoom", "note": "Early viral hit during pandemic (2020)"},
+      {"title": "Recurring character universe", "note": "Ongoing satirical character archetypes with audience-recognized personas; not a traditional serialized story"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Caitlin_Reilly",
+      "other_socials": [
+        "https://www.tiktok.com/@itscaitlinhello",
+        "https://www.imdb.com/name/nm10171301/"
+      ],
+      "news": [
+        "https://variety.com/2021/tv/news/general-hospital-john-reilly-tribute-caitlin-reilly-casting-1234951545/"
+      ]
+    },
+    "summary": "Caitlin Reilly (b. September 12, 1989, Los Angeles) is an American actress and comedian with 2.3M TikTok followers, known for character-based satirical impressions of recognizable social archetypes. Graduate of the American Academy of Dramatic Arts (2010). Began TikTok during 2020 pandemic; went viral immediately. WME signed her, leading to HBO Hacks (recurring role), Netflix Dead Boy Detectives, and Netflix Wednesday podcast hosting. Daughter of late General Hospital actor John Reilly. Revenue spans TikTok creator monetization, brand deals, and a growing acting career. Her TikTok is a character comedy showcase rather than a serialized drama in the traditional sense.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caitlin_Reilly",
+      "https://variety.com/2021/tv/news/general-hospital-john-reilly-tribute-caitlin-reilly-casting-1234951545/"
+    ]
+  },
+  {
+    "username": "la1_tve",
+    "display_name": "La 1 (RTVE Spain)",
+    "entity_type": "broadcaster",
+    "parent_company": "Radiotelevisión Española (RTVE) — Spanish state-owned public broadcaster",
+    "ownership": "public",
+    "stock_ticker": null,
+    "funding": "State funded: ~€1.22B annual budget (2025 allocation), sourced from Spanish General State Budget + levy on private broadcasters (3%) and telecoms (0.9%). No advertising since 2010.",
+    "country_hq": "Spain (Madrid — RTVE HQ at Prado del Rey, Pozuelo de Alarcón)",
+    "founded_year": 1956,
+    "team_size_est": "~6,700 employees (RTVE total as of Jan 2026)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Traditional broadcast television content repurposed as TikTok clips. La 1 is a generalist channel; TikTok account posts highlights from telenovelas, drama series, news, entertainment, and promotional content. No original vertical short-form drama production specifically for TikTok.",
+    "revenue_model": "RTVE has no advertising revenue (banned since 2010 RTVE Financing Act). La 1's TikTok presence is a distribution and audience engagement channel, not a monetization channel. Funded entirely by state subsidy and the private-sector levy.",
+    "monetization_notes": "La 1 is the second most-watched TV channel in Spain; only nationwide channel in 4K. RTVE ranks third in Spanish audiovisual market by audience. TikTok presence (2.3M followers, 132.3M likes) is for audience extension and younger demographics, not revenue. Represents traditional broadcast sector's engagement with vertical/short format.",
+    "notable_series": [
+      {"title": "La 1 programming clips", "note": "Repurposed highlights from La 1's existing broadcast schedule: drama, novelas, entertainment, news"},
+      {"title": "Spanish telenovela/drama highlights", "note": "Promotes La 1 primetime drama productions to TikTok audience"}
+    ],
+    "links": {
+      "website": "https://www.rtve.es/television/la1/",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/La_1_(Spanish_TV_channel)",
+      "other_socials": [
+        "https://www.tiktok.com/@la1_tve",
+        "https://www.tiktok.com/@rtvenoticias"
+      ],
+      "news": [
+        "https://en.wikipedia.org/wiki/RTVE",
+        "https://en.wikipedia.org/wiki/Televisi%C3%B3n_Espa%C3%B1ola"
+      ]
+    },
+    "summary": "La 1 is Spain's flagship public TV channel, operated by RTVE (Radiotelevisión Española), the state-owned broadcaster founded in 1956. The TikTok account (@la1_tve, 2.3M followers, 132.3M likes) repurposes highlights from La 1's broadcast schedule — drama, telenovelas, entertainment — to extend reach to younger audiences. There is no original short-form drama production for TikTok; the account is a promotional distribution channel. RTVE's €1.22B annual budget is state-funded (no advertising since 2010). Around 6,700 employees total. Represents the traditional broadcast incumbents using TikTok purely for audience extension.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RTVE",
+      "https://en.wikipedia.org/wiki/La_1_(Spanish_TV_channel)",
+      "https://en.wikipedia.org/wiki/Televisi%C3%B3n_Espa%C3%B1ola",
+      "https://www.tiktok.com/@la1_tve"
+    ]
+  },
+  {
+    "username": "bomanizer",
+    "display_name": "Boman Martinez-Reid",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Canada (Mississauga, Ontario; based in Toronto)",
+    "founded_year": 2019,
+    "team_size_est": "1–3 (self-produced; occasional collaborators including recurring cast members Eden and Alyssa; PR via Shore Fire Media)",
+    "num_creators_est": "1 (solo creator, plays all roles himself)",
+    "is_ai_generated": "no",
+    "production_model": "Solo drag-parody mockumentary format. Martinez-Reid plays all roles himself using wigs, costumes, and drag makeup. Parodies reality TV (Kardashians, Real Housewives) with recurring characters and episodic arcs. Produces high-production-value parody trailers, theme songs, and multi-episode arcs. Studied radio and television arts at Toronto Metropolitan University (formerly Ryerson). Also works with The Gag, Comedy Central's LGBTQ+ comedy platform.",
+    "revenue_model": "TikTok Creator Rewards, brand partnerships, television deal (Crave/Bell Media), Roku streaming.",
+    "monetization_notes": "Made For TV (Crave Original, 6 episodes, premiered July 12, 2024; also on Roku) is a major TV crossover. Created by Canadian Comedy Award-winning comedian Natalie Metcalfe; produced by Alibi Entertainment in association with Bell Media. 150M+ views on 'The Bodashians' across TikTok and Instagram. Named on TikTok's inaugural Discover List. First-runner-up in Now magazine's Best of Toronto reader poll. Appeared on Canada's Drag Race Season 2 as celebrity contestant.",
+    "notable_series": [
+      {"title": "The Bodashians", "note": "Kardashian/Real Housewives spoof; 150M+ views across TikTok and Instagram; plays all characters with wigs and drag makeup; has produced trailers, theme song, and episodic arcs"},
+      {"title": "Made For TV with Boman Martinez-Reid", "note": "6-episode mockumentary on Crave (Bell Media Canada), premiered July 12, 2024; also on Roku; explores various TV genres with celebrity advisors"}
+    ],
+    "links": {
+      "website": "https://shorefire.com/roster/boman-martinez-reid",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Boman_Martinez-Reid",
+      "other_socials": [
+        "https://www.tiktok.com/@bomanizer"
+      ],
+      "news": [
+        "https://www.bellmedia.ca/the-lede/press/bomanizer-ventures-into-television-with-new-crave-original-series-made-for-tv-with-boman-martinez-reid-streaming-july-12/",
+        "https://nowtoronto.com/lifestyle/a-love-letter-to-reality-tv-toronto-tiktok-star-boman-martinez-reid-spills-on-his-new-crave-series/",
+        "https://www.hollywoodreporter.com/tv/tv-features/boman-martinez-reid-the-bodashians-influencers-reality-tv-1236077815/",
+        "https://www.theglobeandmail.com/arts/article-tiktok-turned-tv-star-boman-martinez-reid-is-living-the-dream/"
+      ]
+    },
+    "summary": "Boman Martinez-Reid (b. January 10, 1998, Mississauga, Ontario, Canada) is a Canadian LGBTQ+ creator of Jamaican-Canadian and Spanish-Canadian heritage with 2.2M TikTok followers. Known as 'Bomanizer,' he plays all characters himself in drag-parody reality TV spoofs. 'The Bodashians' series (Kardashian/Real Housewives parody) has 150M+ views. He studied radio and television arts at Toronto Metropolitan University. Pivoted to television with 'Made For TV' (Crave/Bell Media, 6 episodes, July 2024; also Roku). Works with Comedy Central's LGBTQ+ platform The Gag. PR via Shore Fire Media. Revenue spans TikTok creator programs, brand deals, and TV production.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boman_Martinez-Reid",
+      "https://www.bellmedia.ca/the-lede/press/bomanizer-ventures-into-television-with-new-crave-original-series-made-for-tv-with-boman-martinez-reid-streaming-july-12/",
+      "https://shorefire.com/roster/boman-martinez-reid/bio",
+      "https://www.hollywoodreporter.com/tv/tv-features/boman-martinez-reid-the-bodashians-influencers-reality-tv-1236077815/"
+    ]
+  }
+]

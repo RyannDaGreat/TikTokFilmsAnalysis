@@ -1,0 +1,408 @@
+[
+  {
+    "username": "sweetdrama_stardusttv",
+    "display_name": "StardustTV Sweet Drama",
+    "entity_type": "network_subaccount",
+    "parent_company": "Hongxing Media Co., Limited (operating entity); Jiangxi Xiuyuan Qiusuo Network Technology Co., Ltd. (registered parent)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "China",
+    "founded_year": null,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "partial",
+    "production_model": "Chinese short drama platform publishing AI-assisted and traditional live-action series clips to TikTok as top-of-funnel marketing for the StardustTV app. Content produced by internal teams in China.",
+    "revenue_model": "Freemium app model: TikTok clips are free teasers; full series locked behind subscription or per-episode coin purchases inside the StardustTV app.",
+    "monetization_notes": "App available on iOS (Hongxing Media Co., Limited as publisher) and Google Play (package: com.shdj.test). Platform promotes AI-assisted production for larger scenes and action sequences. EngageLab (a subsidiary of Aurora Mobile/NASDAQ:JG) provides push notification infrastructure, confirming the app's global user engagement strategy.",
+    "notable_series": [
+      {"title": "Forget the Heir, I Want the Throne", "note": "Billionaire/CEO revenge arc; high TikTok engagement"},
+      {"title": "Push Me Off, I'll Ruin You Live", "note": "CEO storyline; consistently high engagement on the sub-account"}
+    ],
+    "links": {
+      "website": "https://www.stardusttv.net",
+      "app_store": "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "wikipedia": null,
+      "other_socials": ["https://www.instagram.com/stardusttvapp/", "https://www.youtube.com/@StardustTVapp"],
+      "news": ["https://www.engagelab.com/blog/partners-with-stardust-tv"]
+    },
+    "summary": "StardustTV Sweet Drama is a TikTok sub-account of StardustTV, a Chinese short drama streaming platform published by Hongxing Media Co., Limited (parent: Jiangxi Xiuyuan Qiusuo Network Technology Co., Ltd.). TikTok clips of billionaire/CEO/revenge romance dramas drive viewers to the StardustTV app, where content is monetized via subscriptions and coin purchases. The platform uses AI-assisted production for some content. Multiple TikTok sub-accounts exist under the StardustTV brand (e.g., @stardusttv_magicdramas, @daily_drama_stardusttv), all funneling to the same app.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.stardusttv.net/",
+      "https://apps.apple.com/us/app/stardusttv-short-drama-movie/id6502377927",
+      "https://www.engagelab.com/blog/partners-with-stardust-tv",
+      "https://zhll.com/dir/2867.html",
+      "https://play.google.com/store/apps/details?id=com.shdj.test&hl=en"
+    ]
+  },
+  {
+    "username": "taryndelaniesmith",
+    "display_name": "Taryn Delanie Smith",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA",
+    "founded_year": null,
+    "team_size_est": null,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo writer, performer, and actress creating original scripted TikTok character sketches. Self-produces recurring serialized universes (same characters, ongoing storylines, cliffhanger-style episodic structure) shot on minimal production budgets.",
+    "revenue_model": "TikTok brand partnerships, TV/streaming appearance fees, podcast co-hosting, pageant platform work",
+    "monetization_notes": "Hosts 'Influenced' talk show on Prime Video (Hello Sunshine production — Reese Witherspoon's company). Co-hosts 'We're Your Girls' podcast. TV credits include Harlem (Amazon, 2021). Named to TikTok's 2026 Discover List. Married to Alec Castillo (personal trainer/business owner) since July 2024. Born Sept 23, 1996. Education: BS Communication + MS International Communication & Intercultural Studies, St. John's University.",
+    "notable_series": [
+      {"title": "Denise: Heaven's Receptionist", "note": "Viral afterlife deadpan comedy; debuted March 2023, topped 37M views; Denise fields absurd afterlife inquiries"},
+      {"title": "Tammy the Vengeful Ghost", "note": "Follow-up recurring character in the same afterlife universe"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Taryn_Delanie_Smith",
+      "other_socials": [],
+      "news": [
+        "https://abc7ny.com/post/former-miss-new-york-taryn-delanie-smith-becomes-tiktok-sensation-heavens-receptionist-denise/15133355/",
+        "https://www.npr.org/2023/05/18/1176390628/taryn-delanie-smith-tiktok-miss-new-york-heaven-receptionist-denise"
+      ]
+    },
+    "summary": "Taryn Delanie Smith (b. Sept 23, 1996, Seattle) is a New York-based comedian, actress, and content creator. Former Miss New York 2022 and Miss America 2023 first runner-up. Rose to fame through TikTok character 'Denise,' a deadpan receptionist at Heaven's front desk, which debuted March 2023 and went viral with 37M+ views. Also plays Tammy the Vengeful Ghost in the same universe. Named to TikTok's 2026 Discover List. Hosts 'Influenced' on Prime Video (Hello Sunshine). Revenue from brand deals, TV fees, and podcast. Fully independent solo creator.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Taryn_Delanie_Smith",
+      "https://abc7ny.com/post/former-miss-new-york-taryn-delanie-smith-becomes-tiktok-sensation-heavens-receptionist-denise/15133355/",
+      "https://www.npr.org/2023/05/18/1176390628/taryn-delanie-smith-tiktok-miss-new-york-heaven-receptionist-denise"
+    ]
+  },
+  {
+    "username": "aidramalabs.anime",
+    "display_name": "AnimeFlux Daily",
+    "entity_type": "studio",
+    "parent_company": "909works (unverified; known only via contact email 909works.info@gmail.com)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown",
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "yes",
+    "production_model": "Fully AI-generated anime-style short drama series. AI visuals + AI voice acting via @fish.audio. Posts daily to a network of 6+ TikTok accounts under the 'aidramalabs' brand umbrella.",
+    "revenue_model": "TikTok Creator Fund; brand partnerships; possibly licensing AI-generated content to short drama platforms",
+    "monetization_notes": "Network of 6+ TikTok accounts all contactable via 909works.info@gmail.com: @aidramalabs.daily (3.4M followers), @aidramalabs_anime2 (3.5M), @aidramalabs_pulse0 (2.7M), @aidramalabs.pulse (2M), @aidramalabs.live (591K), @aidramalabs.anime (1.4M). Combined follower count exceeds 12M across the network. Corporate identity of '909works' is essentially opaque — no verified website, no public registration, no named founders. The 909works.net domain belongs to an unrelated Japanese indie game studio (Shuhei Miyazawa).",
+    "notable_series": [
+      {"title": "The God Protocol", "note": "Serialized AI sci-fi anime drama; an AI promises the protagonist wealth at the cost of human civilization; flagship series for the account"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@aidramalabs.daily",
+        "https://www.tiktok.com/@aidramalabs_pulse0",
+        "https://www.tiktok.com/@aidramalabs.pulse"
+      ],
+      "news": []
+    },
+    "summary": "AnimeFlux Daily (@aidramalabs.anime) is the flagship account of the 'aidramalabs' network — a fully AI-generated anime short drama operation with 6+ TikTok channels totaling 12M+ combined followers. All content is AI-generated (visuals + voice via fish.audio). The network operates under the name '909works' but this entity has no verifiable corporate footprint — only a Gmail contact address is publicly known. Country of origin, founders, and funding are all unknown. The largest network of AI-generated anime drama content on TikTok by follower count.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@aidramalabs.anime",
+      "https://www.tokportal.com/passport/aidramalabs.live",
+      "https://www.tokportal.com/passport/aidramalabs_anime2",
+      "https://games.909works.net/profile/"
+    ]
+  },
+  {
+    "username": "dreameshort_romance",
+    "display_name": "DreameShort Romance",
+    "entity_type": "platform_app",
+    "parent_company": "Stary Pte. Ltd. (via operating subsidiary CRATER PTE. LTD.)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "unknown (private company; no disclosed rounds found)",
+    "country_hq": "Singapore",
+    "founded_year": 2018,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Platform account promoting licensed live-action short drama series sourced from multiple producers. Episodes run 1-5 minutes. Free clip-based TikTok presence funnels viewers to the DreameShort app for full-series access.",
+    "revenue_model": "App subscriptions + in-app coin purchases to unlock episodes; TikTok channel serves as top-of-funnel marketing",
+    "monetization_notes": "DreameShort (package: com.stary.dreamshort) is developed by CRATER PTE. LTD. (Singapore, inc. Oct 2020), affiliated with STARY PTE. LTD. (founded 2018 by Alan Fu). Support email: support-dreame@stary.com. Stary's broader ecosystem includes Dreame web novel platform (100M+ users, 200+ countries), Allnovel, FervorFlicks, Wehear, FicFun, Starynovel, Ringdom, and localized apps in Indonesian, Spanish, Filipino, and Portuguese. DreameShort app: 4.5M downloads, ~17K/day. Featured in TikTok Minis as Dreame content supplier.",
+    "notable_series": [
+      {"title": "Her Triplet Alphas", "note": "Paranormal romance / alpha werewolf genre"},
+      {"title": "Mafia King's Missing Wife Back With Twins", "note": "Mafia drama"},
+      {"title": "CEO's Kansas Sweetheart", "note": "CEO romance"},
+      {"title": "The Price of Letting Go", "note": "Dramatic romance"}
+    ],
+    "links": {
+      "website": "https://www.dreameshort.com",
+      "app_store": "https://apps.apple.com/us/app/dreameshort-drama-tv/id6462846884",
+      "wikipedia": null,
+      "other_socials": [],
+      "news": []
+    },
+    "summary": "DreameShort Romance is the TikTok marketing channel for DreameShort, a short-form drama streaming app operated by CRATER PTE. LTD. within the Stary Pte. Ltd. ecosystem (founded 2018, Singapore, CEO: Alan Fu). Stary's flagship product is the Dreame web novel app (100M+ users). DreameShort extends that IP into video, launched December 2023, with 4.5M downloads. The TikTok account (@dreameshort_romance) promotes licensed dramas across billionaire romance, werewolf/alpha, and mafia genres, monetizing via app subscriptions and coin unlocks.",
+    "confidence": "high",
+    "sources": [
+      "https://www.dreameshort.com/en/about",
+      "https://www.stary.ltd/brand/",
+      "https://sgpgrid.com/company-details/crater-pte-ltd",
+      "https://play.google.com/store/apps/details?id=com.stary.dreamshort&hl=en",
+      "https://medium.com/streetlib/press-release-streetlib-partners-with-singapores-stary-mobile-reading-apps-dreame-and-ficfun-to-5858101150e0"
+    ]
+  },
+  {
+    "username": "emmakotos",
+    "display_name": "Emma Kotos",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA",
+    "founded_year": null,
+    "team_size_est": null,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Actress/model appearing in vertical short drama productions for ReelShort and NetShort platforms; maintains personal TikTok and Instagram for modeling brand, sponsorships, and driving platform traffic",
+    "revenue_model": "Acting fees from short drama platforms (ReelShort, NetShort) + modeling contracts + brand sponsorships + OnlyFans subscriptions + TikTok/Instagram creator income",
+    "monetization_notes": "Diversified income across acting (vertical drama leads), traditional modeling (Honey Birdette, For Love & Lemons, Yandy, Shein, Tiger Mist), social media brand deals (1.3M Instagram followers), and subscription content. Also has mainstream TV credits: Bookie (HBO, 2023, alongside Sebastian Maniscalco) and Euphoria S3 (HBO, Sam Levinson). Estimated net worth $500K–$1.5M. Born July 4, 1998; began modeling at 17. Studied at University of the West of England.",
+    "notable_series": [
+      {"title": "Pregnant by my Ex's Dad", "note": "ReelShort; launched June 1, 2024; 38M+ views, 53 episodes; Emma plays Brooklyn"},
+      {"title": "The Alpha's Accidental Mate", "note": "ReelShort; launched July 18, 2024; Emma plays Isabella Cross"},
+      {"title": "Too Late to Say I Love You", "note": "ReelShort; Emma plays Caitlin"},
+      {"title": "I Wish It Weren't You", "note": "NetShort exclusive"}
+    ],
+    "links": {
+      "website": "https://www.emmakotos.com",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.instagram.com/emmakotos/"],
+      "news": [
+        "https://www.reelshort.com/fandom/reelshort-actress-emma-kotos-01-6/",
+        "https://www.imdb.com/name/nm14515798/"
+      ]
+    },
+    "summary": "Emma Kotos (b. July 4, 1998, Seattle) is an American actress, lingerie model, and influencer who pivoted into vertical short drama from 2024, working primarily with ReelShort (4 series) and NetShort. Her ReelShort debut 'Pregnant by my Ex's Dad' reached 38M+ views. She balances short drama acting with mainstream TV (Bookie, Euphoria S3) and a large modeling/influencer business (1.3M Instagram followers, OnlyFans, brand deals with major lingerie brands). A solo creator monetizing across multiple verticals simultaneously.",
+    "confidence": "high",
+    "sources": [
+      "https://www.reelshort.com/fandom/reelshort-actress-emma-kotos-01-6/",
+      "https://www.imdb.com/name/nm14515798/",
+      "https://www.emmakotos.com/",
+      "https://biographlifes.com/emma-kotos-biography-net-worth-age-relationships-and-family/"
+    ]
+  },
+  {
+    "username": "viennaayla",
+    "display_name": "Vienna Ayla",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA",
+    "founded_year": null,
+    "team_size_est": null,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Solo writer, director, and actress creating original recurring character sketch series for TikTok. Each series has an ongoing narrative, recurring supporting cast, and cliffhanger-style episode endings. Self-produced on minimal budget.",
+    "revenue_model": "TikTok/Instagram brand partnerships, modeling contracts, acting roles (film/TV/theatre/commercials)",
+    "monetization_notes": "Theatre-trained (Wesleyan University, BA Theatre). Italian heritage, raised in downtown Manhattan. Began TikTok February 2020 when COVID-19 closed theatre. Estimated net worth ~$500K. Has shot first traditional commercial. Aspires to film/TV/theatre work alongside social content. Input file lists display name 'Vienna Nayla' but all verified public sources confirm her name is Vienna Ayla.",
+    "notable_series": [
+      {"title": "The Personality Hire", "note": "Viral workplace comedy character; recurring office cast (Paige, Caroline); instantly recognizable 'personality hire' archetype"},
+      {"title": "Mob Boss's Wife", "note": "Ongoing mob drama character series"},
+      {"title": "Ride-or-Die Friend", "note": "Serialized friendship drama with ongoing stakes"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": ["https://www.instagram.com/viennaayla/", "https://www.imdb.com/name/nm12872815/"],
+      "news": [
+        "https://www.dazeddigital.com/life-culture/article/62146/1/vienna-ayla-tiktok-interview-leading-the-theatre-kid-renaissance"
+      ]
+    },
+    "summary": "Vienna Ayla (@viennaayla) is a New York-based writer, director, and actress who creates original serialized character sketch series on TikTok — entirely solo. A Wesleyan University theatre graduate, she began TikTok in February 2020 when COVID cancelled her stage work. Known for 'The Personality Hire' (viral workplace comedy), her mob boss's wife, and theatre kid characters — each has a recurring cast and serialized stakes. Revenue from TikTok/Instagram brand deals, modeling, and acting. Note: input.json lists display name 'Vienna Nayla' but all public records confirm the name is Vienna Ayla.",
+    "confidence": "high",
+    "sources": [
+      "https://www.dazeddigital.com/life-culture/article/62146/1/vienna-ayla-tiktok-interview-leading-the-theatre-kid-renaissance",
+      "https://www.imdb.com/name/nm12872815/",
+      "https://www.thecityceleb.com/biography/celebrity/actress/vienna-ayla-biography-ethnicity-parents-instagram-age-net-worth-boyfriend-movies-awards-religion/"
+    ]
+  },
+  {
+    "username": "vixmicrooficial",
+    "display_name": "ViX MicrO",
+    "entity_type": "network_subaccount",
+    "parent_company": "TelevisaUnivision",
+    "ownership": "subsidiary",
+    "stock_ticker": "TV (NYSE) — Grupo Televisa (~45% stake in TelevisaUnivision); TLEVISA CPO (Mexican Stock Exchange). TelevisaUnivision itself is private.",
+    "funding": "unknown (TelevisaUnivision is a private JV between Grupo Televisa and US investors Searchlight Capital + ForgeLight)",
+    "country_hq": "Mexico / USA (TelevisaUnivision HQ: Mexico City and New York)",
+    "founded_year": 2022,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Professional production of original Spanish-language vertical micro-dramas; 90-second episodes shot vertically for mobile; social-first distribution: trailers + first 5 episodes free on TikTok, Instagram, YouTube, Facebook; full series from episode 6 available on ViX app",
+    "revenue_model": "Hybrid: ad-supported free social distribution (episodes 1-5) + ViX app subscription revenue (full series); advertising; international licensing",
+    "monetization_notes": "TelevisaUnivision formed 2022 via merger of Grupo Televisa (Mexico) and Univision (USA). ViX Micro launched July 2025 as dedicated micro-drama vertical. During testing period: 80+ titles produced, 900M+ social views. On pace for 40 original microseries by end 2025, scaling to 100 by end 2026, 300+ total planned. ViX platform: 50M+ monthly active users by mid-2024. May 2025: Disney+ partnership announced. Target: 6M daily ViX users, 80M+ minutes/day playback. 'Acábame' hit 4M views in first week. Account has 32.3M total TikTok likes.",
+    "notable_series": [
+      {"title": "Acábame", "note": "Flagship launch series; 4M views in first week"},
+      {"title": "Multiple series in pipeline", "note": "40 microseries planned by end 2025; genres span telenovela-inspired romance, drama, comedy"}
+    ],
+    "links": {
+      "website": "https://vix.com",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Vix_(streaming_service)",
+      "other_socials": [],
+      "news": [
+        "https://corporate.televisaunivision.com/press/2025/07/21/microdramas/",
+        "https://www.adweek.com/convergent-tv/televisaunivision-debuts-vix-microdramas/",
+        "https://www.streamtvinsider.com/content/look-televisaunivisions-foray-microdramas-vix"
+      ]
+    },
+    "summary": "ViX MicrO (@vixmicrooficial) is TelevisaUnivision's dedicated TikTok account for its vertical micro-drama format, launched July 2025. TelevisaUnivision is a private company jointly controlled by Grupo Televisa (NYSE: TV, ~45%) and US financial investors. The social-first distribution model gives away episodes 1-5 free on all major social platforms, then funnels viewers to the ViX subscription app from episode 6. Applying decades of telenovela expertise to mobile-native formats. Plans 300+ total microdramas; scaling aggressively to 100 titles by end 2026.",
+    "confidence": "high",
+    "sources": [
+      "https://corporate.televisaunivision.com/press/2025/07/21/microdramas/",
+      "https://www.adweek.com/convergent-tv/televisaunivision-debuts-vix-microdramas/",
+      "https://en.wikipedia.org/wiki/Vix_(streaming_service)",
+      "https://www.streamtvinsider.com/content/look-televisaunivisions-foray-microdramas-vix",
+      "https://cveintiuno.com/televisaunivision-revela-planes-de-producir-hasta-300-microdramas-tras-el-lanzamiento-oficial-de-vix-micro/"
+    ]
+  },
+  {
+    "username": "yeah1phimviet",
+    "display_name": "YeaH1 Phim Việt",
+    "entity_type": "broadcaster",
+    "parent_company": "YeaH1 Group Corporation",
+    "ownership": "public",
+    "stock_ticker": "YEG.VN (Ho Chi Minh Stock Exchange, HOSE)",
+    "funding": "Public company. Completed VND 548 billion (~$21.5M USD) rights offering in early February 2025 (54.8M new shares). Sony Music Entertainment invested in music subsidiary SYE Holdings (49% stake, joint venture).",
+    "country_hq": "Vietnam (Ho Chi Minh City)",
+    "founded_year": 2006,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Professional short drama production studio producing original serialized Vietnamese-language short dramas; content released simultaneously on TikTok (@yeah1phimviet) and YouTube (@PhimYeaH1 / YeaH1 Shorts); sometimes releases dual endings on different platforms to maximize engagement",
+    "revenue_model": "Advertising (digital + social), content licensing, brand partnerships, subscription streaming, show IP development and sales",
+    "monetization_notes": "YeaH1 Group is Vietnam's largest publicly listed media company and first public media company on HOSE. At peak: 4B+ monthly views across all channels and network. YouTube agreement terminated in 2019, causing major stock decline; company has since diversified and recovered. Current board: Chairwoman Le Phuong Thao (since June 2022); General Director Ngo Thi Van Hanh (since Sept 2023). 'Tình Đầu Là Sói' released dual endings simultaneously on TikTok and YouTube as a strategic engagement tactic. Reality TV also key: 'Anh Trai Vuot Ngan Chong Gai', 'Chi Dep Dap Gio Re Song'.",
+    "notable_series": [
+      {"title": "Tình Đầu Là Sói (First Love Is A Wolf)", "note": "Viral romance drama; two exclusive endings released simultaneously on TikTok and YouTube Short"},
+      {"title": "Dẫn Dụ Em Vào Lòng", "note": "Romance drama; trending on TikTok Vietnam"},
+      {"title": "Chị Ơi Làm Nũng Em Đi", "note": "Consistently trending on TikTok Vietnam"}
+    ],
+    "links": {
+      "website": "https://yeah1group.com",
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.youtube.com/@PhimYeaH1",
+        "https://www.youtube.com/channel/UCTdfIH3JbIfEreyCWw8YFvQ"
+      ],
+      "news": [
+        "https://vir.com.vn/sony-music-entertainment-injects-capital-into-vietnams-yeah1-143032.html",
+        "https://theinvestor.vn/vietnam-media-giant-yeah1-profits-handsomely-from-tv-shows-divestments-d13306.html",
+        "https://www.musicbusinessworldwide.com/sony-music-buys-49-stake-in-music-unit-of-vietnam-media-giant-yeah1-companies-launch-new-sye-holdings-joint-venture/"
+      ]
+    },
+    "summary": "YeaH1 Phim Việt is the TikTok short drama channel of YeaH1 Group Corporation (HOSE: YEG.VN), Vietnam's first publicly listed media company (founded 2006, Ho Chi Minh City). Widely credited as the pioneer of serialized short-form drama in Vietnam. The channel consistently trends on TikTok Vietnam with romance, campus, and family drama series. YeaH1's business spans TV channels, YouTube creator networks, movie production, and music (Sony Music holds 49% of subsidiary SYE Holdings via SYE joint venture). Raised ~VND 548B in a February 2025 rights offering.",
+    "confidence": "high",
+    "sources": [
+      "https://yeah1group.com/about-us?locale=en",
+      "https://vir.com.vn/sony-music-entertainment-injects-capital-into-vietnams-yeah1-143032.html",
+      "https://sg.finance.yahoo.com/quote/YEG.VN/profile/",
+      "https://www.crunchbase.com/organization/yeah1-group",
+      "https://www.marketscreener.com/quote/stock/YEAH1-GROUP-CORPORATION-45098643/company/"
+    ]
+  },
+  {
+    "username": "inspired.author",
+    "display_name": "Brandon Chen",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "USA",
+    "founded_year": null,
+    "team_size_est": null,
+    "num_creators_est": 1,
+    "is_ai_generated": "no",
+    "production_model": "Serialized manga/webtoon/anime creator posting TikTok content about story development, chapter releases, and mangaka education. Operates Inspired Productions studio with contracted teams of 5-10 artists per series. Uses batched script writing (2-4 scripts per session) to maintain output cadence.",
+    "revenue_model": "Webtoon platform serialization deals, anime licensing deal, educational YouTube/courses, TikTok Creator Fund, brand sponsorships",
+    "monetization_notes": "Founded Inspired Productions (own studio). Left finance at age 23 when webtoon income matched his salary. Signed first anime deal at 26. Webtoon deals: Just a Goblin (co-written with JKSManga, illustrated by Inuupen; ongoing, 96+ chapters), Samurai no Tora (greenlit), Angel Wings (in dev), Double Kill (in dev). Published his first novel at 17. Finalist in 2021 Kyoto International Manga Anime Award (Icarus Rising). YouTube channel: Mangaka Education.",
+    "notable_series": [
+      {"title": "Just a Goblin", "note": "Webtoon Original fantasy action; ongoing (96+ chapters); anime adaptation deal secured"},
+      {"title": "Samurai no Tora", "note": "Webtoon greenlit"},
+      {"title": "Angel Wings", "note": "In development"},
+      {"title": "Double Kill", "note": "In development"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.webtoons.com/p/community/en/u/Inspiredauthor",
+        "https://www.instagram.com/inspired.author/",
+        "https://x.com/inspiredmangaka"
+      ],
+      "news": [
+        "https://www.tubefilter.com/2024/05/16/creators-on-the-rise-brandon-chen/"
+      ]
+    },
+    "summary": "Brandon Chen (@inspired.author) is a Brooklyn-based mangaka and producer who uses TikTok to build audiences for his serialized manga and webtoon IP. He founded Inspired Productions, contracting 5-10 artist teams per project. His Webtoon series 'Just a Goblin' (96+ chapters) has led to an anime adaptation deal, making him one of the few independent English-language creators to secure a Japanese anime deal before 30. Revenue from Webtoon serialization, anime licensing, educational YouTube content, and brand deals. Not a short drama creator in the conventional sense — operates in the manga/webtoon/anime space.",
+    "confidence": "high",
+    "sources": [
+      "https://www.tubefilter.com/2024/05/16/creators-on-the-rise-brandon-chen/",
+      "https://www.webtoons.com/en/fantasy/just-a-goblin/list?title_no=3514",
+      "https://www.linkedin.com/in/inspiredauthor",
+      "https://justagoblin.fandom.com/wiki/Brandon_Chen"
+    ]
+  },
+  {
+    "username": "el13cl",
+    "display_name": "Canal 13 Chile",
+    "entity_type": "broadcaster",
+    "parent_company": "Canal 13 SpA (100% owned by TV Medios Investments Ltd., controlled by Andrónico Luksic Craig / Grupo Luksic)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "Chile",
+    "founded_year": 1959,
+    "team_size_est": null,
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Traditional broadcast TV production team creating original vertical mininovelas. Episodes: 90 seconds, shot vertically for mobile, one-per-month cadence. Distributed free on TikTok, Instagram (@mininovelas13), YouTube Shorts, 13Go (proprietary streaming), and Facebook. Plans for one new mininovela per month through 2026.",
+    "revenue_model": "Advertising (broadcast + digital), international content licensing (sold to Atresmedia Spain), streaming (13Go), social engagement driving brand advertising",
+    "monetization_notes": "Grupo Luksic acquired 67% of Canal 13 in 2010 from Catholic University; purchased remaining 33% in 2017 for US$10M, becoming sole owner via TV Medios Investments Ltd. Canal 13 has been loss-making in broadcast but investing in digital. First Latin American broadcaster to sell a vertical series internationally: 'El obrero que me enamoró' acquired by Atresmedia for Atresplayer (Spain). 'Enamorada(s)' (LGBT-themed, series 3): 96M+ views (50M in first weekend). Plans: 10 new productions March–December 2026, targeting one mininovela/month, mixed genres.",
+    "notable_series": [
+      {"title": "Enamorada(s)", "note": "Chile's first LGBT-themed vertical teleseries; 96M+ views; best debut in Chilean vertical format history"},
+      {"title": "El obrero que me enamoró", "note": "First Chilean vertical series sold internationally; acquired by Atresmedia Spain for Atresplayer"},
+      {"title": "Mi boda es una trampa", "note": "First vertical series launched by Canal 13"},
+      {"title": "TILF", "note": "2026 production distributed with OLGA; starring Gimena Accardi; breakout 2026 hit"}
+    ],
+    "links": {
+      "website": "https://www.13.cl",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Canal_13_(Chile)",
+      "other_socials": [],
+      "news": [
+        "https://todotvnews.com/canal-13-de-chile-vende-la-serie-vertical-el-obrero-que-me-enamoro-a-atresmedia/",
+        "https://todotvnews.com/enamoradas-serie-vertical-de-canal-13-de-chile-alcanza-50-millones-de-reproducciones/",
+        "https://teleseries.cl/2026/03/02/enamoradas-tercera-teleserie-vertical-de-canal-13-se-estrena-este-jueves/",
+        "https://www.prensario.net/Canal-13-em-Enamoradasem-rompe-records-en-Chile-52856.note.aspx"
+      ]
+    },
+    "summary": "Canal 13 Chile (@el13cl) is Chile's second-oldest TV broadcaster (est. 1959), 100% owned by TV Medios Investments Ltd. (Grupo Luksic, Andrónico Luksic Craig). Canal 13 became the first major Latin American broadcaster to produce original vertical mininovelas and the first to sell a Chilean vertical series internationally ('El obrero que me enamoró' to Atresmedia, Spain). 'Enamorada(s)' (LGBT-themed, series 3) surpassed 96M views, setting a national record. Revenue comes from advertising, international content licensing, and streaming (13Go). 10 new vertical productions planned for 2026 on a monthly cadence.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Canal_13_(Chile)",
+      "https://todotvnews.com/canal-13-de-chile-vende-la-serie-vertical-el-obrero-que-me-enamoro-a-atresmedia/",
+      "https://todotvnews.com/enamoradas-serie-vertical-de-canal-13-de-chile-alcanza-50-millones-de-reproducciones/",
+      "https://teleseries.cl/2026/03/02/enamoradas-tercera-teleserie-vertical-de-canal-13-se-estrena-este-juves/",
+      "https://cveintiuno.com/atresmedia-adquiere-el-microdrama-chileno-el-obrero-que-me-enamoro-de-canal-13/"
+    ]
+  }
+]

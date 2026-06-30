@@ -1,0 +1,403 @@
+[
+  {
+    "username": "dramaboxfree07",
+    "display_name": "DramaBox Free",
+    "entity_type": "network_subaccount",
+    "parent_company": "StoryMatrix Pte. Ltd. (Singapore) / Beijing Dianzhong Technology Co., Ltd",
+    "ownership": "subsidiary",
+    "stock_ticker": null,
+    "funding": "6.87M USD total (Dianzhong Tech); most recent: Later Stage VC with Thingmedia, Dec 2025",
+    "country_hq": "Singapore (StoryMatrix); Beijing, China (Dianzhong)",
+    "founded_year": 2023,
+    "team_size_est": "330 (Dianzhong Tech total); ~170 DramaBox-branded headcount",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "no",
+    "production_model": "TikTok clip-redistribution sub-account; posts free-access clips to funnel users to the DramaBox app. Part of DramaBox's documented multi-account TikTok marketing network alongside @dramaboxshorts (13.3M followers), @dramabox_us, @dramabox322, @dramabox_us_0, and others.",
+    "revenue_model": "App install acquisition; DramaBox monetizes via freemium (coin purchases to unlock episodes, subscriptions). TikTok sub-accounts are top-of-funnel only.",
+    "monetization_notes": "DramaBox generated $323M revenue in 2024 (net profit $10M), its highest-performing year. The platform is the only major Western-facing vertical drama app confirmed profitable at scale. Sub-accounts like dramaboxfree07 are cost-of-acquisition vehicles, not direct revenue lines.",
+    "notable_series": [
+      {"title": "Divorced at the Wedding Day", "note": "cited on Wikipedia as exemplar DramaBox title"},
+      {"title": "60+ US originals in 2025", "note": "LA studio head Shicong Zhu released 60+ titles in one year"}
+    ],
+    "links": {
+      "website": "https://www.dramabox.com/",
+      "app_store": "https://apps.apple.com/app/dramabox",
+      "wikipedia": "https://en.wikipedia.org/wiki/DramaBox",
+      "other_socials": [
+        "https://www.tiktok.com/@dramaboxshorts",
+        "https://www.tiktok.com/@dramabox_us"
+      ],
+      "news": [
+        "https://theankler.com/microdramas-art-hook-audiences-dramabox-disney-accelerator/",
+        "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/"
+      ]
+    },
+    "summary": "One of several TikTok sub-accounts run by DramaBox (StoryMatrix / Beijing Dianzhong Technology) to distribute free clips and drive installs of the main DramaBox app. The parent platform is the #2 vertical drama app globally by MAU (~50M monthly active users, 100M registered), profitable at scale, and a 2025 Disney Accelerator participant.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DramaBox",
+      "https://filmustage.com/blog/short-drama-apps-compared-reelshort-vs-dramabox-in-2026/",
+      "https://theankler.com/microdramas-art-hook-audiences-dramabox-disney-accelerator/",
+      "https://www.tiktok.com/@dramaboxfree07"
+    ]
+  },
+  {
+    "username": "dramabox322",
+    "display_name": "dramabox",
+    "entity_type": "network_subaccount",
+    "parent_company": "StoryMatrix Pte. Ltd. (Singapore) / Beijing Dianzhong Technology Co., Ltd",
+    "ownership": "subsidiary",
+    "stock_ticker": null,
+    "funding": "6.87M USD total (Dianzhong Tech); most recent: Later Stage VC with Thingmedia, Dec 2025",
+    "country_hq": "Singapore (StoryMatrix); Beijing, China (Dianzhong)",
+    "founded_year": 2023,
+    "team_size_est": "330 (Dianzhong Tech total); ~170 DramaBox-branded headcount",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "no",
+    "production_model": "Numbered clip sub-account in DramaBox's large TikTok multi-account network. Pattern (dramabox + number) is consistent with a programmatic account-rotation strategy common among Chinese streaming apps to hedge against TikTok shadowbans and algorithm variation.",
+    "revenue_model": "App install acquisition funnel for the main DramaBox freemium app.",
+    "monetization_notes": "Same as dramaboxfree07 — top-of-funnel only. Numbered handles suggest automated or semi-automated posting workflows.",
+    "notable_series": [
+      {"title": "Same library as main DramaBox app", "note": "2,000+ titles, mix of translated Chinese content and 60+ US originals"}
+    ],
+    "links": {
+      "website": "https://www.dramabox.com/",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/DramaBox",
+      "other_socials": [
+        "https://www.tiktok.com/@dramabox322",
+        "https://www.tiktok.com/@dramaboxshorts"
+      ],
+      "news": []
+    },
+    "summary": "Numbered DramaBox TikTok clip sub-account, part of the same StoryMatrix / Beijing Dianzhong multi-account network as @dramaboxfree07 and @dramabox_us_0. Exists to maximize clip surface area on TikTok for app-install acquisition.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DramaBox",
+      "https://www.tiktok.com/@dramabox322"
+    ]
+  },
+  {
+    "username": "dramabox_us_0",
+    "display_name": "DramaBox US",
+    "entity_type": "network_subaccount",
+    "parent_company": "StoryMatrix Pte. Ltd. (Singapore) / Beijing Dianzhong Technology Co., Ltd",
+    "ownership": "subsidiary",
+    "stock_ticker": null,
+    "funding": "6.87M USD total (Dianzhong Tech); most recent: Later Stage VC with Thingmedia, Dec 2025",
+    "country_hq": "Singapore (StoryMatrix); Beijing, China (Dianzhong)",
+    "founded_year": 2023,
+    "team_size_est": "330 (Dianzhong Tech total); ~170 DramaBox-branded headcount",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "no",
+    "production_model": "US-market-labeled sub-account that has been observed posting French-titled content (e.g. 'Continuer à regarder'), indicating cross-market content reuse targeting Francophone audiences despite the 'US' branding. Consistent with DramaBox's documented broad multi-account TikTok strategy.",
+    "revenue_model": "App install acquisition funnel for the main DramaBox freemium app.",
+    "monetization_notes": "The French-titled posting anomaly suggests either shared content pipelines across regional accounts or a deliberate Francophone outreach using a US-branded handle to exploit TikTok's geo-distribution.",
+    "notable_series": [
+      {"title": "Same library as main DramaBox app", "note": "Observed: 'Continuer à regarder' (French-titled content)"}
+    ],
+    "links": {
+      "website": "https://www.dramabox.com/",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/DramaBox",
+      "other_socials": [
+        "https://www.tiktok.com/@dramabox_us_0",
+        "https://www.tiktok.com/@dramabox_us",
+        "https://www.tiktok.com/@dramaboxshorts"
+      ],
+      "news": []
+    },
+    "summary": "US-labeled DramaBox TikTok sub-account. Anomalous French-titled content suggests content pipelines are shared across regional handles rather than strictly geo-segmented. Same parent company as the other DramaBox sub-accounts.",
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DramaBox",
+      "https://www.tiktok.com/@dramabox_us_0"
+    ]
+  },
+  {
+    "username": "pinedramas",
+    "display_name": "PineDrama - Short Dramas",
+    "entity_type": "platform_app",
+    "parent_company": "ByteDance / TikTok",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "ByteDance is pre-IPO private; internal product — no separate funding round",
+    "country_hq": "China (ByteDance HQ: Beijing); app available in US, Brazil, Indonesia",
+    "founded_year": 2026,
+    "team_size_est": "unknown (internal TikTok team)",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "no",
+    "production_model": "TikTok's standalone microdrama app: curated professionally produced episodic vertical series. Content sourced from independent studios (e.g. Hoorae Media/Issa Rae, 24K Onions, ShortMax as content supplier) plus TikTok-commissioned originals. Vertically scrolling one-minute episodes. App integrates with existing TikTok accounts, reducing signup friction.",
+    "revenue_model": "Advertising-driven (programmatic ads via ByteDance's Pangle audience network). Launched without direct user payment or coins. Reward coin system exists but set at high thresholds (~140 days to cash out). Monthly drama revenue-sharing payouts hit $15M by April 2026 (>60% of TikTok's entire Q1 drama total).",
+    "monetization_notes": "PineDrama is ByteDance's Trojan horse for expanding Pangle ad inventory. The app is free and ad-free to the user at launch but the underlying business model is programmatic ad revenue, not direct consumer payment — differentiating it from competitors like ReelShort (paywall) and DramaBox (freemium coins). 17.8M downloads in first 30 days. Hoorae 'Screen Time' hit 75M views in its first week.",
+    "notable_series": [
+      {"title": "Screen Time", "note": "Produced by Hoorae Media (Issa Rae); 75M views in first week; highest 7-day watch time on platform"},
+      {"title": "Love at First Bite", "note": "Featured in TechCrunch launch coverage"},
+      {"title": "The Officer Fell for Me", "note": "Featured in TechCrunch launch coverage"},
+      {"title": "Untitled Sam Morgan / Vanessa von Schwarz romantic drama", "note": "TikTok's first in-house original scripted vertical series; produced by 24K Onions; free on TikTok originals section; announced April 2026"}
+    ],
+    "links": {
+      "website": "https://shortdrama.tiktok.com/",
+      "app_store": "https://apps.apple.com/app/pinedrama-short-dramas/id6754134922",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@pinedramas",
+        "https://newsroom.tiktok.com/tiktok-bolsters-micro-series-content-with-first-of-its-kind-partnership-with-hoorae"
+      ],
+      "news": [
+        "https://techcrunch.com/2026/01/16/tiktok-quietly-launches-a-micro-drama-app-called-pinedrama/",
+        "https://musically.com/2026/01/19/tiktok-is-now-in-the-micro-dramas-game-with-pinedrama-app/",
+        "https://felixbraberg.substack.com/p/inside-tiktoks-hidden-ad-experiment",
+        "https://www.thewrap.com/creative-content/tv-shows/issa-rae-microdrama-screen-time-ratings-viewership-tiktok-pinedrama-exclusive/"
+      ]
+    },
+    "summary": "ByteDance's standalone microdrama app launched January 2026. Positions TikTok as a direct competitor to ReelShort and DramaBox. Free at launch; monetizes via Pangle programmatic ads. 17.8M downloads in 30 days. Flagship series 'Screen Time' (Hoorae/Issa Rae) hit 75M views in week one. ShortMax supplies content. TikTok's first commissioned original scripted series (24K Onions) debuting on the platform.",
+    "confidence": "high",
+    "sources": [
+      "https://techcrunch.com/2026/01/16/tiktok-quietly-launches-a-micro-drama-app-called-pinedrama/",
+      "https://felixbraberg.substack.com/p/inside-tiktoks-hidden-ad-experiment",
+      "https://www.thewrap.com/creative-content/tv-shows/issa-rae-microdrama-screen-time-ratings-viewership-tiktok-pinedrama-exclusive/",
+      "https://newsroom.tiktok.com/tiktok-bolsters-micro-series-content-with-first-of-its-kind-partnership-with-hoorae"
+    ]
+  },
+  {
+    "username": "disneychannel",
+    "display_name": "Disney Channel",
+    "entity_type": "broadcaster",
+    "parent_company": "The Walt Disney Company",
+    "ownership": "public",
+    "stock_ticker": "DIS",
+    "funding": null,
+    "country_hq": "Burbank, California, USA",
+    "founded_year": 1983,
+    "team_size_est": "unknown (Disney Branded Television division)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Official TikTok account for Disney Channel (9.9M followers as of June 2026). Entered the vertical micro-drama space in February 2026 with 'Locker Diaries', produced by Disney Branded Television — 11 short-form live-action episodes framed through open locker doors using existing franchise IP (Zombies, Descendants, Phineas & Ferb). Multi-platform: TikTok, YouTube, Instagram, Disney+, Disney Channel broadcast.",
+    "revenue_model": "Disney+ subscription revenue; advertising on YouTube/TikTok/broadcast; brand equity / franchise maintenance for existing IP properties.",
+    "monetization_notes": "Locker Diaries content is distributed free across social platforms as promotional/engagement content, while full episode catalogues sit behind Disney+ subscription. Disney announced vertical content strategy in January 2026 to boost daily engagement amid competition from native vertical format creators.",
+    "notable_series": [
+      {"title": "Locker Diaries: ZOMBIES", "note": "Feb 17, 2026 debut; 11 episodes; cast from Zombies 4: Dawn of the Vampires; #1 trending in US on TikTok"},
+      {"title": "Locker Diaries: Phineas and Ferb", "note": "Later 2026 installment; announced"},
+      {"title": "Locker Diaries: Descendants", "note": "Later 2026 installment; announced"}
+    ],
+    "links": {
+      "website": "https://disneychannel.com/",
+      "app_store": null,
+      "wikipedia": "https://en.wikipedia.org/wiki/Disney_Channel",
+      "other_socials": [
+        "https://www.tiktok.com/@disneychannel",
+        "https://www.youtube.com/disneychannel",
+        "https://www.instagram.com/disneychannel"
+      ],
+      "news": [
+        "https://deadline.com/2026/02/disney-locker-diaries-vertical-drama-zombies-characters-1236724682/",
+        "https://press.disneyplus.com/news/disney-plus-locker-diaries-series-zombies-phineas-ferb-descendants",
+        "https://screenrant.com/disney-locker-diaries-zombies-micro-drama-short-form-series/"
+      ]
+    },
+    "summary": "The official Disney Channel TikTok account (9.9M followers) made its vertical micro-drama debut in February 2026 with 'Locker Diaries' — franchise spinoff content using Zombies, Descendants, and Phineas & Ferb IP framed through open school lockers. Produced by Disney Branded Television. Marks a major legacy media player formally entering the short-form vertical drama space.",
+    "confidence": "high",
+    "sources": [
+      "https://deadline.com/2026/02/disney-locker-diaries-vertical-drama-zombies-characters-1236724682/",
+      "https://press.disneyplus.com/news/disney-plus-locker-diaries-series-zombies-phineas-ferb-descendants",
+      "https://screenrant.com/disney-locker-diaries-zombies-micro-drama-short-form-series/"
+    ]
+  },
+  {
+    "username": "uksammo",
+    "display_name": "Sam Morgan",
+    "entity_type": "solo_creator",
+    "parent_company": null,
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "UK / Los Angeles, USA (British-Jamaican heritage; works in LA)",
+    "founded_year": null,
+    "team_size_est": "1 (individual actor/creator)",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "Solo actor who uses TikTok (@uksammo) to promote his vertical short drama work. Stars in productions by third-party studios (ReelShort, 24K Onions, others). Has appeared in multiple vertical drama series. Was cast in TikTok's first in-house original scripted vertical series (produced by 24K Onions, announced April 2026) alongside Vanessa von Schwarz — the series launches free in TikTok's originals section.",
+    "revenue_model": "Acting income from production companies (24K Onions, ReelShort, etc.). TikTok account is self-promotional/personal brand.",
+    "monetization_notes": "Sam Morgan represents the 'talent-as-TikTok-account' pattern: actors in vertical dramas build personal followings on TikTok to drive viewership for their series. He has also appeared in a CBS episode of Blue Bloods. The untitled TikTok original is notable for being free (no paywall), unlike most vertical drama content.",
+    "notable_series": [
+      {"title": "No Mercy for the Cuckoo", "note": "vertical drama"},
+      {"title": "The Lady Boss' Small Town Valentine", "note": "vertical drama"},
+      {"title": "A Mistaken Baby With the Mafia Enemy", "note": "vertical drama"},
+      {"title": "The Maid with His Blood: Came Back to Burn", "note": "vertical drama"},
+      {"title": "Untitled TikTok Original (2026)", "note": "Produced by 24K Onions; co-stars Vanessa von Schwarz; free on TikTok originals section; first TikTok in-house scripted vertical series"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@uksammo",
+        "https://twitter.com/UKSammo"
+      ],
+      "news": [
+        "https://deadline.com/2026/04/tiktok-original-scripted-series-sam-morgan-romantic-drama-1236858572/",
+        "https://uk.news.yahoo.com/tiktok-pushes-further-original-scripted-155700714.html"
+      ]
+    },
+    "summary": "British-Jamaican actor based in LA, active in the vertical short drama circuit. Notable for being cast in TikTok's first in-house commissioned original scripted series (April 2026, produced by 24K Onions). His @uksammo TikTok serves as personal brand/portfolio for his vertical drama work alongside appearances on mainstream TV (CBS Blue Bloods).",
+    "confidence": "medium",
+    "sources": [
+      "https://deadline.com/2026/04/tiktok-original-scripted-series-sam-morgan-romantic-drama-1236858572/",
+      "https://uk.news.yahoo.com/tiktok-pushes-further-original-scripted-155700714.html",
+      "https://twitter.com/UKSammo"
+    ]
+  },
+  {
+    "username": "dramaduck",
+    "display_name": "DramaDuck",
+    "entity_type": "solo_creator",
+    "parent_company": "Unknown; operates as paid affiliate/partner of MoboReels (Changdu Technology)",
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": "unknown",
+    "num_creators_est": null,
+    "is_ai_generated": "no",
+    "production_model": "TikTok aggregator account that posts short drama clips (primarily romance and C-drama content) and directs viewers to the MoboReels app using episode codes (e.g. 'copy the code [218708] and search it'). Operates a paid partnership with MoboReels. Does not produce original content. Content strategy: post clips with cliffhanger endings + episode code, drive app downloads via link in bio.",
+    "revenue_model": "Affiliate/paid partnership with MoboReels (Changdu Technology). Revenue from per-install or per-engagement commissions is inferred but not publicly confirmed.",
+    "monetization_notes": "MoboReels parent Changdu Technology (USA) Co., Ltd is a Chinese-originated company (founded 2014) that also operates the MoboReader web novel platform. Changdu HK is the developer entity on Apple App Store. DramaDuck is one of many TikTok creators running this affiliate model for short drama apps.",
+    "notable_series": [
+      {"title": "Daddy's Best Friend Made Me His Billion Dollar Wife", "note": "Promoted via MoboReels code 7587"},
+      {"title": "Multiple untitled C-drama and romance series", "note": "Distributed via MoboReels episode codes"}
+    ],
+    "links": {
+      "website": "https://www.moboreels.com/",
+      "app_store": "https://apps.apple.com/us/app/moboreels-short-drama-series/id6450243852",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@dramaduck"
+      ],
+      "news": []
+    },
+    "summary": "TikTok affiliate creator account that drives viewers to the MoboReels app (by Changdu Technology, a Chinese-originated company). Posts clips of short dramas with episode codes that unlock full series in the app. Operates on a paid-partnership model with MoboReels. Identity of the individual behind DramaDuck is not publicly known.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.tiktok.com/@dramaduck",
+      "https://play.google.com/store/apps/details?id=com.changdu.mobovideo",
+      "https://www.appbrain.com/dev/MOBOREADER+TECHNOLOGY+USA+CO+LTD/"
+    ]
+  },
+  {
+    "username": "shortmaxapp_spanish",
+    "display_name": "ShortMax App Spanish",
+    "entity_type": "platform_app",
+    "parent_company": "SHORTTV LIMITED (Hong Kong); US entity: Shortmax Innovations Inc. (Miami, FL / Irvine, CA)",
+    "ownership": "private",
+    "stock_ticker": null,
+    "funding": "No external funding disclosed; self-funded/bootstrapped",
+    "country_hq": "Hong Kong (SHORTTV LIMITED); Miami, FL USA (Shortmax Innovations)",
+    "founded_year": 2023,
+    "team_size_est": "unknown",
+    "num_creators_est": "unknown",
+    "is_ai_generated": "partial",
+    "production_model": "Official Spanish-language TikTok presence for the ShortMax platform. Promotes dubbed/subtitled short dramas (predominantly translated Chinese content) to Latin American audiences. Content uses AI-assisted dubbing and translation for Spanish localization. ShortMax also acts as a content supplier to TikTok Minis and PineDrama app.",
+    "revenue_model": "Freemium: first 5-10 episodes free, then coin purchases or weekly/annual subscriptions to unlock subsequent episodes. Bonus codes promoted on TikTok give discounts to convert social viewers to paying app users.",
+    "monetization_notes": "CEO/CFO/Director: Liqing Wang. ShortMax posted 3,888% YoY revenue growth from 2023 to 2024 — fastest of any major short drama platform. $7.2M monthly revenue by May 2025 (279% MoM growth per tracking). ~$4M/month revenue and 1M downloads/month by March 2026 (Sensor Tower). Available in 200+ countries. 30M+ peak monthly active users. Significant consumer complaints (84 filed with BBB, 82 unresolved).",
+    "notable_series": [
+      {"title": "Heredera Verdadera", "note": "Promoted on ShortMax Spanish TikTok; heiress identity drama"},
+      {"title": "La Millonaria Heredera Divorciada", "note": "Billionaire heiress revenge/romance drama"},
+      {"title": "La Heredera Oculta", "note": "Hidden identity / workplace heiress drama"},
+      {"title": "Familia Suarez", "note": "Mentioned in Spanish TikTok search results"}
+    ],
+    "links": {
+      "website": "https://www.shorttv.live/",
+      "app_store": "https://apps.apple.com/us/app/shortmax-watch-dramas-show/id6464002625",
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@shortmaxapp_spanish",
+        "https://www.linkedin.com/company/shortmax.app",
+        "https://www.youtube.com/channel/UC1agiDBwuxrjoMNrwDOfNdA"
+      ],
+      "news": [
+        "https://lens.streaming-radar.com/shortmax-vs-reelshort?lang=en",
+        "https://www.bbb.org/us/fl/miami/profile/mobile-apps/shortmax-innovations-0633-92056233"
+      ]
+    },
+    "summary": "Official Spanish-language TikTok for ShortMax, one of the fastest-growing short drama apps globally (3,888% YoY growth 2023-2024). HQ: SHORTTV LIMITED (HK); CEO Liqing Wang. Targets Latin American audiences with dubbed/translated Chinese short dramas. Operates freemium model; TikTok account drives app installs via bonus episode codes. Also a content supplier to TikTok's PineDrama platform.",
+    "confidence": "medium",
+    "sources": [
+      "https://tracxn.com/d/companies/shortmax/__upBpRaK0A2KhB5daV5es0KisTrTWEqRn4kCjhWjM2cE",
+      "https://www.bbb.org/us/fl/miami/profile/mobile-apps/shortmax-innovations-0633-92056233",
+      "https://lens.streaming-radar.com/shortmax-vs-reelshort?lang=en",
+      "https://xmp.mobvista.com/en-blog/docs/Short-Drama-App-Advertising-How-XMP-Helps-You-Succeed"
+    ]
+  },
+  {
+    "username": "dam_series3",
+    "display_name": "Dam Series",
+    "entity_type": "solo_creator",
+    "parent_company": "unknown",
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": "unknown",
+    "num_creators_est": null,
+    "is_ai_generated": "partial",
+    "production_model": "TikTok account that posts complete episodes of Chinese micro-dramas with Spanish subtitles. Hashtag pattern (#dramascortos #subespañol #completo #viraltiktok #capitulo) is consistent with a piracy-adjacent or gray-license redistribution account. Does not appear affiliated with any official platform. Spanish localization likely uses AI subtitle generation tools.",
+    "revenue_model": "unknown; possibly TikTok creator fund, ad revenue, or none",
+    "monetization_notes": "No confirmed company affiliation found. Appears in top TikTok search results for 'drama corto español completo'. The tens-of-thousands-of-followers estimate is based on search prominence alone — actual count unverified. Gray-market redistribution of Chinese drama content without confirmed licensing is the most likely operational model based on posting behavior.",
+    "notable_series": [
+      {"title": "Unknown Chinese micro-dramas with Spanish subtitles", "note": "Full episodes posted with #subespañol #dramascortos hashtags"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@dam_series3"
+      ],
+      "news": []
+    },
+    "summary": "Spanish-subtitled Chinese micro-drama distributor on TikTok. Posts full episodes with Spanish subtitle overlays. No confirmed company affiliation or licensing arrangements found. Likely individual or small team operation. Spanish AI subtitling is probable. Operational model appears gray-market (redistribution without confirmed rights).",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@dam_series3/video/7539797847143763201"
+    ]
+  },
+  {
+    "username": "dramacortoscompleto",
+    "display_name": "Drama Cortos Completo",
+    "entity_type": "solo_creator",
+    "parent_company": "unknown",
+    "ownership": "individual",
+    "stock_ticker": null,
+    "funding": null,
+    "country_hq": "unknown",
+    "founded_year": null,
+    "team_size_est": "unknown",
+    "num_creators_est": null,
+    "is_ai_generated": "partial",
+    "production_model": "TikTok aggregator account posting full dubbed/subtitled Chinese short dramas in Spanish. Name is descriptive Spanish ('complete short dramas'). Consistently surfaces in top TikTok search results for 'drama corto español completo'. Content pattern mirrors dam_series3 — full episodes, Spanish overdub or subtitles, Chinese origin content. No confirmed platform affiliation or licensing found.",
+    "revenue_model": "unknown; possibly TikTok creator fund or ad revenue",
+    "monetization_notes": "No identifiable parent company or licensing arrangement found. Similar to dam_series3, operational model appears to be gray-market redistribution. Spanish dubbing quality varies by series; AI dubbing tools (e.g. ElevenLabs, dubbing platforms) are common in this ecosystem. High search visibility suggests substantial follower count but exact numbers unverified.",
+    "notable_series": [
+      {"title": "La heredera que volvió por todo", "note": "Heiress revenge drama; promoted on account"},
+      {"title": "Destinados a amarnos", "note": "Multi-episode romance/family drama"},
+      {"title": "Renací por mi patria", "note": "Revenge/patriotism drama"}
+    ],
+    "links": {
+      "website": null,
+      "app_store": null,
+      "wikipedia": null,
+      "other_socials": [
+        "https://www.tiktok.com/@dramacortoscompleto"
+      ],
+      "news": []
+    },
+    "summary": "Spanish-dubbed Chinese micro-drama aggregator on TikTok. Posts full episodes (drama cortos completos) of translated Chinese micro-dramas. High search visibility for Spanish-language drama queries. No confirmed parent company, licensing, or individual identity. Operates in the same gray-market redistribution ecosystem as dam_series3.",
+    "confidence": "low",
+    "sources": [
+      "https://www.tiktok.com/@dramacortoscompleto/video/7547897212622163222"
+    ]
+  }
+]
